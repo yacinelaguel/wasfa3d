@@ -1,0 +1,36 @@
+{
+ "version": "squelette-hd-cuisse-g",
+ "titre": "Hanche et cuisse gauches · 1 mm",
+ "pas_mm": 1.0,
+ "dims": [
+  173,
+  544,
+  163
+ ],
+ "codage": "rle-varint-u16",
+ "fichier": "squelette-hd-cuisse-g.bin",
+ "structures": {
+  "73": {
+   "nom": "Fémur gauche",
+   "g": "Membre inférieur",
+   "sg": "Membre inférieur",
+   "t": "os",
+   "n": 481733
+  },
+  "74": {
+   "nom": "Patella gauche",
+   "g": "Membre inférieur",
+   "sg": "Membre inférieur",
+   "t": "os",
+   "n": 22311
+  },
+  "75": {
+   "nom": "Os coxal gauche",
+   "g": "Membre inférieur",
+   "sg": "Membre inférieur",
+   "t": "os",
+   "n": 357371
+  }
+ },
+ "source": "Visible Human (femme), U.S. National Library of Medicine ; segmentation des os BoneHub, CC BY 4.0"
+}

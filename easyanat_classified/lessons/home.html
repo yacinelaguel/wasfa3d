@@ -1,0 +1,288 @@
+<!DOCTYPE html><html lang="fr"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/><link rel="stylesheet" href="/assets/styles-poRf-xXU.css" data-precedence="default"/><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" data-precedence="default"/><link rel="stylesheet" href="/assets/style-xRpqZ119.css" data-precedence="default"/><link rel="stylesheet" href="/assets/quiz-C41VFBVq.css" data-precedence="default"/><link rel="stylesheet" href="/assets/easy-BMdmk3U-.css" data-precedence="default"/><link rel="stylesheet" href="/assets/planches-DRL0gY7F.css" data-precedence="default"/><link rel="stylesheet" href="/assets/planches_msk-AyAxKjSZ.css" data-precedence="default"/><link rel="stylesheet" href="/assets/quiz_scene-BR4dE_KG.css" data-precedence="default"/><link rel="stylesheet" href="/assets/scanner-BGuiFER3.css" data-precedence="default"/><link rel="stylesheet" href="/assets/mobile-BQFIW-ib.css" data-precedence="default"/><link rel="stylesheet" href="/assets/clair-CK6EVx8i.css" data-precedence="default"/><link rel="stylesheet" href="/assets/theme-clair-CtBcG1Dy.css" data-precedence="default"/><title>Easy Anat · Anatomie interactive en 3D</title><meta name="theme-color" content="#101113"/><meta name="google-site-verification" content="GFmWYJo0O-UGjPPakRa3dxMdd8V-zMkZ5IxiSd0hSYM"/><meta name="apple-mobile-web-app-capable" content="yes"/><meta name="mobile-web-app-capable" content="yes"/><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"/><meta name="apple-mobile-web-app-title" content="Easy Anat"/><meta name="description" content="Explore le corps humain en 3D, révise sur des coupes annotées et teste tes connaissances avec les quiz d’anatomie."/><meta property="og:title" content="Easy Anat · Anatomie interactive en 3D"/><meta property="og:description" content="Explore le corps humain en 3D, révise sur des coupes annotées et teste tes connaissances avec les quiz d’anatomie."/><meta property="og:type" content="website"/><meta name="twitter:card" content="summary_large_image"/><meta property="og:image" content="https://easyanat.com/assets/partage/easy-anat-partage.jpg"/><meta property="og:image:width" content="1200"/><meta property="og:image:height" content="630"/><meta property="og:image:alt" content="Easy Anat : l&#x27;anatomie en 3D, enfin facile"/><meta name="twitter:image" content="https://easyanat.com/assets/partage/easy-anat-partage.jpg"/><meta property="og:url" content="https://easyanat.com/"/><link rel="modulepreload" href="/assets/index-Bcguwc7q.js"/><link rel="modulepreload" href="/assets/rolldown-runtime-hePW80VL.js"/><link rel="modulepreload" href="/assets/versions-public-88MhDVvm.js"/><link rel="modulepreload" href="/assets/routes-8RRUHILE.js"/><link rel="modulepreload" href="/assets/LegacyMount-T__wgRC9.js"/><link rel="manifest" href="/manifest.webmanifest"/><link rel="apple-touch-icon" href="/assets/icones/icone-180.png"/><link rel="icon" type="image/png" sizes="32x32" href="/assets/icones/icone-32.png"/><link rel="icon" type="image/png" sizes="192x192" href="/assets/icones/icone-192.png"/><link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous"/><link rel="canonical" href="https://easyanat.com/"/><link rel="preload" as="fetch" crossorigin="anonymous" href="/assets/squelette_apercu.glb?v=f73a8589bf"/><link rel="preload" as="fetch" crossorigin="anonymous" href="/draco/draco_wasm_wrapper.js?v=94c57ad1f8"/><link rel="preload" as="fetch" crossorigin="anonymous" href="/draco/draco_decoder.wasm?v=11866a8962"/><script>(function(){var D=["fr","es","en","pt","ja","ko","hi","la","zh","ar","de"],T=["fr","es","en","pt","ja","ko","hi","la","zh","ar","de"],S="fr",F="en",A={"es":["/i18n/es/ui.json?v=6eff06afc9","/i18n/es/noms.json?v=c110dfda31"],"en":["/i18n/en/ui.json?v=067ecad0d7","/i18n/en/noms.json?v=dfed6c0554"],"pt":["/i18n/pt/ui.json?v=2526149e88","/i18n/pt/noms.json?v=bb3ad9587b"],"ja":["/i18n/ja/ui.json?v=e8cca55433","/i18n/ja/noms.json?v=d6243929cb"],"ko":["/i18n/ko/ui.json?v=bcd8b9b669","/i18n/ko/noms.json?v=205b39add5"],"hi":["/i18n/hi/ui.json?v=282a8de750","/i18n/hi/noms.json?v=d08d8cdef8"],"la":["/i18n/la/ui.json?v=c40d26de45","/i18n/la/noms.json?v=33080ff1dd"],"zh":["/i18n/zh/ui.json?v=723875b8b4","/i18n/zh/noms.json?v=65426e1df9"],"ar":["/i18n/ar/ui.json?v=fd1b391d28","/i18n/ar/noms.json?v=591e86543c"],"de":["/i18n/de/ui.json?v=788675ff72","/i18n/de/noms.json?v=3ed167a8f9"]},R=["ar"],l=null;
+var q=new URLSearchParams(location.search).get("langue");
+if(T.indexOf(q)>=0)l=q;
+try{if(l)localStorage.setItem("ea-langue",l);else l=localStorage.getItem("ea-langue")}catch(e){}
+if(T.indexOf(l)<0){l=null;var n=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||""];
+for(var i=0;i<n.length&&!l;i++){var c=String(n[i]).slice(0,2).toLowerCase();if(D.indexOf(c)>=0)l=c}}
+if(!l)l=F;window.__EA_LANGUE=l;var h=document.documentElement;h.lang=l;h.dir=R.indexOf(l)>=0?"rtl":"ltr";
+if(l!==S&&A[l]){h.classList.add("ea-trad-attente");setTimeout(function(){h.classList.remove("ea-trad-attente")},2500);
+try{window.__EA_DICOS=Promise.all(A[l].map(function(u){return fetch(u).then(function(r){return r.ok?r.json():{}}).catch(function(){return{}})}))}catch(e){}}})();</script><script>(function(){try{if(localStorage.getItem("ea-theme")==="clair")document.documentElement.setAttribute("data-theme","clair")}catch(e){}})();</script><style>html.ea-trad-attente{background:#101113}html[data-theme=clair].ea-trad-attente{background:#f2f2f4}html.ea-trad-attente body{visibility:hidden}</style><script defer src="/__l5e/events.1aaeb38f4bee2c20.js" data-artifact-kind="dwl_content_hash" data-artifact-id="7fbbf299c7878eb7bec37bfd932b7705b202728063003cc05a7b9d1625eabf3f" data-commit-sha="b0ed8389480cdfc07f8527a91eaaec02d30769fa" data-context-token="v1.eyJwcm9qZWN0X2lkIjoibG92cF8ya3Yyc3RtYWd4OGFzOHB3ZXE5d2NyOXZoOCIsImFydGlmYWN0X2tpbmQiOiJkd2xfY29udGVudF9oYXNoIiwiYXJ0aWZhY3RfaWQiOiI3ZmJiZjI5OWM3ODc4ZWI3YmVjMzdiZmQ5MzJiNzcwNWIyMDI3MjgwNjMwMDNjYzA1YTdiOWQxNjI1ZWFiZjNmIiwiY29tbWl0X3NoYSI6ImIwZWQ4Mzg5NDgwY2RmYzA3Zjg1MjdhOTFlYWFlYzAyZDMwNzY5ZmEiLCJleHAiOjE4MDAyNTM5OTV9.k6jTF7g4zzjLiyfDeKCLkZdHucFcCfrHIokS-QYM7Ak" data-autocapture="1" data-consent="1"></script><meta name="twitter:title" content="Easy Anat · Anatomie interactive en 3D"><meta name="twitter:description" content="Explore le corps humain en 3D, révise sur des coupes annotées et teste tes connaissances avec les quiz d’anatomie."></head><body><!--$--><div style="display:contents">  <!-- ======== Accueil : squelette 3D ======== -->
+  <section id="accueil">
+    <h1 style="position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0">Easy Anat : anatomie interactive en 3D, imagerie annotée et quiz</h1>
+    <canvas id="scene"></canvas>
+    <svg id="fleches" aria-hidden="true"></svg>
+    <div id="reperes"></div>
+    <div id="etiquettes"></div>
+
+    <header class="barre">
+      <div class="accueil-debut">
+        <button type="button" class="marque" id="marque-accueil" aria-label="Easy Anat — retour à l'accueil"><img class="logo-easy" src="assets/icones/logo-os.png" width="24" height="24" alt=""><span>Easy Anat</span></button>
+        <div class="cq-acces" hidden>
+          <button type="button" class="cq-rapide" aria-label="Rechercher une structure ou une scène" title="Rechercher une structure ou une scène"
+                  aria-haspopup="dialog" aria-controls="cq-dialogue" aria-keyshortcuts="Control+k Meta+k /">
+            <svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/></svg>
+            <span class="cq-libelle" translate="no"></span><span class="cq-court">Rechercher</span>
+            <kbd dir="ltr" translate="no" aria-hidden="true"></kbd>
+          </button>
+        </div>
+      </div>
+      <div class="modes" role="group" aria-label="Mode d'exploration">
+        <button class="mode actif" data-mode="squelette">Vue 3D</button>
+        <button class="mode" data-mode="insertions" aria-label="Insertions musculaires">Insertions<span class="mode-precision"> musculaires</span></button>
+        <button class="mode" data-mode="coupe">Vue coupe</button>
+        <span id="chargement-muscles" class="mini-spin" hidden></span>
+      </div>
+      <nav class="menu" aria-label="Navigation principale">
+        <button class="lien actif" id="nav-explorer">Explorer</button>
+        <button class="lien" disabled title="Bientôt">Pathologies</button>
+        <button class="lien" id="nav-scanner">Imagerie</button>
+        <a class="lien" id="nav-bibliotheque" href="/bibliotheque">Bibliothèque</a>
+        <button class="lien" id="nav-quiz">Quiz</button>
+        <!-- « Autres » ouvre les modules complémentaires (js/autre.js). #nav-planches reste là, masqué : Planches, Quiz et Imagerie s'y accrochent. -->
+        <button class="lien" id="nav-planches">Planches</button>
+        <button class="lien" id="nav-autre" aria-haspopup="true" aria-expanded="false" aria-controls="autre-choix">Autres</button>
+        <a class="lien" id="nav-apropos" href="/a-propos">Hors ligne</a>
+        <a class="lien" id="nav-compte" href="/auth"><span class="nav-compte-libelle">Connexion</span></a>
+      </nav>
+    </header>
+
+    <!-- Planches neuro : coupes IRM vectorisées (construit par js/planches.js) -->
+    <section id="planches" hidden></section>
+    <!-- Planches MSK : rendus du modèle 3D, flèche + légende (construit par js/planches_msk.js) -->
+    <section id="planches-msk" class="pm-racine" hidden></section>
+    <section id="imagerie" aria-label="Imagerie" hidden>
+      <nav class="im-examens pl-seg" aria-label="Examen">
+        <button type="button" data-vue="tap" class="actif" aria-pressed="true">Scanner</button>
+        <button type="button" data-vue="irm" aria-pressed="false">IRM</button>
+        <button type="button" data-vue="radio" aria-pressed="false" translate="no">Radio du thorax</button>
+        <button type="button" data-vue="normaux" aria-pressed="false">Examens normaux</button>
+        <button type="button" data-vue="vhf" aria-pressed="false">Coupes réelles</button>
+      </nav>
+      <section id="scanner" aria-label="Visionneuse radiologique"></section>
+      <section id="radio-thorax" class="ds-racine" translate="no" hidden></section>
+      <section id="coupes-reelles" aria-label="Coupes anatomiques du Visible Human" hidden></section>
+      <section id="examens-normaux" aria-label="Examens normaux : IRM et arthroscanners" hidden></section>
+      <section id="sequences-irm" aria-label="Séquences de l’IRM cérébrale" hidden></section>
+      <div class="im-sources">
+        <details data-sources="tap" hidden>
+          <summary>Sources des scanners</summary>
+          <p><a href="/credits#imagerie" target="_blank" rel="noopener noreferrer">Crédits et licences</a></p>
+          <p>Squelette : scanner du Visible Human Female, courtesy of the U.S. National Library of Medicine, aligné par l’Université de Denver. 143 os segmentés par BoneHub, <a href="https://doi.org/10.57967/hf/10464">Visible Human Full-Skeleton 3D Bone Models</a>, sous <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Rééchantillonné à 1,5 × 1,5 × 2 mm par Easy Anat.</p>
+          <p>Thorax, fenêtre Parenchyme : scanner thoracique sans injection réalisé sur un scanner à comptage photonique (coupes natives de 0,4 mm), examen anonymisé. Segmentation par <a href="https://github.com/wasserth/TotalSegmentator">TotalSegmentator</a> (tâches sous licence Apache-2.0) ; lobes recalés sur les scissures et segments pulmonaires calculés à partir des bronches segmentaires par Easy Anat, non validés anatomiquement.</p>
+          <p>Membres inférieurs : angioscanner de l’aorte aux orteils (temps artériel), examen anonymisé. Segmentation par <a href="https://github.com/wasserth/TotalSegmentator">TotalSegmentator</a> (Wasserthal et al., 2023, tâches sous licence Apache-2.0), artères des membres inférieurs nommées, os de la jambe et du pied et corrections faits à la main par Easy Anat.</p>
+          <p>Cérébral : angioscanner du polygone de Willis (coupes natives de 0,4 mm) et scanner injecté au temps tardif (1 mm) du même patient, réalisés sur un scanner à comptage photonique, examens anonymisés, visage effacé, reformatés dans le plan bicalleux et alignés l’un sur l’autre. Artères et veines nommées par le modèle TopBrain 2025 de l’équipe UZH (TopBrain challenge, Yang, Shit, Menze et al., <a href="https://doi.org/10.5281/zenodo.21959166">Zenodo 21959166</a>, CC BY 4.0), branches distales, sinus et veines corticales complétés par Easy Anat. Encéphale par <a href="https://github.com/BBillot/SynthSeg">SynthSeg 2.0</a> (Billot et al., <i>Medical Image Analysis</i>, 2023), ventricules et orbites par <a href="https://github.com/wasserth/TotalSegmentator">TotalSegmentator</a> (tâches sous licence Apache-2.0). Non relu par un neuroradiologue.</p>
+          <p>Massif facial : cone beam (CBCT) du plancher de l’orbite à la mandibule, volume Integrity_L_003 du jeu STS-3D-Tooth, Wang Y. et al., « A multi-modal dental dataset for semi-supervised deep learning image segmentation », <i>Scientific Data</i> 12 (2025), <a href="https://doi.org/10.1038/s41597-024-04306-9">doi:10.1038/s41597-024-04306-9</a>, données <a href="https://doi.org/10.5281/zenodo.10597292">Zenodo 10597292</a>, sous <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Taille de voxel estimée (0,25 mm, ± 10 %), volume débruité par Easy Anat. Dents : masque du jeu, numéroté en FDI ; os, muscles, cavités et glandes par <a href="https://github.com/wasserth/TotalSegmentator">TotalSegmentator</a> (tâches sous licence Apache-2.0) ; maxillaires et os zygomatiques séparés par Easy Anat. Non validé anatomiquement ; côté droit / gauche tel que fourni par le jeu.</p>
+          <p>Oreille : rocher prélevé, spécimen ZETA de la bibliothèque OpenEar, Sieber et al., <i>Scientific Data</i> (2019), <a href="https://doi.org/10.5281/zenodo.1473724">Zenodo 1473724</a>, sous <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Réorienté dans les plans anatomiques et rééchantillonné à 0,25 mm par Easy Anat.</p>
+          <p class="web-microct">Le micro-scanner de la tête a été rééchantillonné et annoté par Easy Anat. MorphoMuseuM réserve ces données à un usage non commercial.</p>
+          <p class="web-microct" translate="no" dir="ltr"><a href="https://morphomuseum.com/specimenfiles/view/1152" target="_blank" rel="noopener noreferrer">MorphoMuseuM · M3#1152</a> · <a href="https://morphomuseum.com/articles/view/195" target="_blank" rel="noopener noreferrer">Captier, Favier &amp; Lebrun (2023)</a> · Laboratoire d’Anatomie, Université de Montpellier</p>
+        </details>
+        <details data-sources="cerveau" hidden>
+          <summary>Sources de l’IRM cérébrale</summary>
+          <p>T1 MPRAGE 7 T à 0,75 mm, Lüsebrink et al. (2021), CC0. Segmentation et annotations reprises de l’Atlas Neuro, avec FreeSurfer 8.2, Destrieux et NextBrain. Les limites de certaines régions sont estimées par atlas.</p>
+          <p><a href="https://openneuro.org/datasets/ds003563" target="_blank" rel="noopener noreferrer" dir="ltr" translate="no">OpenNeuro ds003563</a> · <a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="license noopener noreferrer" dir="ltr" translate="no">CC0 1.0</a> · <a href="/credits#imagerie" target="_blank" rel="noopener noreferrer">Crédits et licences</a></p>
+          <p>Faisceaux HCP1065 de Yeh (2022), recalés sur ce T1 par l’Atlas Neuro et redistribués sous <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</p>
+          <p>Territoires artériels : atlas de Johns Hopkins tiré de 1 298 infarctus, Liu C.-F., Faria A. V. et al., « Digital 3D Brain MRI Arterial Territories Atlas », <i>Scientific Data</i> 10 (2023), <a href="https://doi.org/10.1038/s41597-022-01923-0">doi:10.1038/s41597-022-01923-0</a>. Recalé sur ce T1 et limité à son parenchyme par Easy Anat, redistribué sous <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Carte moyenne : les limites varient d’une personne à l’autre. Fiches de symptômes rédigées par Easy Anat.</p>
+          <p>Noyau sous-thalamique, pallidums interne et externe, aire tegmentale ventrale, noyau pédonculopontin, colliculus supérieur, raphé médian et commissure postérieure : atlas probabiliste MASSP 2.0 (AHEAD, Alkemade, Bazin et al., IRM 7 T), <a href="https://doi.org/10.21942/uva.27291579">UvA figshare</a>, sous <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Recalé sur ce T1 par Easy Anat.</p>
+          <p>Angio TOF : TOF 3 T (0,47 × 0,47 × 0,7 mm) d’un témoin sain de la Lausanne TOF-MRA Aneurysm Cohort, Di Noto, Marie, Tourbier et al., <i>Neuroinformatics</i> (2022), <a href="https://doi.org/10.18112/openneuro.ds003949.v1.0.1">OpenNeuro ds003949</a>, CC0. Artères nommées par le modèle TopBrain 2025 de l’équipe UZH (TopBrain challenge, Yang, Shit, Menze et al., <a href="https://doi.org/10.5281/zenodo.21959166">Zenodo 21959166</a>, CC BY 4.0), branches distales prolongées par Easy Anat. Non relu par un neuroradiologue.</p>
+        </details>
+        <details data-sources="rachis" hidden>
+          <summary>Sources de l’IRM du rachis</summary>
+          <p>Rachis : IRM T2 3D à 1 mm d’un volontaire sain (sub-unfErssm012, de C1 au sacrum), jeu « whole-spine » de NeuroPoly et du CRMBM (Molinier, Bédard, Callot, Valošek, Cohen-Adad et al.), <a href="https://openneuro.org/datasets/ds005616">OpenNeuro ds005616</a>, CC0. Vertèbres, disques, moelle et LCS segmentés et corrigés à la main.</p>
+          <p><a href="/credits#imagerie" target="_blank" rel="noopener noreferrer">Crédits et licences</a></p>
+        </details>
+        <details data-sources="normaux" hidden>
+          <summary>Sources des examens normaux</summary>
+          <p>IRM et arthroscanners de patients, anonymisés, sélectionnés et relus par un radiologue d’Easy Anat (collection RadioMSK). Examens normaux ou quasi normaux : une anomalie mineure, sans rapport avec l’anatomie étudiée, est signalée sous l’image quand elle existe. Non annotés.</p>
+          <p><a href="/credits#imagerie" target="_blank" rel="noopener noreferrer">Crédits et licences</a></p>
+        </details>
+        <details data-sources="sequences" hidden>
+          <summary>Sources des séquences</summary>
+          <p>T1 et diffusion : AOMIC-PIOP1, sujet sain, IRM 3 T, <a href="https://doi.org/10.18112/openneuro.ds002785.v2.0.0">OpenNeuro ds002785</a>, CC0 ; image b1000 moyennée sur 32 directions par Easy Anat. T2 : MPI-Leipzig Mind-Brain-Body, sujet sain, IRM 3 T, <a href="https://openneuro.org/datasets/ds000221">OpenNeuro ds000221</a>, CC0.</p>
+          <p><a href="/credits#imagerie" target="_blank" rel="noopener noreferrer">Crédits et licences</a></p>
+          <p>T1 gadolinium : Vestibular-Schwannoma-SEG, Shapey J. et al., <i>Scientific Data</i> (2021), The Cancer Imaging Archive, sous <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, IRM 1,5 T ; petit schwannome vestibulaire gauche sur les coupes basses.</p>
+          <p>FLAIR, ADC, SWI et TOF : IRM cérébrale 3 T normale, examen anonymisé. Visage effacé sur toutes les séquences, par le jeu d’origine ou par Easy Anat. Non annotées.</p>
+        </details>
+        <details data-sources="genou" hidden>
+          <summary>Sources de l’IRM du genou</summary>
+          <p>Genou gauche, IRM 7 T (T2 DESS 3D 0,25 mm isotrope, publié à 0,5 mm), examen anonymisé. Structures segmentées à la main par Easy Anat.</p>
+          <p><a href="/credits#imagerie" target="_blank" rel="noopener noreferrer">Crédits et licences</a></p>
+        </details>
+        <details data-sources="vhf" hidden>
+          <summary>Sources des coupes</summary>
+          <p translate="no" dir="ltr">Visible Human Female. Courtesy of the U.S. National Library of Medicine.</p>
+          <p>Ces adaptations peuvent différer des données les plus récentes ou les plus précises de la NLM. La NLM ne cautionne pas Easy Anat.</p>
+          <p><a href="https://www.nlm.nih.gov/databases/download/terms_and_conditions.html" target="_blank" rel="noopener noreferrer">Conditions de la NLM</a> · <a href="/credits#imagerie" target="_blank" rel="noopener noreferrer">Crédits et licences</a></p>
+          <p>Recadrage, retrait du fond et export web par Easy Anat. Certaines zones bleues sont visibles sur les photos d’origine. Le gel bleu utilisé pour la préparation peut modifier localement la couleur des coupes.</p>
+          <p>Segmentations du membre inférieur droit, Andreassen et al. (Université de Denver, 2023), <a href="https://doi.org/10.56902/COB.vh.2022.0">jeu de données</a> sous <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Masques recalés et lissés pour l’atlas.</p>
+          <p>Scanner et IRM superposables : scanner frais et IRM 1,5 T (1993) du même sujet, courtesy of the U.S. National Library of Medicine ; scanner aligné par l’Université de Denver. Recalage sur les photos par Easy Anat. Annotations du corps entier : segmentation automatique du scanner par TotalSegmentator, Wasserthal et al. (2023) (tâche « total » et sous-tâches ouvertes), et par CADS variante open, Xu et al. (2025), <a href="https://arxiv.org/abs/2507.22953">arXiv 2507.22953</a>, modèle sous <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> (cavités cardiaques, tronc pulmonaire, rectum, encéphale, tronc cérébral, globes oculaires, glandes salivaires). Os : BoneHub (<a href="https://doi.org/10.57967/hf/10464">Visible Human Full-Skeleton 3D Bone Models</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>). Membres inférieurs : segmentations de l’Université de Denver citées ci-dessus, posées directement sur les photos. Non validée anatomiquement.</p>
+        </details>
+      </div>
+    </section>
+
+    <div class="explorer-outils">
+      <button type="button" class="mini explorer-systemes" aria-expanded="false" aria-controls="calques">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 9 5-9 5-9-5 9-5Zm9 9-9 5-9-5m18 4-9 5-9-5"/></svg>Systèmes
+      </button>
+      <button type="button" class="mini explorer-detail" data-detail aria-pressed="false" title="Afficher les segments pulmonaires et les segments du foie" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z"/></svg>Segments
+      </button>
+      <!-- barre_scene.js ajoute la loupe au menu des outils.
+           « Signaler » ouvre la fenêtre de src/components/SignalementBouton.tsx (évènement easyanat:signaler). -->
+      <!-- .outils-droite : le bouton « ? » du quiz de la scène (js/quiz_scene.js) s'y range, à gauche de la pastille -->
+      <div class="outils-droite">
+      <button type="button" class="outils-bascule" aria-label="Outils de la scène" aria-controls="outils-scene" aria-expanded="false">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <g><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><circle cx="17" cy="17" r="3.5"/><path d="m19.5 19.5 2.5 2.5"/></g>
+          <path d="M6 6l12 12M6 18 18 6"/>
+        </svg>
+      </button>
+      <div class="outils-scene" id="outils-scene" role="toolbar" aria-label="Outils de la scène">
+        <button type="button" class="outil-dissequer" aria-pressed="false" aria-label="Disséquer">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><g transform="rotate(-45 12 12) translate(12 12)"><path d="M-12 -1.1h9v2.2h-9a1.1 1.1 0 0 1 0-2.2Z" fill="currentColor"/><path d="M-3 -1.1H12.8C11.2 3 6.6 5 1.6 3.8L-3 1.1"/></g></svg>
+        </button>
+        <button type="button" class="explorer-face" aria-label="Recentrer en vue de face">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/><circle cx="12" cy="12" r="3"/></svg>
+        </button>
+        <button type="button" class="outil-signaler" aria-expanded="false" aria-label="Signaler un bug ou une erreur">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V4M5 4h12l-2.5 4.5L17 13H5"/></svg>
+        </button>
+      </div>
+      </div>
+    </div>
+
+    <!-- Dissection en cours : rappel du mode, compteur, annuler, tout remettre (js/accueil.js) -->
+    <div id="dissection" class="dissection" role="status" hidden>
+      <span class="ds-texte"><b>Dissection</b><span class="ds-aide">Touche une structure pour la retirer</span><span class="ds-compte" hidden>Retirées : <b class="ds-n">0</b></span></span>
+      <button type="button" class="ds-annuler" aria-label="Remettre la dernière structure retirée" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 14 4 9l5-5"/><path d="M4 9h10.5a5.5 5.5 0 0 1 0 11H11"/></svg><span>Remettre</span>
+      </button>
+      <button type="button" class="ds-tout" hidden>Tout remettre</button>
+      <button type="button" class="ds-fin" aria-label="Quitter la dissection">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+
+    <!-- Vue coupe de la scène affichée : plan en haut, curseur de niveau sur le bord droit (js/coupe_scene.js) -->
+    <div id="panneau-coupe" class="coupe-ui" hidden>
+      <div class="coupe-barre">
+        <div class="coupe-seg" role="tablist" aria-label="Plan de coupe">
+          <button data-plan="axial">Axial</button><button data-plan="coronal">Coronal</button><button data-plan="sagittal">Sagittal</button>
+        </div>
+      </div>
+      <div class="coupe-rail" id="coupe-rail">
+        <button class="coupe-pas" id="coupe-plus" aria-label="Avancer la coupe"><svg viewBox="0 0 24 24"><path d="M6 15l6-6 6 6"/></svg></button>
+        <span class="coupe-borne" id="coupe-borne-haut">Haut</span>
+        <div class="coupe-piste" id="coupe-piste" role="slider" tabindex="0" aria-label="Niveau de coupe" aria-orientation="vertical">
+          <div class="coupe-graduations"></div>
+          <div class="coupe-rempli" id="coupe-rempli"></div>
+          <div class="coupe-poignee" id="coupe-poignee"><span class="coupe-valeur" id="pc-niveau"></span></div>
+        </div>
+        <span class="coupe-borne" id="coupe-borne-bas">Bas</span>
+        <button class="coupe-pas" id="coupe-moins" aria-label="Reculer la coupe"><svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></button>
+      </div>
+      <div class="coupe-astuce" id="coupe-astuce"><kbd>clic</kbd> nommer une structure · <kbd>↑</kbd> <kbd>↓</kbd> avancer la coupe · <kbd>glisser</kbd> tourner</div>
+    </div>
+
+    <!-- Calques : préréglages + un interrupteur par système (construit par js/calques.js) -->
+    <dialog id="cq-dialogue" aria-label="Rechercher une structure ou une scène"></dialog>
+    <aside id="calques" class="calques"></aside>
+
+    <aside id="fiche-sys" class="fiche fiche-sys" hidden>
+      <button class="fermer" aria-label="Fermer">×</button>
+      <div class="fiche-groupe fs-groupe"></div>
+      <h2 class="fiche-titre fs-titre"></h2>
+      <div class="fs-en gris"></div>
+      <div class="fs-actions">
+        <button class="mini fs-isoler">Isoler</button>
+        <button class="mini fs-masquer">Masquer</button>
+        <button class="mini fs-insertions" hidden>Insertions osseuses</button>
+      </div>
+      <p class="fs-legende-ins" hidden><span class="pt rouge"></span>Origine <span class="pt bleu"></span>Terminaison</p>
+      <div class="fs-niv"></div>
+      <p class="fiche-texte fs-indice"></p>
+      <div class="fs-contenu"></div>
+      <button class="bouton-or fs-quiz"></button>
+    </aside>
+
+    <aside id="fiche-os" class="fiche" hidden>
+      <button class="fermer" aria-label="Fermer">×</button>
+      <div class="fiche-groupe"></div>
+      <h2 class="fiche-titre"></h2>
+      <div class="fiche-actions"></div>
+      <p class="fiche-texte"></p>
+      <button class="bouton-or" id="fiche-irm" hidden>Ouvrir l'IRM du genou →</button>
+      <button class="bouton-or secondaire" id="fiche-irm3d" hidden>Voir l'IRM segmentée en 3D</button>
+      <button class="bouton-or secondaire" id="fiche-vhf" hidden>Voir le Visible Human (muscles réels)</button>
+      <div class="fiche-reperes"></div>
+    </aside>
+
+    <aside id="panneau-irm3d" class="panneau-irm3d" hidden>
+      <div class="pc-tete"><h3>IRM segmentée · genou droit</h3><button class="fermer" id="irm3d-fermer" aria-label="Fermer">×</button></div>
+      <p class="gris pc-aide">Structures segmentées sur l'IRM (cas d'entraînement OAIZIB 407), placées sur le modèle par recalage des os.</p>
+      <label class="irm3d-za"><input type="checkbox" id="irm3d-za" checked> Os du modèle en transparence</label>
+      <ul id="irm3d-liste"></ul>
+    </aside>
+    <div id="survol" class="bulle" hidden></div>
+    <div id="bandeau-pose" class="bandeau-pose" hidden>
+      <div><b>Poser : <span class="bp-nom"></span></b><div class="bp-consigne gris"></div></div>
+      <button class="mini bp-annuler">Annuler</button>
+    </div>
+
+    <div class="aide">
+      <span><kbd>glisser</kbd> tourner</span>
+      <span><kbd>molette</kbd> zoomer</span>
+      <span><kbd>clic droit</kbd> déplacer</span>
+      <button id="vue-face" class="mini">Vue de face</button>
+      <button type="button" class="mini bouton-detail" data-detail aria-pressed="false" title="Afficher les segments pulmonaires et les segments du foie" hidden>Segments</button>
+    </div>
+
+    <!-- Mode Quiz « Tape-le » (construit par js/quiz.js) -->
+    <div id="quiz" hidden></div>
+
+    <div id="chargement" class="chargement"><div class="spin"></div><span>Chargement du squelette…</span></div>
+    <div id="voile" class="voile"></div>
+  </section>
+
+  <!-- ======== Visionneuse IRM ======== -->
+  <section id="irm" hidden>
+    <header class="barre irm-barre">
+      <button id="retour" class="lien">← Squelette</button>
+      <div class="marque petit">Genou · <span class="gris">IRM 3T 3D DESS (cas d'entraînement OAIZIB 407)</span></div>
+      <div class="plans" role="tablist">
+        <button data-plan="sag" class="plan actif">Sagittal</button>
+        <button data-plan="cor" class="plan">Coronal</button>
+        <button data-plan="ax" class="plan">Axial</button>
+      </div>
+    </header>
+
+    <aside class="liste">
+      <div class="liste-tete">
+        <h3>Structures</h3>
+        <div class="reglages">
+          <label><input type="checkbox" id="opt-remplir" checked> Remplissage</label>
+          <label><input type="checkbox" id="opt-contour" checked> Contours</label>
+          <label class="curseur">Opacité <input type="range" id="opt-opacite" min="0" max="100" value="35"></label>
+        </div>
+      </div>
+      <div id="liste-structures"></div>
+    </aside>
+
+    <main class="vue">
+      <canvas id="coupe"></canvas>
+      <div id="survol-irm" class="bulle" hidden></div>
+      <div class="vue-bas">
+        <input type="range" id="curseur-coupe" min="0" max="100" value="50">
+        <span id="num-coupe" class="gris"></span>
+      </div>
+      <div class="vue-aide gris"><kbd>molette</kbd> coupes · <kbd>⌘ / Ctrl + molette</kbd> zoom · <kbd>glisser</kbd> déplacer · <kbd>double-clic</kbd> recentrer</div>
+      <div id="chargement-irm" class="chargement"><div class="spin"></div><span>Chargement de l'IRM…</span></div>
+    </main>
+
+    <aside id="fiche-structure" class="fiche fiche-irm" hidden>
+      <button class="fermer" aria-label="Fermer">×</button>
+      <div class="fiche-groupe"></div>
+      <h2 class="fiche-titre"></h2>
+      <div class="fiche-corps"></div>
+    </aside>
+  </section>
+</div><script>(function(a,f){let l;try{l=JSON.parse(sessionStorage.getItem(a)||"{}")}catch{return}const n=l?.[f||history.state?.__TSR_key];let c=!1;for(const t in n){const e=n[t],o=e?.scrollX,s=e?.scrollY;if(Number.isFinite(o)&&Number.isFinite(s)){if(t==="window")scrollTo(o,s),c=!0;else if(t)try{const r=document.querySelector(t);r&&(r.scrollLeft=o,r.scrollTop=s)}catch{}}}if(c)return;const i=location.hash.slice(1);if(i){const t=history.state?.__hashScrollIntoViewOptions??!0;if(t){const e=document.getElementById(i);e&&e.scrollIntoView(t)}return}scrollTo(0,0)})("tsr-scroll-restoration-v1_3");document.currentScript.remove()</script><!--/$--><div class="signalement-flottant dark fixed z-[9998] right-3 bottom-[calc(124px+env(safe-area-inset-bottom))] min-[761px]:right-4 min-[761px]:bottom-11 flex flex-col items-end"><button type="button" aria-expanded="false" aria-label="Signaler un bug ou une erreur" title="Signaler un bug ou une erreur" class="group flex h-10 items-center gap-2 rounded-full border border-foreground/25 bg-card/90 px-3 text-sm font-medium text-card-foreground shadow-lg backdrop-blur transition-colors hover:border-or hover:text-or-clair"><svg viewBox="0 0 24 24" class="h-[18px] w-[18px]" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 21V4M5 4h12l-2.5 4.5L17 13H5"></path></svg><span class="hidden min-[761px]:inline">Signaler</span></button></div><div class="ea-langue-flottant" translate="no"></div><script data-tsr-stream-part="">(self.$R=self.$R||{})["tsr"]=[];self.$_TSR={h(){this.hydrated=!0,this.c()},e(){this.streamEnded=!0,this.c()},c(){this.hydrated&&this.streamEnded&&(delete self.$_TSR,delete self.$R.tsr)},p(e){this.initialized?e():this.buffer.push(e)},buffer:[]};$_TSR.router=($R=>$R[0]={manifest:$R[1]={routes:$R[2]={__root__:$R[3]={preloads:$R[4]=["/assets/index-Bcguwc7q.js","/assets/rolldown-runtime-hePW80VL.js","/assets/versions-public-88MhDVvm.js"],scripts:$R[5]=[$R[6]={attrs:$R[7]={type:"module",async:!0,src:"/assets/index-Bcguwc7q.js"}}]},"/":$R[8]={preloads:$R[9]=["/assets/routes-8RRUHILE.js","/assets/LegacyMount-T__wgRC9.js"]}}},matches:$R[10]=[$R[11]={i:"__root__#",u:1797661995515,s:"success",ssr:!0},$R[12]={i:"##",u:1797661995515,s:"success",ssr:!0}]})($R["tsr"]);$_TSR.e();{let s=document.currentScript,p;while((p=s.previousElementSibling)&&p.hasAttribute('data-tsr-stream-part'))p.remove();s.remove()}</script><script type="module" async="" src="/assets/index-Bcguwc7q.js"></script><script>document.currentScript.remove();/*$tsr-stream-boundary*/</script></body></html>

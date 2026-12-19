@@ -1,0 +1,36 @@
+{
+ "version": "squelette-hd-epaule-g",
+ "titre": "Épaule et bras gauches · 1 mm",
+ "pas_mm": 1.0,
+ "dims": [
+  233,
+  300,
+  152
+ ],
+ "codage": "rle-varint-u16",
+ "fichier": "squelette-hd-epaule-g.bin",
+ "structures": {
+  "134": {
+   "nom": "Clavicule gauche",
+   "g": "Membre supérieur",
+   "sg": "Membre supérieur",
+   "t": "os",
+   "n": 26335
+  },
+  "135": {
+   "nom": "Scapula gauche",
+   "g": "Membre supérieur",
+   "sg": "Membre supérieur",
+   "t": "os",
+   "n": 81410
+  },
+  "136": {
+   "nom": "Humérus gauche",
+   "g": "Membre supérieur",
+   "sg": "Membre supérieur",
+   "t": "os",
+   "n": 150151
+  }
+ },
+ "source": "Visible Human (femme), U.S. National Library of Medicine ; segmentation des os BoneHub, CC BY 4.0"
+}

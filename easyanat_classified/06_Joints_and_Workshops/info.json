@@ -1,0 +1,62 @@
+{
+  "folder": "06_Joints_and_Workshops",
+  "file_count": 5,
+  "total_mb": 4.364,
+  "items": [
+    {
+      "title": "Workshop Base",
+      "description": "Base 3D mesh for interactive anatomy workshop views.",
+      "filename": "base.glb",
+      "folder": "06_Joints_and_Workshops",
+      "source_url": "https://easyanat.com/assets/ateliers/base.glb",
+      "bytes": 776900,
+      "mb": 0.741,
+      "content_type": "model/gltf-binary",
+      "status": "downloaded"
+    },
+    {
+      "title": "Orbit Workshop",
+      "description": "Detailed orbital cavity anatomy workshop.",
+      "filename": "orbite.glb",
+      "folder": "06_Joints_and_Workshops",
+      "source_url": "https://easyanat.com/assets/ateliers/orbite.glb",
+      "bytes": 229004,
+      "mb": 0.218,
+      "content_type": "model/gltf-binary",
+      "status": "downloaded"
+    },
+    {
+      "title": "Plexus Workshop",
+      "description": "Detailed nerve plexus anatomy workshop.",
+      "filename": "plexus.glb",
+      "folder": "06_Joints_and_Workshops",
+      "source_url": "https://easyanat.com/assets/ateliers/plexus.glb",
+      "bytes": 141580,
+      "mb": 0.135,
+      "content_type": "model/gltf-binary",
+      "status": "downloaded"
+    },
+    {
+      "title": "Knee 3D Segmented MRI",
+      "description": "OAIZIB training case 407 right knee 3D segmented MRI mesh.",
+      "filename": "genou407_irm3d.glb",
+      "folder": "06_Joints_and_Workshops",
+      "source_url": "https://easyanat.com/assets/genou407_irm3d.glb",
+      "bytes": 1803956,
+      "mb": 1.72,
+      "content_type": "model/gltf-binary",
+      "status": "downloaded"
+    },
+    {
+      "title": "Joints & Ligaments",
+      "description": "Articular cartilages, capsules, and ligaments.",
+      "filename": "sys_articulations.glb",
+      "folder": "06_Joints_and_Workshops",
+      "source_url": "https://easyanat.com/assets/systemes/sys_articulations.glb",
+      "bytes": 1625604,
+      "mb": 1.55,
+      "content_type": "model/gltf-binary",
+      "status": "downloaded"
+    }
+  ]
+}

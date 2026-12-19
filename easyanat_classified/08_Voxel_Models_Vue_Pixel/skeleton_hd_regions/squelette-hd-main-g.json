@@ -1,0 +1,155 @@
+{
+ "version": "squelette-hd-main-g",
+ "titre": "Avant-bras et main gauches · 1 mm",
+ "pas_mm": 1.0,
+ "dims": [
+  167,
+  318,
+  245
+ ],
+ "codage": "rle-varint-u16",
+ "fichier": "squelette-hd-main-g.bin",
+ "structures": {
+  "35": {
+   "nom": "Scaphoïde gauche",
+   "g": "Main",
+   "sg": "Main",
+   "t": "os",
+   "n": 2724
+  },
+  "36": {
+   "nom": "Lunatum gauche",
+   "g": "Main",
+   "sg": "Main",
+   "t": "os",
+   "n": 1887
+  },
+  "37": {
+   "nom": "Triquétrum gauche",
+   "g": "Main",
+   "sg": "Main",
+   "t": "os",
+   "n": 1483
+  },
+  "38": {
+   "nom": "Capitatum gauche",
+   "g": "Main",
+   "sg": "Main",
+   "t": "os",
+   "n": 3201
+  },
+  "39": {
+   "nom": "Hamatum gauche",
+   "g": "Main",
+   "sg": "Main",
+   "t": "os",
+   "n": 2277
+  },
+  "40": {
+   "nom": "Pisiforme gauche",
+   "g": "Main",
+   "sg": "Main",
+   "t": "os",
+   "n": 817
+  },
+  "41": {
+   "nom": "Trapèze gauche",
+   "g": "Main",
+   "sg": "Main",
+   "t": "os",
+   "n": 2263
+  },
+  "42": {
+   "nom": "Trapézoïde gauche",
+   "g": "Main",
+   "sg": "Main",
+   "t": "os",
+   "n": 670
+  },
+  "43": {
+   "nom": "Métacarpien 1 gauche",
+   "g": "Main",
+   "sg": "Main",
+   "t": "os",
+   "n": 5332
+  },
+  "44": {
+   "nom": "Métacarpien 2 gauche",
+   "g": "Main",
+   "sg": "Main",
+   "t": "os",
+   "n": 6932
+  },
+  "45": {
+   "nom": "Métacarpien 3 gauche",
+   "g": "Main",
+   "sg": "Main",
+   "t": "os",
+   "n": 6854
+  },
+  "46": {
+   "nom": "Métacarpien 4 gauche",
+   "g": "Main",
+   "sg": "Main",
+   "t": "os",
+   "n": 4093
+  },
+  "47": {
+   "nom": "Métacarpien 5 gauche",
+   "g": "Main",
+   "sg": "Main",
+   "t": "os",
+   "n": 3938
+  },
+  "48": {
+   "nom": "Phalanges du 1er doigt gauche",
+   "g": "Main",
+   "sg": "Main",
+   "t": "os",
+   "n": 3992
+  },
+  "49": {
+   "nom": "Phalanges du 2e doigt gauche",
+   "g": "Main",
+   "sg": "Main",
+   "t": "os",
+   "n": 5653
+  },
+  "50": {
+   "nom": "Phalanges du 3e doigt gauche",
+   "g": "Main",
+   "sg": "Main",
+   "t": "os",
+   "n": 6918
+  },
+  "51": {
+   "nom": "Phalanges du 4e doigt gauche",
+   "g": "Main",
+   "sg": "Main",
+   "t": "os",
+   "n": 6002
+  },
+  "52": {
+   "nom": "Phalanges du 5e doigt gauche",
+   "g": "Main",
+   "sg": "Main",
+   "t": "os",
+   "n": 3563
+  },
+  "137": {
+   "nom": "Radius gauche",
+   "g": "Membre supérieur",
+   "sg": "Membre supérieur",
+   "t": "os",
+   "n": 38045
+  },
+  "138": {
+   "nom": "Ulna gauche",
+   "g": "Membre supérieur",
+   "sg": "Membre supérieur",
+   "t": "os",
+   "n": 41488
+  }
+ },
+ "source": "Visible Human (femme), U.S. National Library of Medicine ; segmentation des os BoneHub, CC BY 4.0"
+}

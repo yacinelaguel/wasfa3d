@@ -1,0 +1,78 @@
+{
+ "version": "squelette-hd-tete",
+ "titre": "Tête et cou · 1 mm",
+ "pas_mm": 1.0,
+ "dims": [
+  149,
+  274,
+  199
+ ],
+ "codage": "rle-varint-u16",
+ "fichier": "squelette-hd-tete.bin",
+ "structures": {
+  "81": {
+   "nom": "Crâne et massif facial",
+   "g": "Crâne",
+   "sg": "Crâne",
+   "t": "os",
+   "n": 610769
+  },
+  "82": {
+   "nom": "Mandibule",
+   "g": "Crâne",
+   "sg": "Crâne",
+   "t": "os",
+   "n": 48299
+  },
+  "83": {
+   "nom": "Atlas (C1)",
+   "g": "Rachis",
+   "sg": "Rachis",
+   "t": "os",
+   "n": 16160
+  },
+  "84": {
+   "nom": "Axis (C2)",
+   "g": "Rachis",
+   "sg": "Rachis",
+   "t": "os",
+   "n": 16334
+  },
+  "85": {
+   "nom": "Vertèbre C3",
+   "g": "Rachis",
+   "sg": "Rachis",
+   "t": "os",
+   "n": 9485
+  },
+  "86": {
+   "nom": "Vertèbre C4",
+   "g": "Rachis",
+   "sg": "Rachis",
+   "t": "os",
+   "n": 9079
+  },
+  "87": {
+   "nom": "Vertèbre C5",
+   "g": "Rachis",
+   "sg": "Rachis",
+   "t": "os",
+   "n": 10141
+  },
+  "88": {
+   "nom": "Vertèbre C6",
+   "g": "Rachis",
+   "sg": "Rachis",
+   "t": "os",
+   "n": 11465
+  },
+  "89": {
+   "nom": "Vertèbre C7",
+   "g": "Rachis",
+   "sg": "Rachis",
+   "t": "os",
+   "n": 16091
+  }
+ },
+ "source": "Visible Human (femme), U.S. National Library of Medicine ; segmentation des os BoneHub, CC BY 4.0"
+}

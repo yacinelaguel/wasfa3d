@@ -1,0 +1,3581 @@
+{
+  "source": "https://easyanat.com",
+  "scripts_scanned": 129,
+  "js_lesson_chunks_count": 58,
+  "js_lesson_chunks": [
+    {
+      "url": "https://easyanat.com/assets/faits_structure-CmU92g53.js",
+      "file": "assets_faits_structure-CmU92g53.js",
+      "bytes": 2436178,
+      "keywords": [
+        "vascularisation",
+        "innervation",
+        "terminaison",
+        "clinique",
+        "externat",
+        "extraits",
+        "youtube",
+        "trost",
+        "origine",
+        "insertion",
+        "abaisseur",
+        "septum nasal"
+      ]
+    },
+    {
+      "url": "https://easyanat.com/assets/ar-DTXuaQD9.js",
+      "file": "assets_ar-DTXuaQD9.js",
+      "bytes": 689116,
+      "keywords": [
+        "vascularisation",
+        "innervation",
+        "terminaison",
+        "clinique",
+        "trost",
+        "origine",
+        "insertion",
+        "abaisseur",
+        "septum nasal"
+      ]
+    },
+    {
+      "url": "https://easyanat.com/assets/de-UBpVLQjR.js",
+      "file": "assets_de-UBpVLQjR.js",
+      "bytes": 557896,
+      "keywords": [
+        "vascularisation",
+        "innervation",
+        "terminaison",
+        "clinique",
+        "trost",
+        "origine",
+        "insertion",
+        "abaisseur",
+        "septum nasal"
+      ]
+    },
+    {
+      "url": "https://easyanat.com/assets/es-z44yb2-u.js",
+      "file": "assets_es-z44yb2-u.js",
+      "bytes": 567076,
+      "keywords": [
+        "vascularisation",
+        "innervation",
+        "terminaison",
+        "clinique",
+        "trost",
+        "origine",
+        "insertion",
+        "abaisseur",
+        "septum nasal"
+      ]
+    },
+    {
+      "url": "https://easyanat.com/assets/hi-IRXPkMPN.js",
+      "file": "assets_hi-IRXPkMPN.js",
+      "bytes": 906399,
+      "keywords": [
+        "vascularisation",
+        "innervation",
+        "terminaison",
+        "clinique",
+        "trost",
+        "origine",
+        "insertion",
+        "abaisseur",
+        "septum nasal"
+      ]
+    },
+    {
+      "url": "https://easyanat.com/assets/ja-D7_N0XGG.js",
+      "file": "assets_ja-D7_N0XGG.js",
+      "bytes": 514897,
+      "keywords": [
+        "vascularisation",
+        "innervation",
+        "terminaison",
+        "clinique",
+        "trost",
+        "origine",
+        "insertion",
+        "abaisseur",
+        "septum nasal"
+      ]
+    },
+    {
+      "url": "https://easyanat.com/assets/ko-3Mq4xIFg.js",
+      "file": "assets_ko-3Mq4xIFg.js",
+      "bytes": 544317,
+      "keywords": [
+        "vascularisation",
+        "innervation",
+        "terminaison",
+        "clinique",
+        "trost",
+        "origine",
+        "insertion",
+        "abaisseur",
+        "septum nasal"
+      ]
+    },
+    {
+      "url": "https://easyanat.com/assets/pt-wEBnt21b.js",
+      "file": "assets_pt-wEBnt21b.js",
+      "bytes": 553876,
+      "keywords": [
+        "vascularisation",
+        "innervation",
+        "terminaison",
+        "clinique",
+        "trost",
+        "origine",
+        "insertion",
+        "abaisseur",
+        "septum nasal"
+      ]
+    },
+    {
+      "url": "https://easyanat.com/assets/zh-D6RmyB09.js",
+      "file": "assets_zh-D6RmyB09.js",
+      "bytes": 478603,
+      "keywords": [
+        "vascularisation",
+        "innervation",
+        "terminaison",
+        "clinique",
+        "trost",
+        "origine",
+        "insertion",
+        "abaisseur",
+        "septum nasal"
+      ]
+    },
+    {
+      "url": "https://easyanat.com/assets/index_anatomique-DI9osLgB.js",
+      "file": "assets_index_anatomique-DI9osLgB.js",
+      "bytes": 4158465,
+      "keywords": [
+        "vascularisation",
+        "innervation",
+        "terminaison",
+        "trost",
+        "origine",
+        "insertion",
+        "abaisseur",
+        "septum nasal"
+      ]
+    },
+    {
+      "url": "https://easyanat.com/assets/fiche_scapula-CQbGUBbJ.js",
+      "file": "assets_fiche_scapula-CQbGUBbJ.js",
+      "bytes": 655610,
+      "keywords": [
+        "vascularisation",
+        "terminaison",
+        "clinique",
+        "origine",
+        "insertion",
+        "abaisseur",
+        "septum nasal"
+      ]
+    },
+    {
+      "url": "https://easyanat.com/assets/os_fiches_donnees-yp3zl-gy.js",
+      "file": "assets_os_fiches_donnees-yp3zl-gy.js",
+      "bytes": 273678,
+      "keywords": [
+        "vascularisation",
+        "innervation",
+        "clinique",
+        "trost",
+        "origine",
+        "insertion",
+        "septum nasal"
+      ]
+    },
+    {
+      "url": "https://easyanat.com/assets/calques-Cq6CdrVp.js",
+      "file": "assets_calques-Cq6CdrVp.js",
+      "bytes": 401250,
+      "keywords": [
+        "vascularisation",
+        "innervation",
+        "terminaison",
+        "trost",
+        "origine",
+        "insertion"
+      ]
+    },
+    {
+      "url": "https://easyanat.com/assets/reperes_faits-BMIf8-Xo.js",
+      "file": "assets_reperes_faits-BMIf8-Xo.js",
+      "bytes": 7848,
+      "keywords": [
+        "terminaison",
+        "clinique",
+        "trost",
+        "origine",
+        "insertion"
+      ]
+    },
+    {
+      "url": "https://easyanat.com/assets/ouvrir-C_2POP1N.js",
+      "file": "assets_ouvrir-C_2POP1N.js",
+      "bytes": 40802,
+      "keywords": [
+        "innervation",
+        "clinique",
+        "origine",
+        "insertion",
+        "abaisseur"
+      ]
+    },
+    {
+      "url": "https://easyanat.com/assets/bassett_en-Dr_KGAbt.js",
+      "file": "assets_bassett_en-Dr_KGAbt.js",
+      "bytes": 230010,
+      "keywords": [
+        "terminaison",
+        "trost",
+        "origine",
+        "insertion",
+        "septum nasal"
+      ]
+    },
+    {
+      "url": "https://easyanat.com/assets/credits-5VBR1nGb.js",
+      "file": "assets_credits-5VBR1nGb.js",
+      "bytes": 18543,
+      "keywords": [
+        "clinique",
+        "extraits",
+        "youtube",
+        "trost"
+      ]
+    },
+    {
+      "url": "https://easyanat.com/assets/routes-8RRUHILE.js",
+      "file": "assets_routes-8RRUHILE.js",
+      "bytes": 29025,
+      "keywords": [
+        "terminaison",
+        "trost",
+        "origine",
+        "insertion"
+      ]
+    },
+    {
+      "url": "https://easyanat.com/assets/accueil-DhSt_Usc.js",
+      "file": "assets_accueil-DhSt_Usc.js",
+      "bytes": 227280,
+      "keywords": [
+        "clinique",
+        "trost",
+        "origine",
+        "insertion"
+      ]
+    },
+    {
+      "url": "https://easyanat.com/assets/mouvements-Dkg7wZCm.js",
+      "file": "assets_mouvements-Dkg7wZCm.js",
+      "bytes": 268573,
+      "keywords": [
+        "innervation",
+        "clinique",
+        "origine",
+        "insertion"
+      ]
+    },
+    {
+      "url": "https://easyanat.com/assets/os-C0UMomP-.js",
+      "file": "assets_os-C0UMomP-.js",
+      "bytes": 18851,
+      "keywords": [
+        "vascularisation",
+        "clinique",
+        "origine",
+        "insertion"
+      ]
+    },
+    {
+      "url": "https://easyanat.com/assets/mouvements_calcul.worker-BTfi7W5k.js",
+      "file": "assets_mouvements_calcul.worker-BTfi7W5k.js",
+      "bytes": 381132,
+      "keywords": [
+        "innervation",
+        "clinique",
+        "origine",
+        "insertion"
+      ]
+    },
+    {
+      "url": "https://easyanat.com/assets/reperes_complements-CmExXznA.js",
+      "file": "assets_reperes_complements-CmExXznA.js",
+      "bytes": 33692,
+      "keywords": [
+        "terminaison",
+        "clinique",
+        "origine",
+        "insertion"
+      ]
+    },
+    {
+      "url": "https://easyanat.com/assets/scenes-nhooDDax.js",
+      "file": "assets_scenes-nhooDDax.js",
+      "bytes": 81062,
+      "keywords": [
+        "terminaison",
+        "origine",
+        "insertion"
+      ]
+    },
+    {
+      "url": "https://easyanat.com/assets/os_fiches-BjiW0cyP.js",
+      "file": "assets_os_fiches-BjiW0cyP.js",
+      "bytes": 10547,
+      "keywords": [
+        "clinique",
+        "youtube",
+        "trost"
+      ]
+    },
+    {
+      "url": "https://easyanat.com/assets/quiz_niveaux-BPYQpsKj.js",
+      "file": "assets_quiz_niveaux-BPYQpsKj.js",
+      "bytes": 74054,
+      "keywords": [
+        "terminaison",
+        "origine",
+        "insertion"
+      ]
+    },
+    {
+      "url": "https://easyanat.com/assets/index-Bcguwc7q.js",
+      "file": "assets_index-Bcguwc7q.js",
+      "bytes": 614753,
+      "keywords": [
+        "trost",
+        "insertion"
+      ]
+    },
+    {
+      "url": "https://easyanat.com/assets/versions-public-88MhDVvm.js",
+      "file": "assets_versions-public-88MhDVvm.js",
+      "bytes": 208523,
+      "keywords": [
+        "clinique",
+        "insertion"
+      ]
+    },
+    {
+      "url": "https://easyanat.com/assets/chaine_trost-uN3tglj5.js",
+      "file": "assets_chaine_trost-uN3tglj5.js",
+      "bytes": 79,
+      "keywords": [
+        "youtube",
+        "trost"
+      ]
+    },
+    {
+      "url": "https://easyanat.com/assets/scenes-radio-CvOljpIp.js",
+      "file": "assets_scenes-radio-CvOljpIp.js",
+      "bytes": 44247,
+      "keywords": [
+        "origine",
+        "insertion"
+      ]
+    },
+    {
+      "url": "https://easyanat.com/assets/dissection_catalogue-GDFPbvPN.js",
+      "file": "assets_dissection_catalogue-GDFPbvPN.js",
+      "bytes": 29731,
+      "keywords": [
+        "trost",
+        "origine"
+      ]
+    },
+    {
+      "url": "https://easyanat.com/assets/legendes_craniennes-CcX2LTCZ.js",
+      "file": "assets_legendes_craniennes-CcX2LTCZ.js",
+      "bytes": 29045,
+      "keywords": [
+        "innervation",
+        "abaisseur"
+      ]
+    },
+    {
+      "url": "https://easyanat.com/assets/locale-BFp8ShrJ.js",
+      "file": "assets_locale-BFp8ShrJ.js",
+      "bytes": 87541,
+      "keywords": [
+        "trost",
+        "origine"
+      ]
+    },
+    {
+      "url": "https://easyanat.com/assets/oeil-C00dIIE4.js",
+      "file": "assets_oeil-C00dIIE4.js",
+      "bytes": 16263,
+      "keywords": [
+        "clinique",
+        "origine"
+      ]
+    },
+    {
+      "url": "https://easyanat.com/assets/mannequin-DSrGScQz.js",
+      "file": "assets_mannequin-DSrGScQz.js",
+      "bytes": 14273,
+      "keywords": [
+        "clinique",
+        "origine"
+      ]
+    },
+    {
+      "url": "https://easyanat.com/assets/la-n3VrG7Nl.js",
+      "file": "assets_la-n3VrG7Nl.js",
+      "bytes": 33540,
+      "keywords": [
+        "origine",
+        "septum nasal"
+      ]
+    },
+    {
+      "url": "https://easyanat.com/assets/bibliotheque-_aHqY4zI.js",
+      "file": "assets_bibliotheque-_aHqY4zI.js",
+      "bytes": 18526,
+      "keywords": [
+        "trost"
+      ]
+    },
+    {
+      "url": "https://easyanat.com/assets/autre-CgimreH-.js",
+      "file": "assets_autre-CgimreH-.js",
+      "bytes": 7283,
+      "keywords": [
+        "trost"
+      ]
+    },
+    {
+      "url": "https://easyanat.com/assets/quiz_scene-Nimph_R7.js",
+      "file": "assets_quiz_scene-Nimph_R7.js",
+      "bytes": 19104,
+      "keywords": [
+        "insertion"
+      ]
+    },
+    {
+      "url": "https://easyanat.com/assets/mobile-CEMNc6V0.js",
+      "file": "assets_mobile-CEMNc6V0.js",
+      "bytes": 4931,
+      "keywords": [
+        "insertion"
+      ]
+    },
+    {
+      "url": "https://easyanat.com/assets/cubes-BtZytxOd.js",
+      "file": "assets_cubes-BtZytxOd.js",
+      "bytes": 66812,
+      "keywords": [
+        "clinique"
+      ]
+    },
+    {
+      "url": "https://easyanat.com/assets/vues_structure-Cmn1MTyY.js",
+      "file": "assets_vues_structure-Cmn1MTyY.js",
+      "bytes": 8676,
+      "keywords": [
+        "trost"
+      ]
+    },
+    {
+      "url": "https://easyanat.com/assets/fiche_anatomique-7lrj2Op9.js",
+      "file": "assets_fiche_anatomique-7lrj2Op9.js",
+      "bytes": 4138,
+      "keywords": [
+        "trost"
+      ]
+    },
+    {
+      "url": "https://easyanat.com/assets/dissection-DuQCLaaE.js",
+      "file": "assets_dissection-DuQCLaaE.js",
+      "bytes": 30765,
+      "keywords": [
+        "trost"
+      ]
+    },
+    {
+      "url": "https://easyanat.com/assets/modele_bibliotheque-CU_Og-nC.js",
+      "file": "assets_modele_bibliotheque-CU_Og-nC.js",
+      "bytes": 1782,
+      "keywords": [
+        "insertion"
+      ]
+    },
+    {
+      "url": "https://easyanat.com/assets/materiau_tissu-Gpk-Mx62.js",
+      "file": "assets_materiau_tissu-Gpk-Mx62.js",
+      "bytes": 86783,
+      "keywords": [
+        "origine"
+      ]
+    },
+    {
+      "url": "https://easyanat.com/assets/quiz-CVacJCj-.js",
+      "file": "assets_quiz-CVacJCj-.js",
+      "bytes": 165784,
+      "keywords": [
+        "clinique"
+      ]
+    },
+    {
+      "url": "https://easyanat.com/assets/recherche_imagerie-CgD8CB1N.js",
+      "file": "assets_recherche_imagerie-CgD8CB1N.js",
+      "bytes": 10438,
+      "keywords": [
+        "trost"
+      ]
+    },
+    {
+      "url": "https://easyanat.com/assets/mouvements_surfaces-BccPIEVe.js",
+      "file": "assets_mouvements_surfaces-BccPIEVe.js",
+      "bytes": 3567,
+      "keywords": [
+        "origine"
+      ]
+    },
+    {
+      "url": "https://easyanat.com/assets/mouvements_pistes_calcul-BoCO5mNq.js",
+      "file": "assets_mouvements_pistes_calcul-BoCO5mNq.js",
+      "bytes": 7992,
+      "keywords": [
+        "origine"
+      ]
+    },
+    {
+      "url": "https://easyanat.com/assets/mouvements_pistes.worker-DTLWCx6F.js",
+      "file": "assets_mouvements_pistes.worker-DTLWCx6F.js",
+      "bytes": 229042,
+      "keywords": [
+        "origine"
+      ]
+    },
+    {
+      "url": "https://easyanat.com/assets/perles-DZn1zj9t.js",
+      "file": "assets_perles-DZn1zj9t.js",
+      "bytes": 1512,
+      "keywords": [
+        "clinique"
+      ]
+    },
+    {
+      "url": "https://easyanat.com/assets/lexique_mannequin-WwZhbwEI.js",
+      "file": "assets_lexique_mannequin-WwZhbwEI.js",
+      "bytes": 32165,
+      "keywords": [
+        "septum nasal"
+      ]
+    },
+    {
+      "url": "https://easyanat.com/assets/oreille-D_MNL3OS.js",
+      "file": "assets_oreille-D_MNL3OS.js",
+      "bytes": 9710,
+      "keywords": [
+        "innervation"
+      ]
+    },
+    {
+      "url": "https://easyanat.com/assets/base_native-mHbTc40P.js",
+      "file": "assets_base_native-mHbTc40P.js",
+      "bytes": 1660,
+      "keywords": [
+        "origine"
+      ]
+    },
+    {
+      "url": "https://easyanat.com/assets/cardio-CJOrgQZn.js",
+      "file": "assets_cardio-CJOrgQZn.js",
+      "bytes": 25924,
+      "keywords": [
+        "origine"
+      ]
+    },
+    {
+      "url": "https://easyanat.com/assets/nerfs_craniens-B21ncJEv.js",
+      "file": "assets_nerfs_craniens-B21ncJEv.js",
+      "bytes": 6724,
+      "keywords": [
+        "origine"
+      ]
+    },
+    {
+      "url": "https://easyanat.com/assets/raccords-BQGGKq5X.js",
+      "file": "assets_raccords-BQGGKq5X.js",
+      "bytes": 6154,
+      "keywords": [
+        "origine"
+      ]
+    }
+  ],
+  "json_files_saved": 422,
+  "json_files": [
+    {
+      "path": "/assets/atlas/catalogue-d45bdd4db7b4.json",
+      "url": "https://easyanat.com/assets/atlas/catalogue-d45bdd4db7b4.json",
+      "file": "assets_atlas_catalogue-d45bdd4db7b4.json",
+      "bytes": 519881,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-a-ar-a10477fd9a8e.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-a-ar-a10477fd9a8e.json",
+      "file": "assets_atlas_fiches-a-ar-a10477fd9a8e.json",
+      "bytes": 429583,
+      "indexed": 131
+    },
+    {
+      "path": "/assets/atlas/fiches-a-de-d66132607c8e.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-a-de-d66132607c8e.json",
+      "file": "assets_atlas_fiches-a-de-d66132607c8e.json",
+      "bytes": 314740,
+      "indexed": 131
+    },
+    {
+      "path": "/assets/atlas/fiches-a-en-c50cc501f689.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-a-en-c50cc501f689.json",
+      "file": "assets_atlas_fiches-a-en-c50cc501f689.json",
+      "bytes": 304519,
+      "indexed": 36
+    },
+    {
+      "path": "/assets/atlas/fiches-a-es-01fc405beea6.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-a-es-01fc405beea6.json",
+      "file": "assets_atlas_fiches-a-es-01fc405beea6.json",
+      "bytes": 316586,
+      "indexed": 58
+    },
+    {
+      "path": "/assets/atlas/fiches-a-fr-84230921019c.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-a-fr-84230921019c.json",
+      "file": "assets_atlas_fiches-a-fr-84230921019c.json",
+      "bytes": 319822,
+      "indexed": 37
+    },
+    {
+      "path": "/assets/atlas/fiches-a-hi-8e1ee897bd66.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-a-hi-8e1ee897bd66.json",
+      "file": "assets_atlas_fiches-a-hi-8e1ee897bd66.json",
+      "bytes": 673075,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-a-ja-e27bdee5aa50.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-a-ja-e27bdee5aa50.json",
+      "file": "assets_atlas_fiches-a-ja-e27bdee5aa50.json",
+      "bytes": 290681,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-a-ko-076a32c0ff94.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-a-ko-076a32c0ff94.json",
+      "file": "assets_atlas_fiches-a-ko-076a32c0ff94.json",
+      "bytes": 287369,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-a-la-feedf25d2480.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-a-la-feedf25d2480.json",
+      "file": "assets_atlas_fiches-a-la-feedf25d2480.json",
+      "bytes": 304642,
+      "indexed": 1
+    },
+    {
+      "path": "/assets/atlas/fiches-a-pt-e5a6c4ea67f9.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-a-pt-e5a6c4ea67f9.json",
+      "file": "assets_atlas_fiches-a-pt-e5a6c4ea67f9.json",
+      "bytes": 306800,
+      "indexed": 5
+    },
+    {
+      "path": "/assets/atlas/fiches-a-zh-a6b33ecd0e69.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-a-zh-a6b33ecd0e69.json",
+      "file": "assets_atlas_fiches-a-zh-a6b33ecd0e69.json",
+      "bytes": 230306,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-b-ar-b846d3fa3280.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-b-ar-b846d3fa3280.json",
+      "file": "assets_atlas_fiches-b-ar-b846d3fa3280.json",
+      "bytes": 74258,
+      "indexed": 19
+    },
+    {
+      "path": "/assets/atlas/fiches-b-de-ef066285a6e0.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-b-de-ef066285a6e0.json",
+      "file": "assets_atlas_fiches-b-de-ef066285a6e0.json",
+      "bytes": 53362,
+      "indexed": 19
+    },
+    {
+      "path": "/assets/atlas/fiches-b-en-e647c2d5c348.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-b-en-e647c2d5c348.json",
+      "file": "assets_atlas_fiches-b-en-e647c2d5c348.json",
+      "bytes": 51583,
+      "indexed": 6
+    },
+    {
+      "path": "/assets/atlas/fiches-b-es-3a83b6f09d7f.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-b-es-3a83b6f09d7f.json",
+      "file": "assets_atlas_fiches-b-es-3a83b6f09d7f.json",
+      "bytes": 53876,
+      "indexed": 7
+    },
+    {
+      "path": "/assets/atlas/fiches-b-fr-bf54d0e87e8c.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-b-fr-bf54d0e87e8c.json",
+      "file": "assets_atlas_fiches-b-fr-bf54d0e87e8c.json",
+      "bytes": 54365,
+      "indexed": 5
+    },
+    {
+      "path": "/assets/atlas/fiches-b-hi-0f1487875395.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-b-hi-0f1487875395.json",
+      "file": "assets_atlas_fiches-b-hi-0f1487875395.json",
+      "bytes": 114385,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-b-ja-b8c1e39a03e7.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-b-ja-b8c1e39a03e7.json",
+      "file": "assets_atlas_fiches-b-ja-b8c1e39a03e7.json",
+      "bytes": 49429,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-b-ko-966f61fcac2a.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-b-ko-966f61fcac2a.json",
+      "file": "assets_atlas_fiches-b-ko-966f61fcac2a.json",
+      "bytes": 48573,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-b-la-b991fdbac491.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-b-la-b991fdbac491.json",
+      "file": "assets_atlas_fiches-b-la-b991fdbac491.json",
+      "bytes": 51627,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-b-pt-e2e8d3935402.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-b-pt-e2e8d3935402.json",
+      "file": "assets_atlas_fiches-b-pt-e2e8d3935402.json",
+      "bytes": 52675,
+      "indexed": 1
+    },
+    {
+      "path": "/assets/atlas/fiches-b-zh-62c6b7a1a5f2.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-b-zh-62c6b7a1a5f2.json",
+      "file": "assets_atlas_fiches-b-zh-62c6b7a1a5f2.json",
+      "bytes": 40035,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-c-ar-410d6c09a226.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-c-ar-410d6c09a226.json",
+      "file": "assets_atlas_fiches-c-ar-410d6c09a226.json",
+      "bytes": 333944,
+      "indexed": 103
+    },
+    {
+      "path": "/assets/atlas/fiches-c-de-beb7043aa8b4.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-c-de-beb7043aa8b4.json",
+      "file": "assets_atlas_fiches-c-de-beb7043aa8b4.json",
+      "bytes": 240144,
+      "indexed": 103
+    },
+    {
+      "path": "/assets/atlas/fiches-c-en-1076aa2741f6.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-c-en-1076aa2741f6.json",
+      "file": "assets_atlas_fiches-c-en-1076aa2741f6.json",
+      "bytes": 230671,
+      "indexed": 17
+    },
+    {
+      "path": "/assets/atlas/fiches-c-es-ef4601a254ee.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-c-es-ef4601a254ee.json",
+      "file": "assets_atlas_fiches-c-es-ef4601a254ee.json",
+      "bytes": 239425,
+      "indexed": 41
+    },
+    {
+      "path": "/assets/atlas/fiches-c-fr-185ac6797049.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-c-fr-185ac6797049.json",
+      "file": "assets_atlas_fiches-c-fr-185ac6797049.json",
+      "bytes": 240427,
+      "indexed": 19
+    },
+    {
+      "path": "/assets/atlas/fiches-c-hi-c64e51b04e8c.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-c-hi-c64e51b04e8c.json",
+      "file": "assets_atlas_fiches-c-hi-c64e51b04e8c.json",
+      "bytes": 523607,
+      "indexed": 5
+    },
+    {
+      "path": "/assets/atlas/fiches-c-ja-edbf532b6931.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-c-ja-edbf532b6931.json",
+      "file": "assets_atlas_fiches-c-ja-edbf532b6931.json",
+      "bytes": 222492,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-c-ko-7a80ed8a4b88.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-c-ko-7a80ed8a4b88.json",
+      "file": "assets_atlas_fiches-c-ko-7a80ed8a4b88.json",
+      "bytes": 225931,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-c-la-994040f4e2d7.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-c-la-994040f4e2d7.json",
+      "file": "assets_atlas_fiches-c-la-994040f4e2d7.json",
+      "bytes": 230721,
+      "indexed": 1
+    },
+    {
+      "path": "/assets/atlas/fiches-c-pt-b8eaec2f43bb.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-c-pt-b8eaec2f43bb.json",
+      "file": "assets_atlas_fiches-c-pt-b8eaec2f43bb.json",
+      "bytes": 235864,
+      "indexed": 22
+    },
+    {
+      "path": "/assets/atlas/fiches-c-zh-2f093336bc96.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-c-zh-2f093336bc96.json",
+      "file": "assets_atlas_fiches-c-zh-2f093336bc96.json",
+      "bytes": 179200,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-d-ar-662a479bd835.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-d-ar-662a479bd835.json",
+      "file": "assets_atlas_fiches-d-ar-662a479bd835.json",
+      "bytes": 243990,
+      "indexed": 88
+    },
+    {
+      "path": "/assets/atlas/fiches-d-de-17d3605c7526.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-d-de-17d3605c7526.json",
+      "file": "assets_atlas_fiches-d-de-17d3605c7526.json",
+      "bytes": 173636,
+      "indexed": 86
+    },
+    {
+      "path": "/assets/atlas/fiches-d-en-0d1d4e087960.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-d-en-0d1d4e087960.json",
+      "file": "assets_atlas_fiches-d-en-0d1d4e087960.json",
+      "bytes": 165901,
+      "indexed": 19
+    },
+    {
+      "path": "/assets/atlas/fiches-d-es-ff5a8ea88569.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-d-es-ff5a8ea88569.json",
+      "file": "assets_atlas_fiches-d-es-ff5a8ea88569.json",
+      "bytes": 173246,
+      "indexed": 29
+    },
+    {
+      "path": "/assets/atlas/fiches-d-fr-3a48e620301a.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-d-fr-3a48e620301a.json",
+      "file": "assets_atlas_fiches-d-fr-3a48e620301a.json",
+      "bytes": 173213,
+      "indexed": 18
+    },
+    {
+      "path": "/assets/atlas/fiches-d-hi-850c8947e669.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-d-hi-850c8947e669.json",
+      "file": "assets_atlas_fiches-d-hi-850c8947e669.json",
+      "bytes": 385715,
+      "indexed": 10
+    },
+    {
+      "path": "/assets/atlas/fiches-d-ja-54f6f3d73833.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-d-ja-54f6f3d73833.json",
+      "file": "assets_atlas_fiches-d-ja-54f6f3d73833.json",
+      "bytes": 162485,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-d-ko-67266d6c343b.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-d-ko-67266d6c343b.json",
+      "file": "assets_atlas_fiches-d-ko-67266d6c343b.json",
+      "bytes": 165648,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-d-la-1497297816a6.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-d-la-1497297816a6.json",
+      "file": "assets_atlas_fiches-d-la-1497297816a6.json",
+      "bytes": 165852,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-d-pt-2590e75ddedf.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-d-pt-2590e75ddedf.json",
+      "file": "assets_atlas_fiches-d-pt-2590e75ddedf.json",
+      "bytes": 171622,
+      "indexed": 27
+    },
+    {
+      "path": "/assets/atlas/fiches-d-zh-c488bdca0f60.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-d-zh-c488bdca0f60.json",
+      "file": "assets_atlas_fiches-d-zh-c488bdca0f60.json",
+      "bytes": 129695,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-e-ar-baf7bb669592.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-e-ar-baf7bb669592.json",
+      "file": "assets_atlas_fiches-e-ar-baf7bb669592.json",
+      "bytes": 44360,
+      "indexed": 14
+    },
+    {
+      "path": "/assets/atlas/fiches-e-de-36a2ca328f84.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-e-de-36a2ca328f84.json",
+      "file": "assets_atlas_fiches-e-de-36a2ca328f84.json",
+      "bytes": 32858,
+      "indexed": 14
+    },
+    {
+      "path": "/assets/atlas/fiches-e-en-c73265f80b09.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-e-en-c73265f80b09.json",
+      "file": "assets_atlas_fiches-e-en-c73265f80b09.json",
+      "bytes": 31214,
+      "indexed": 2
+    },
+    {
+      "path": "/assets/atlas/fiches-e-es-52d5052e07f2.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-e-es-52d5052e07f2.json",
+      "file": "assets_atlas_fiches-e-es-52d5052e07f2.json",
+      "bytes": 33140,
+      "indexed": 6
+    },
+    {
+      "path": "/assets/atlas/fiches-e-fr-e28888afccbb.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-e-fr-e28888afccbb.json",
+      "file": "assets_atlas_fiches-e-fr-e28888afccbb.json",
+      "bytes": 33461,
+      "indexed": 6
+    },
+    {
+      "path": "/assets/atlas/fiches-e-hi-65b91df16a23.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-e-hi-65b91df16a23.json",
+      "file": "assets_atlas_fiches-e-hi-65b91df16a23.json",
+      "bytes": 72151,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-e-ja-10de4b6f0e70.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-e-ja-10de4b6f0e70.json",
+      "file": "assets_atlas_fiches-e-ja-10de4b6f0e70.json",
+      "bytes": 31994,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-e-ko-1f53219eca12.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-e-ko-1f53219eca12.json",
+      "file": "assets_atlas_fiches-e-ko-1f53219eca12.json",
+      "bytes": 30662,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-e-la-c0eb0c5e7f8a.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-e-la-c0eb0c5e7f8a.json",
+      "file": "assets_atlas_fiches-e-la-c0eb0c5e7f8a.json",
+      "bytes": 31241,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-e-pt-c0fe4d61dbc8.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-e-pt-c0fe4d61dbc8.json",
+      "file": "assets_atlas_fiches-e-pt-c0fe4d61dbc8.json",
+      "bytes": 32469,
+      "indexed": 1
+    },
+    {
+      "path": "/assets/atlas/fiches-e-zh-333e5c159d51.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-e-zh-333e5c159d51.json",
+      "file": "assets_atlas_fiches-e-zh-333e5c159d51.json",
+      "bytes": 24814,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-f-ar-766062cb71ad.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-f-ar-766062cb71ad.json",
+      "file": "assets_atlas_fiches-f-ar-766062cb71ad.json",
+      "bytes": 88057,
+      "indexed": 23
+    },
+    {
+      "path": "/assets/atlas/fiches-f-de-77546ded0d2e.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-f-de-77546ded0d2e.json",
+      "file": "assets_atlas_fiches-f-de-77546ded0d2e.json",
+      "bytes": 64233,
+      "indexed": 23
+    },
+    {
+      "path": "/assets/atlas/fiches-f-en-d47867e833e9.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-f-en-d47867e833e9.json",
+      "file": "assets_atlas_fiches-f-en-d47867e833e9.json",
+      "bytes": 62917,
+      "indexed": 11
+    },
+    {
+      "path": "/assets/atlas/fiches-f-es-46899f1f0c97.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-f-es-46899f1f0c97.json",
+      "file": "assets_atlas_fiches-f-es-46899f1f0c97.json",
+      "bytes": 64733,
+      "indexed": 8
+    },
+    {
+      "path": "/assets/atlas/fiches-f-fr-cb1ede6ebf45.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-f-fr-cb1ede6ebf45.json",
+      "file": "assets_atlas_fiches-f-fr-cb1ede6ebf45.json",
+      "bytes": 65585,
+      "indexed": 7
+    },
+    {
+      "path": "/assets/atlas/fiches-f-hi-a1a28701af5e.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-f-hi-a1a28701af5e.json",
+      "file": "assets_atlas_fiches-f-hi-a1a28701af5e.json",
+      "bytes": 140807,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-f-ja-8139ece448d6.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-f-ja-8139ece448d6.json",
+      "file": "assets_atlas_fiches-f-ja-8139ece448d6.json",
+      "bytes": 59820,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-f-ko-5a2e35d2cc21.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-f-ko-5a2e35d2cc21.json",
+      "file": "assets_atlas_fiches-f-ko-5a2e35d2cc21.json",
+      "bytes": 59667,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-f-la-8b97c69e16b1.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-f-la-8b97c69e16b1.json",
+      "file": "assets_atlas_fiches-f-la-8b97c69e16b1.json",
+      "bytes": 62972,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-f-pt-bd4ba2453c7d.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-f-pt-bd4ba2453c7d.json",
+      "file": "assets_atlas_fiches-f-pt-bd4ba2453c7d.json",
+      "bytes": 62293,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-f-zh-b7175bc04eee.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-f-zh-b7175bc04eee.json",
+      "file": "assets_atlas_fiches-f-zh-b7175bc04eee.json",
+      "bytes": 47975,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-g-ar-3bc984cd2cd0.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-g-ar-3bc984cd2cd0.json",
+      "file": "assets_atlas_fiches-g-ar-3bc984cd2cd0.json",
+      "bytes": 68353,
+      "indexed": 18
+    },
+    {
+      "path": "/assets/atlas/fiches-g-de-0719a37f4c94.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-g-de-0719a37f4c94.json",
+      "file": "assets_atlas_fiches-g-de-0719a37f4c94.json",
+      "bytes": 50345,
+      "indexed": 18
+    },
+    {
+      "path": "/assets/atlas/fiches-g-en-0a99922ae62f.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-g-en-0a99922ae62f.json",
+      "file": "assets_atlas_fiches-g-en-0a99922ae62f.json",
+      "bytes": 49042,
+      "indexed": 5
+    },
+    {
+      "path": "/assets/atlas/fiches-g-es-9d708fea78af.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-g-es-9d708fea78af.json",
+      "file": "assets_atlas_fiches-g-es-9d708fea78af.json",
+      "bytes": 50603,
+      "indexed": 7
+    },
+    {
+      "path": "/assets/atlas/fiches-g-fr-b054f7d213a3.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-g-fr-b054f7d213a3.json",
+      "file": "assets_atlas_fiches-g-fr-b054f7d213a3.json",
+      "bytes": 50969,
+      "indexed": 4
+    },
+    {
+      "path": "/assets/atlas/fiches-g-hi-0206fddd8773.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-g-hi-0206fddd8773.json",
+      "file": "assets_atlas_fiches-g-hi-0206fddd8773.json",
+      "bytes": 111130,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-g-ja-93609e5b361b.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-g-ja-93609e5b361b.json",
+      "file": "assets_atlas_fiches-g-ja-93609e5b361b.json",
+      "bytes": 47867,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-g-ko-fdd3b6bf0318.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-g-ko-fdd3b6bf0318.json",
+      "file": "assets_atlas_fiches-g-ko-fdd3b6bf0318.json",
+      "bytes": 46606,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-g-la-0b11b2ce7381.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-g-la-0b11b2ce7381.json",
+      "file": "assets_atlas_fiches-g-la-0b11b2ce7381.json",
+      "bytes": 49102,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-g-pt-6e380c265987.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-g-pt-6e380c265987.json",
+      "file": "assets_atlas_fiches-g-pt-6e380c265987.json",
+      "bytes": 48992,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-g-zh-3cb00b4ad4c5.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-g-zh-3cb00b4ad4c5.json",
+      "file": "assets_atlas_fiches-g-zh-3cb00b4ad4c5.json",
+      "bytes": 38775,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-h-ar-0ebba9ebcbd1.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-h-ar-0ebba9ebcbd1.json",
+      "file": "assets_atlas_fiches-h-ar-0ebba9ebcbd1.json",
+      "bytes": 44726,
+      "indexed": 12
+    },
+    {
+      "path": "/assets/atlas/fiches-h-de-3cd30a463348.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-h-de-3cd30a463348.json",
+      "file": "assets_atlas_fiches-h-de-3cd30a463348.json",
+      "bytes": 32979,
+      "indexed": 12
+    },
+    {
+      "path": "/assets/atlas/fiches-h-en-74bbb579aede.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-h-en-74bbb579aede.json",
+      "file": "assets_atlas_fiches-h-en-74bbb579aede.json",
+      "bytes": 31179,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-h-es-ab7be888abfd.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-h-es-ab7be888abfd.json",
+      "file": "assets_atlas_fiches-h-es-ab7be888abfd.json",
+      "bytes": 32863,
+      "indexed": 3
+    },
+    {
+      "path": "/assets/atlas/fiches-h-fr-ab6b0f5982b6.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-h-fr-ab6b0f5982b6.json",
+      "file": "assets_atlas_fiches-h-fr-ab6b0f5982b6.json",
+      "bytes": 33389,
+      "indexed": 5
+    },
+    {
+      "path": "/assets/atlas/fiches-h-hi-3585a222a835.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-h-hi-3585a222a835.json",
+      "file": "assets_atlas_fiches-h-hi-3585a222a835.json",
+      "bytes": 71959,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-h-ja-91e2b90f32d6.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-h-ja-91e2b90f32d6.json",
+      "file": "assets_atlas_fiches-h-ja-91e2b90f32d6.json",
+      "bytes": 31581,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-h-ko-8ed8b11d17f7.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-h-ko-8ed8b11d17f7.json",
+      "file": "assets_atlas_fiches-h-ko-8ed8b11d17f7.json",
+      "bytes": 30245,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-h-la-04b5d6ade997.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-h-la-04b5d6ade997.json",
+      "file": "assets_atlas_fiches-h-la-04b5d6ade997.json",
+      "bytes": 31263,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-h-pt-6342cf3413e8.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-h-pt-6342cf3413e8.json",
+      "file": "assets_atlas_fiches-h-pt-6342cf3413e8.json",
+      "bytes": 31969,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-h-zh-c44a002015bc.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-h-zh-c44a002015bc.json",
+      "file": "assets_atlas_fiches-h-zh-c44a002015bc.json",
+      "bytes": 25304,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-i-ar-e6ff4168d3c0.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-i-ar-e6ff4168d3c0.json",
+      "file": "assets_atlas_fiches-i-ar-e6ff4168d3c0.json",
+      "bytes": 436501,
+      "indexed": 130
+    },
+    {
+      "path": "/assets/atlas/fiches-i-de-2937620f8133.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-i-de-2937620f8133.json",
+      "file": "assets_atlas_fiches-i-de-2937620f8133.json",
+      "bytes": 324141,
+      "indexed": 130
+    },
+    {
+      "path": "/assets/atlas/fiches-i-en-5d9461b226c0.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-i-en-5d9461b226c0.json",
+      "file": "assets_atlas_fiches-i-en-5d9461b226c0.json",
+      "bytes": 310877,
+      "indexed": 19
+    },
+    {
+      "path": "/assets/atlas/fiches-i-es-78b163a2e844.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-i-es-78b163a2e844.json",
+      "file": "assets_atlas_fiches-i-es-78b163a2e844.json",
+      "bytes": 325024,
+      "indexed": 54
+    },
+    {
+      "path": "/assets/atlas/fiches-i-fr-36fa8b987aaa.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-i-fr-36fa8b987aaa.json",
+      "file": "assets_atlas_fiches-i-fr-36fa8b987aaa.json",
+      "bytes": 328818,
+      "indexed": 50
+    },
+    {
+      "path": "/assets/atlas/fiches-i-hi-8f6ebcff9dd5.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-i-hi-8f6ebcff9dd5.json",
+      "file": "assets_atlas_fiches-i-hi-8f6ebcff9dd5.json",
+      "bytes": 692966,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-i-ja-2d17e8e582c0.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-i-ja-2d17e8e582c0.json",
+      "file": "assets_atlas_fiches-i-ja-2d17e8e582c0.json",
+      "bytes": 306431,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-i-ko-0e8992fc83b9.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-i-ko-0e8992fc83b9.json",
+      "file": "assets_atlas_fiches-i-ko-0e8992fc83b9.json",
+      "bytes": 299559,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-i-la-99096774f3a5.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-i-la-99096774f3a5.json",
+      "file": "assets_atlas_fiches-i-la-99096774f3a5.json",
+      "bytes": 310820,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-i-pt-8d07622ea188.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-i-pt-8d07622ea188.json",
+      "file": "assets_atlas_fiches-i-pt-8d07622ea188.json",
+      "bytes": 314631,
+      "indexed": 4
+    },
+    {
+      "path": "/assets/atlas/fiches-i-zh-c20c19a72afc.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-i-zh-c20c19a72afc.json",
+      "file": "assets_atlas_fiches-i-zh-c20c19a72afc.json",
+      "bytes": 240082,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-j-ar-d9952a296802.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-j-ar-d9952a296802.json",
+      "file": "assets_atlas_fiches-j-ar-d9952a296802.json",
+      "bytes": 23895,
+      "indexed": 7
+    },
+    {
+      "path": "/assets/atlas/fiches-j-de-480ad92ef7c8.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-j-de-480ad92ef7c8.json",
+      "file": "assets_atlas_fiches-j-de-480ad92ef7c8.json",
+      "bytes": 17440,
+      "indexed": 7
+    },
+    {
+      "path": "/assets/atlas/fiches-j-en-3a887ffc97a0.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-j-en-3a887ffc97a0.json",
+      "file": "assets_atlas_fiches-j-en-3a887ffc97a0.json",
+      "bytes": 16821,
+      "indexed": 1
+    },
+    {
+      "path": "/assets/atlas/fiches-j-es-a9b2300e9748.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-j-es-a9b2300e9748.json",
+      "file": "assets_atlas_fiches-j-es-a9b2300e9748.json",
+      "bytes": 17708,
+      "indexed": 3
+    },
+    {
+      "path": "/assets/atlas/fiches-j-fr-b2bb2aedf995.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-j-fr-b2bb2aedf995.json",
+      "file": "assets_atlas_fiches-j-fr-b2bb2aedf995.json",
+      "bytes": 18147,
+      "indexed": 3
+    },
+    {
+      "path": "/assets/atlas/fiches-j-hi-1e0df71790e8.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-j-hi-1e0df71790e8.json",
+      "file": "assets_atlas_fiches-j-hi-1e0df71790e8.json",
+      "bytes": 38648,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-j-ja-fd83ff597c56.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-j-ja-fd83ff597c56.json",
+      "file": "assets_atlas_fiches-j-ja-fd83ff597c56.json",
+      "bytes": 17743,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-j-ko-69a175f05dda.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-j-ko-69a175f05dda.json",
+      "file": "assets_atlas_fiches-j-ko-69a175f05dda.json",
+      "bytes": 16569,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-j-la-6a8ab331e440.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-j-la-6a8ab331e440.json",
+      "file": "assets_atlas_fiches-j-la-6a8ab331e440.json",
+      "bytes": 16825,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-j-pt-a4a31f2b153d.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-j-pt-a4a31f2b153d.json",
+      "file": "assets_atlas_fiches-j-pt-a4a31f2b153d.json",
+      "bytes": 17269,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-j-zh-f4f8388f7178.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-j-zh-f4f8388f7178.json",
+      "file": "assets_atlas_fiches-j-zh-f4f8388f7178.json",
+      "bytes": 13609,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-k-ar-36e2eac94624.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-k-ar-36e2eac94624.json",
+      "file": "assets_atlas_fiches-k-ar-36e2eac94624.json",
+      "bytes": 7089,
+      "indexed": 1
+    },
+    {
+      "path": "/assets/atlas/fiches-k-de-663b65aeba1c.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-k-de-663b65aeba1c.json",
+      "file": "assets_atlas_fiches-k-de-663b65aeba1c.json",
+      "bytes": 4907,
+      "indexed": 1
+    },
+    {
+      "path": "/assets/atlas/fiches-k-en-5bd767e8c6a7.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-k-en-5bd767e8c6a7.json",
+      "file": "assets_atlas_fiches-k-en-5bd767e8c6a7.json",
+      "bytes": 4754,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-k-es-abef988d1408.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-k-es-abef988d1408.json",
+      "file": "assets_atlas_fiches-k-es-abef988d1408.json",
+      "bytes": 5037,
+      "indexed": 1
+    },
+    {
+      "path": "/assets/atlas/fiches-k-fr-5de2a50eeb5c.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-k-fr-5de2a50eeb5c.json",
+      "file": "assets_atlas_fiches-k-fr-5de2a50eeb5c.json",
+      "bytes": 5046,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-k-hi-53ed554d6b3a.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-k-hi-53ed554d6b3a.json",
+      "file": "assets_atlas_fiches-k-hi-53ed554d6b3a.json",
+      "bytes": 10685,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-k-ja-2330672743c9.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-k-ja-2330672743c9.json",
+      "file": "assets_atlas_fiches-k-ja-2330672743c9.json",
+      "bytes": 4797,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-k-ko-ee5d10f3e3db.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-k-ko-ee5d10f3e3db.json",
+      "file": "assets_atlas_fiches-k-ko-ee5d10f3e3db.json",
+      "bytes": 4813,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-k-la-232f49150fa5.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-k-la-232f49150fa5.json",
+      "file": "assets_atlas_fiches-k-la-232f49150fa5.json",
+      "bytes": 4754,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-k-pt-1be9610e5f72.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-k-pt-1be9610e5f72.json",
+      "file": "assets_atlas_fiches-k-pt-1be9610e5f72.json",
+      "bytes": 4909,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-k-zh-373f050c8535.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-k-zh-373f050c8535.json",
+      "file": "assets_atlas_fiches-k-zh-373f050c8535.json",
+      "bytes": 3825,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-l-ar-7bc141ed39f8.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-l-ar-7bc141ed39f8.json",
+      "file": "assets_atlas_fiches-l-ar-7bc141ed39f8.json",
+      "bytes": 314953,
+      "indexed": 94
+    },
+    {
+      "path": "/assets/atlas/fiches-l-de-b9a0a7342a79.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-l-de-b9a0a7342a79.json",
+      "file": "assets_atlas_fiches-l-de-b9a0a7342a79.json",
+      "bytes": 230253,
+      "indexed": 94
+    },
+    {
+      "path": "/assets/atlas/fiches-l-en-38acdff51987.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-l-en-38acdff51987.json",
+      "file": "assets_atlas_fiches-l-en-38acdff51987.json",
+      "bytes": 222876,
+      "indexed": 22
+    },
+    {
+      "path": "/assets/atlas/fiches-l-es-edf176764439.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-l-es-edf176764439.json",
+      "file": "assets_atlas_fiches-l-es-edf176764439.json",
+      "bytes": 233480,
+      "indexed": 49
+    },
+    {
+      "path": "/assets/atlas/fiches-l-fr-5b42545f624a.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-l-fr-5b42545f624a.json",
+      "file": "assets_atlas_fiches-l-fr-5b42545f624a.json",
+      "bytes": 234548,
+      "indexed": 30
+    },
+    {
+      "path": "/assets/atlas/fiches-l-hi-b57f23ad70a4.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-l-hi-b57f23ad70a4.json",
+      "file": "assets_atlas_fiches-l-hi-b57f23ad70a4.json",
+      "bytes": 492184,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-l-ja-e001f33f570c.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-l-ja-e001f33f570c.json",
+      "file": "assets_atlas_fiches-l-ja-e001f33f570c.json",
+      "bytes": 211852,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-l-ko-b36e0f3c2182.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-l-ko-b36e0f3c2182.json",
+      "file": "assets_atlas_fiches-l-ko-b36e0f3c2182.json",
+      "bytes": 211334,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-l-la-40a94a605e33.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-l-la-40a94a605e33.json",
+      "file": "assets_atlas_fiches-l-la-40a94a605e33.json",
+      "bytes": 222955,
+      "indexed": 1
+    },
+    {
+      "path": "/assets/atlas/fiches-l-pt-b438d4f46b24.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-l-pt-b438d4f46b24.json",
+      "file": "assets_atlas_fiches-l-pt-b438d4f46b24.json",
+      "bytes": 225320,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-l-zh-92bf2327aed7.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-l-zh-92bf2327aed7.json",
+      "file": "assets_atlas_fiches-l-zh-92bf2327aed7.json",
+      "bytes": 169833,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-m-ar-0e274ab0dda4.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-m-ar-0e274ab0dda4.json",
+      "file": "assets_atlas_fiches-m-ar-0e274ab0dda4.json",
+      "bytes": 236978,
+      "indexed": 76
+    },
+    {
+      "path": "/assets/atlas/fiches-m-de-08a9ec81be9c.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-m-de-08a9ec81be9c.json",
+      "file": "assets_atlas_fiches-m-de-08a9ec81be9c.json",
+      "bytes": 174005,
+      "indexed": 76
+    },
+    {
+      "path": "/assets/atlas/fiches-m-en-059d94d311bc.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-m-en-059d94d311bc.json",
+      "file": "assets_atlas_fiches-m-en-059d94d311bc.json",
+      "bytes": 168220,
+      "indexed": 21
+    },
+    {
+      "path": "/assets/atlas/fiches-m-es-2af8d278d37b.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-m-es-2af8d278d37b.json",
+      "file": "assets_atlas_fiches-m-es-2af8d278d37b.json",
+      "bytes": 173822,
+      "indexed": 32
+    },
+    {
+      "path": "/assets/atlas/fiches-m-fr-827047c4d2a9.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-m-fr-827047c4d2a9.json",
+      "file": "assets_atlas_fiches-m-fr-827047c4d2a9.json",
+      "bytes": 175892,
+      "indexed": 25
+    },
+    {
+      "path": "/assets/atlas/fiches-m-hi-c06820d343b6.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-m-hi-c06820d343b6.json",
+      "file": "assets_atlas_fiches-m-hi-c06820d343b6.json",
+      "bytes": 374654,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-m-ja-3c2e192c0bb1.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-m-ja-3c2e192c0bb1.json",
+      "file": "assets_atlas_fiches-m-ja-3c2e192c0bb1.json",
+      "bytes": 160038,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-m-ko-686a101cac18.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-m-ko-686a101cac18.json",
+      "file": "assets_atlas_fiches-m-ko-686a101cac18.json",
+      "bytes": 161599,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-m-la-51da7aba1895.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-m-la-51da7aba1895.json",
+      "file": "assets_atlas_fiches-m-la-51da7aba1895.json",
+      "bytes": 168239,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-m-pt-beb204644dbd.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-m-pt-beb204644dbd.json",
+      "file": "assets_atlas_fiches-m-pt-beb204644dbd.json",
+      "bytes": 167979,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-m-zh-3b5f22657e3b.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-m-zh-3b5f22657e3b.json",
+      "file": "assets_atlas_fiches-m-zh-3b5f22657e3b.json",
+      "bytes": 127642,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-n-ar-304cc26f0300.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-n-ar-304cc26f0300.json",
+      "file": "assets_atlas_fiches-n-ar-304cc26f0300.json",
+      "bytes": 144502,
+      "indexed": 39
+    },
+    {
+      "path": "/assets/atlas/fiches-n-de-1e404e5e554d.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-n-de-1e404e5e554d.json",
+      "file": "assets_atlas_fiches-n-de-1e404e5e554d.json",
+      "bytes": 109619,
+      "indexed": 38
+    },
+    {
+      "path": "/assets/atlas/fiches-n-en-1f488bf5e00c.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-n-en-1f488bf5e00c.json",
+      "file": "assets_atlas_fiches-n-en-1f488bf5e00c.json",
+      "bytes": 105167,
+      "indexed": 2
+    },
+    {
+      "path": "/assets/atlas/fiches-n-es-504d86551993.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-n-es-504d86551993.json",
+      "file": "assets_atlas_fiches-n-es-504d86551993.json",
+      "bytes": 109661,
+      "indexed": 10
+    },
+    {
+      "path": "/assets/atlas/fiches-n-fr-57249d5bcde0.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-n-fr-57249d5bcde0.json",
+      "file": "assets_atlas_fiches-n-fr-57249d5bcde0.json",
+      "bytes": 110441,
+      "indexed": 8
+    },
+    {
+      "path": "/assets/atlas/fiches-n-hi-2693bcc71316.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-n-hi-2693bcc71316.json",
+      "file": "assets_atlas_fiches-n-hi-2693bcc71316.json",
+      "bytes": 232479,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-n-ja-2f1a556e73bb.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-n-ja-2f1a556e73bb.json",
+      "file": "assets_atlas_fiches-n-ja-2f1a556e73bb.json",
+      "bytes": 103137,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-n-ko-db3fb4ec3967.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-n-ko-db3fb4ec3967.json",
+      "file": "assets_atlas_fiches-n-ko-db3fb4ec3967.json",
+      "bytes": 99017,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-n-la-a4bd8eab6c22.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-n-la-a4bd8eab6c22.json",
+      "file": "assets_atlas_fiches-n-la-a4bd8eab6c22.json",
+      "bytes": 105200,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-n-pt-e21e1897fba1.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-n-pt-e21e1897fba1.json",
+      "file": "assets_atlas_fiches-n-pt-e21e1897fba1.json",
+      "bytes": 104775,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-n-zh-d422977b0a60.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-n-zh-d422977b0a60.json",
+      "file": "assets_atlas_fiches-n-zh-d422977b0a60.json",
+      "bytes": 79506,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-o-ar-036dee23afed.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-o-ar-036dee23afed.json",
+      "file": "assets_atlas_fiches-o-ar-036dee23afed.json",
+      "bytes": 117778,
+      "indexed": 36
+    },
+    {
+      "path": "/assets/atlas/fiches-o-de-038378c3acd9.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-o-de-038378c3acd9.json",
+      "file": "assets_atlas_fiches-o-de-038378c3acd9.json",
+      "bytes": 85337,
+      "indexed": 36
+    },
+    {
+      "path": "/assets/atlas/fiches-o-en-708b611b827c.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-o-en-708b611b827c.json",
+      "file": "assets_atlas_fiches-o-en-708b611b827c.json",
+      "bytes": 81878,
+      "indexed": 7
+    },
+    {
+      "path": "/assets/atlas/fiches-o-es-37ec89e74f22.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-o-es-37ec89e74f22.json",
+      "file": "assets_atlas_fiches-o-es-37ec89e74f22.json",
+      "bytes": 85318,
+      "indexed": 16
+    },
+    {
+      "path": "/assets/atlas/fiches-o-fr-1ff41f81f7d9.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-o-fr-1ff41f81f7d9.json",
+      "file": "assets_atlas_fiches-o-fr-1ff41f81f7d9.json",
+      "bytes": 86297,
+      "indexed": 10
+    },
+    {
+      "path": "/assets/atlas/fiches-o-hi-d175bad22807.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-o-hi-d175bad22807.json",
+      "file": "assets_atlas_fiches-o-hi-d175bad22807.json",
+      "bytes": 186191,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-o-ja-7d4a03032b82.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-o-ja-7d4a03032b82.json",
+      "file": "assets_atlas_fiches-o-ja-7d4a03032b82.json",
+      "bytes": 78538,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-o-ko-ba586e149a8e.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-o-ko-ba586e149a8e.json",
+      "file": "assets_atlas_fiches-o-ko-ba586e149a8e.json",
+      "bytes": 76974,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-o-la-42bb2e00f018.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-o-la-42bb2e00f018.json",
+      "file": "assets_atlas_fiches-o-la-42bb2e00f018.json",
+      "bytes": 81954,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-o-pt-99a668f3c6f3.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-o-pt-99a668f3c6f3.json",
+      "file": "assets_atlas_fiches-o-pt-99a668f3c6f3.json",
+      "bytes": 82552,
+      "indexed": 3
+    },
+    {
+      "path": "/assets/atlas/fiches-o-zh-191342d04806.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-o-zh-191342d04806.json",
+      "file": "assets_atlas_fiches-o-zh-191342d04806.json",
+      "bytes": 62907,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-p-ar-3c2842070f1f.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-p-ar-3c2842070f1f.json",
+      "file": "assets_atlas_fiches-p-ar-3c2842070f1f.json",
+      "bytes": 490881,
+      "indexed": 147
+    },
+    {
+      "path": "/assets/atlas/fiches-p-de-db3435035fbd.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-p-de-db3435035fbd.json",
+      "file": "assets_atlas_fiches-p-de-db3435035fbd.json",
+      "bytes": 360872,
+      "indexed": 147
+    },
+    {
+      "path": "/assets/atlas/fiches-p-en-cd21e0f154a1.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-p-en-cd21e0f154a1.json",
+      "file": "assets_atlas_fiches-p-en-cd21e0f154a1.json",
+      "bytes": 348323,
+      "indexed": 38
+    },
+    {
+      "path": "/assets/atlas/fiches-p-es-cf47bda79f2a.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-p-es-cf47bda79f2a.json",
+      "file": "assets_atlas_fiches-p-es-cf47bda79f2a.json",
+      "bytes": 362044,
+      "indexed": 59
+    },
+    {
+      "path": "/assets/atlas/fiches-p-fr-f3c70a56c00c.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-p-fr-f3c70a56c00c.json",
+      "file": "assets_atlas_fiches-p-fr-f3c70a56c00c.json",
+      "bytes": 366556,
+      "indexed": 42
+    },
+    {
+      "path": "/assets/atlas/fiches-p-hi-a4dc7c54acf1.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-p-hi-a4dc7c54acf1.json",
+      "file": "assets_atlas_fiches-p-hi-a4dc7c54acf1.json",
+      "bytes": 773717,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-p-ja-615b8f7b3001.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-p-ja-615b8f7b3001.json",
+      "file": "assets_atlas_fiches-p-ja-615b8f7b3001.json",
+      "bytes": 333841,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-p-ko-fea36090b76e.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-p-ko-fea36090b76e.json",
+      "file": "assets_atlas_fiches-p-ko-fea36090b76e.json",
+      "bytes": 329677,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-p-la-443b5d8039e6.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-p-la-443b5d8039e6.json",
+      "file": "assets_atlas_fiches-p-la-443b5d8039e6.json",
+      "bytes": 348416,
+      "indexed": 1
+    },
+    {
+      "path": "/assets/atlas/fiches-p-pt-057d5e2f4e49.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-p-pt-057d5e2f4e49.json",
+      "file": "assets_atlas_fiches-p-pt-057d5e2f4e49.json",
+      "bytes": 349123,
+      "indexed": 1
+    },
+    {
+      "path": "/assets/atlas/fiches-p-zh-382ccce53811.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-p-zh-382ccce53811.json",
+      "file": "assets_atlas_fiches-p-zh-382ccce53811.json",
+      "bytes": 264933,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-q-ar-8a7ab992aeb7.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-q-ar-8a7ab992aeb7.json",
+      "file": "assets_atlas_fiches-q-ar-8a7ab992aeb7.json",
+      "bytes": 4768,
+      "indexed": 1
+    },
+    {
+      "path": "/assets/atlas/fiches-q-de-e5d5375bae36.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-q-de-e5d5375bae36.json",
+      "file": "assets_atlas_fiches-q-de-e5d5375bae36.json",
+      "bytes": 3519,
+      "indexed": 1
+    },
+    {
+      "path": "/assets/atlas/fiches-q-en-d805179f590e.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-q-en-d805179f590e.json",
+      "file": "assets_atlas_fiches-q-en-d805179f590e.json",
+      "bytes": 3543,
+      "indexed": 1
+    },
+    {
+      "path": "/assets/atlas/fiches-q-es-689ed579c931.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-q-es-689ed579c931.json",
+      "file": "assets_atlas_fiches-q-es-689ed579c931.json",
+      "bytes": 3572,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-q-fr-318545ccf08b.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-q-fr-318545ccf08b.json",
+      "file": "assets_atlas_fiches-q-fr-318545ccf08b.json",
+      "bytes": 3543,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-q-hi-4de28ce56da1.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-q-hi-4de28ce56da1.json",
+      "file": "assets_atlas_fiches-q-hi-4de28ce56da1.json",
+      "bytes": 7743,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-q-ja-a165a323185a.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-q-ja-a165a323185a.json",
+      "file": "assets_atlas_fiches-q-ja-a165a323185a.json",
+      "bytes": 3191,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-q-ko-8b1b84bae3d7.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-q-ko-8b1b84bae3d7.json",
+      "file": "assets_atlas_fiches-q-ko-8b1b84bae3d7.json",
+      "bytes": 3179,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-q-la-d805179f590e.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-q-la-d805179f590e.json",
+      "file": "assets_atlas_fiches-q-la-d805179f590e.json",
+      "bytes": 3543,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-q-pt-34893502c0cf.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-q-pt-34893502c0cf.json",
+      "file": "assets_atlas_fiches-q-pt-34893502c0cf.json",
+      "bytes": 3468,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-q-zh-0a4f811ba9f7.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-q-zh-0a4f811ba9f7.json",
+      "file": "assets_atlas_fiches-q-zh-0a4f811ba9f7.json",
+      "bytes": 2556,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-r-ar-4f627f370c1a.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-r-ar-4f627f370c1a.json",
+      "file": "assets_atlas_fiches-r-ar-4f627f370c1a.json",
+      "bytes": 189238,
+      "indexed": 48
+    },
+    {
+      "path": "/assets/atlas/fiches-r-de-9515364f5db4.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-r-de-9515364f5db4.json",
+      "file": "assets_atlas_fiches-r-de-9515364f5db4.json",
+      "bytes": 137573,
+      "indexed": 48
+    },
+    {
+      "path": "/assets/atlas/fiches-r-en-91692c16cad9.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-r-en-91692c16cad9.json",
+      "file": "assets_atlas_fiches-r-en-91692c16cad9.json",
+      "bytes": 132852,
+      "indexed": 11
+    },
+    {
+      "path": "/assets/atlas/fiches-r-es-27467a241f48.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-r-es-27467a241f48.json",
+      "file": "assets_atlas_fiches-r-es-27467a241f48.json",
+      "bytes": 139386,
+      "indexed": 25
+    },
+    {
+      "path": "/assets/atlas/fiches-r-fr-d08ea8cd5327.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-r-fr-d08ea8cd5327.json",
+      "file": "assets_atlas_fiches-r-fr-d08ea8cd5327.json",
+      "bytes": 140641,
+      "indexed": 18
+    },
+    {
+      "path": "/assets/atlas/fiches-r-hi-815758490b18.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-r-hi-815758490b18.json",
+      "file": "assets_atlas_fiches-r-hi-815758490b18.json",
+      "bytes": 294710,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-r-ja-c21d2185026b.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-r-ja-c21d2185026b.json",
+      "file": "assets_atlas_fiches-r-ja-c21d2185026b.json",
+      "bytes": 128382,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-r-ko-7cdbb8846ef2.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-r-ko-7cdbb8846ef2.json",
+      "file": "assets_atlas_fiches-r-ko-7cdbb8846ef2.json",
+      "bytes": 127769,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-r-la-b155ffbf4ce0.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-r-la-b155ffbf4ce0.json",
+      "file": "assets_atlas_fiches-r-la-b155ffbf4ce0.json",
+      "bytes": 133056,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-r-pt-93bf6301e872.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-r-pt-93bf6301e872.json",
+      "file": "assets_atlas_fiches-r-pt-93bf6301e872.json",
+      "bytes": 135047,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-r-zh-8e2bb4ee6d23.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-r-zh-8e2bb4ee6d23.json",
+      "file": "assets_atlas_fiches-r-zh-8e2bb4ee6d23.json",
+      "bytes": 104338,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-s-ar-461dbb87730f.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-s-ar-461dbb87730f.json",
+      "file": "assets_atlas_fiches-s-ar-461dbb87730f.json",
+      "bytes": 487627,
+      "indexed": 144
+    },
+    {
+      "path": "/assets/atlas/fiches-s-de-16eacae2696b.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-s-de-16eacae2696b.json",
+      "file": "assets_atlas_fiches-s-de-16eacae2696b.json",
+      "bytes": 359985,
+      "indexed": 144
+    },
+    {
+      "path": "/assets/atlas/fiches-s-en-d5c2e66575ba.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-s-en-d5c2e66575ba.json",
+      "file": "assets_atlas_fiches-s-en-d5c2e66575ba.json",
+      "bytes": 348434,
+      "indexed": 37
+    },
+    {
+      "path": "/assets/atlas/fiches-s-es-320530ff0a3d.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-s-es-320530ff0a3d.json",
+      "file": "assets_atlas_fiches-s-es-320530ff0a3d.json",
+      "bytes": 362786,
+      "indexed": 64
+    },
+    {
+      "path": "/assets/atlas/fiches-s-fr-cec7049b4126.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-s-fr-cec7049b4126.json",
+      "file": "assets_atlas_fiches-s-fr-cec7049b4126.json",
+      "bytes": 367346,
+      "indexed": 47
+    },
+    {
+      "path": "/assets/atlas/fiches-s-hi-dba91c46ce9d.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-s-hi-dba91c46ce9d.json",
+      "file": "assets_atlas_fiches-s-hi-dba91c46ce9d.json",
+      "bytes": 780613,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-s-ja-8190939d27ea.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-s-ja-8190939d27ea.json",
+      "file": "assets_atlas_fiches-s-ja-8190939d27ea.json",
+      "bytes": 334123,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-s-ko-380387a2e3a5.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-s-ko-380387a2e3a5.json",
+      "file": "assets_atlas_fiches-s-ko-380387a2e3a5.json",
+      "bytes": 331375,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-s-la-749a444e3b5d.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-s-la-749a444e3b5d.json",
+      "file": "assets_atlas_fiches-s-la-749a444e3b5d.json",
+      "bytes": 348516,
+      "indexed": 3
+    },
+    {
+      "path": "/assets/atlas/fiches-s-pt-0f4ceb9a6adc.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-s-pt-0f4ceb9a6adc.json",
+      "file": "assets_atlas_fiches-s-pt-0f4ceb9a6adc.json",
+      "bytes": 349899,
+      "indexed": 2
+    },
+    {
+      "path": "/assets/atlas/fiches-s-zh-a28dc6383aca.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-s-zh-a28dc6383aca.json",
+      "file": "assets_atlas_fiches-s-zh-a28dc6383aca.json",
+      "bytes": 266799,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-t-ar-cd4e0ec371cc.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-t-ar-cd4e0ec371cc.json",
+      "file": "assets_atlas_fiches-t-ar-cd4e0ec371cc.json",
+      "bytes": 177869,
+      "indexed": 47
+    },
+    {
+      "path": "/assets/atlas/fiches-t-de-107d48a0ed53.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-t-de-107d48a0ed53.json",
+      "file": "assets_atlas_fiches-t-de-107d48a0ed53.json",
+      "bytes": 129407,
+      "indexed": 47
+    },
+    {
+      "path": "/assets/atlas/fiches-t-en-052a7a92a3f7.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-t-en-052a7a92a3f7.json",
+      "file": "assets_atlas_fiches-t-en-052a7a92a3f7.json",
+      "bytes": 124216,
+      "indexed": 6
+    },
+    {
+      "path": "/assets/atlas/fiches-t-es-a522e9cbeb98.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-t-es-a522e9cbeb98.json",
+      "file": "assets_atlas_fiches-t-es-a522e9cbeb98.json",
+      "bytes": 128831,
+      "indexed": 18
+    },
+    {
+      "path": "/assets/atlas/fiches-t-fr-3eaea5f82e39.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-t-fr-3eaea5f82e39.json",
+      "file": "assets_atlas_fiches-t-fr-3eaea5f82e39.json",
+      "bytes": 130178,
+      "indexed": 13
+    },
+    {
+      "path": "/assets/atlas/fiches-t-hi-f6f1753de3dd.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-t-hi-f6f1753de3dd.json",
+      "file": "assets_atlas_fiches-t-hi-f6f1753de3dd.json",
+      "bytes": 277259,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-t-ja-2f60d6c3ee32.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-t-ja-2f60d6c3ee32.json",
+      "file": "assets_atlas_fiches-t-ja-2f60d6c3ee32.json",
+      "bytes": 117119,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-t-ko-076531ffe559.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-t-ko-076531ffe559.json",
+      "file": "assets_atlas_fiches-t-ko-076531ffe559.json",
+      "bytes": 118043,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-t-la-46dd5ba90322.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-t-la-46dd5ba90322.json",
+      "file": "assets_atlas_fiches-t-la-46dd5ba90322.json",
+      "bytes": 124247,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-t-pt-3fb4e4c26359.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-t-pt-3fb4e4c26359.json",
+      "file": "assets_atlas_fiches-t-pt-3fb4e4c26359.json",
+      "bytes": 125660,
+      "indexed": 5
+    },
+    {
+      "path": "/assets/atlas/fiches-t-zh-ae80c16c878b.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-t-zh-ae80c16c878b.json",
+      "file": "assets_atlas_fiches-t-zh-ae80c16c878b.json",
+      "bytes": 95364,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-u-ar-a449dce3eb5f.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-u-ar-a449dce3eb5f.json",
+      "file": "assets_atlas_fiches-u-ar-a449dce3eb5f.json",
+      "bytes": 61422,
+      "indexed": 13
+    },
+    {
+      "path": "/assets/atlas/fiches-u-de-057d0fe8ea2d.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-u-de-057d0fe8ea2d.json",
+      "file": "assets_atlas_fiches-u-de-057d0fe8ea2d.json",
+      "bytes": 44712,
+      "indexed": 13
+    },
+    {
+      "path": "/assets/atlas/fiches-u-en-3d8d05eb8ec5.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-u-en-3d8d05eb8ec5.json",
+      "file": "assets_atlas_fiches-u-en-3d8d05eb8ec5.json",
+      "bytes": 42402,
+      "indexed": 3
+    },
+    {
+      "path": "/assets/atlas/fiches-u-es-51948cf5bad9.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-u-es-51948cf5bad9.json",
+      "file": "assets_atlas_fiches-u-es-51948cf5bad9.json",
+      "bytes": 43811,
+      "indexed": 4
+    },
+    {
+      "path": "/assets/atlas/fiches-u-fr-7f0ba30372d4.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-u-fr-7f0ba30372d4.json",
+      "file": "assets_atlas_fiches-u-fr-7f0ba30372d4.json",
+      "bytes": 44632,
+      "indexed": 2
+    },
+    {
+      "path": "/assets/atlas/fiches-u-hi-b06c86e7e997.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-u-hi-b06c86e7e997.json",
+      "file": "assets_atlas_fiches-u-hi-b06c86e7e997.json",
+      "bytes": 97167,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-u-ja-c730682ef64c.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-u-ja-c730682ef64c.json",
+      "file": "assets_atlas_fiches-u-ja-c730682ef64c.json",
+      "bytes": 41583,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-u-ko-8e5befca2a7b.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-u-ko-8e5befca2a7b.json",
+      "file": "assets_atlas_fiches-u-ko-8e5befca2a7b.json",
+      "bytes": 40587,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-u-la-085bb21a9f74.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-u-la-085bb21a9f74.json",
+      "file": "assets_atlas_fiches-u-la-085bb21a9f74.json",
+      "bytes": 42444,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-u-pt-1c364558512e.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-u-pt-1c364558512e.json",
+      "file": "assets_atlas_fiches-u-pt-1c364558512e.json",
+      "bytes": 42435,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-u-zh-2b142743028b.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-u-zh-2b142743028b.json",
+      "file": "assets_atlas_fiches-u-zh-2b142743028b.json",
+      "bytes": 33027,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-v-ar-165b11f29ed9.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-v-ar-165b11f29ed9.json",
+      "file": "assets_atlas_fiches-v-ar-165b11f29ed9.json",
+      "bytes": 51556,
+      "indexed": 13
+    },
+    {
+      "path": "/assets/atlas/fiches-v-de-44b6e3ef217a.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-v-de-44b6e3ef217a.json",
+      "file": "assets_atlas_fiches-v-de-44b6e3ef217a.json",
+      "bytes": 37390,
+      "indexed": 13
+    },
+    {
+      "path": "/assets/atlas/fiches-v-en-37f3d54c56a6.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-v-en-37f3d54c56a6.json",
+      "file": "assets_atlas_fiches-v-en-37f3d54c56a6.json",
+      "bytes": 35992,
+      "indexed": 2
+    },
+    {
+      "path": "/assets/atlas/fiches-v-es-8ba1930f1c4c.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-v-es-8ba1930f1c4c.json",
+      "file": "assets_atlas_fiches-v-es-8ba1930f1c4c.json",
+      "bytes": 37584,
+      "indexed": 7
+    },
+    {
+      "path": "/assets/atlas/fiches-v-fr-3364991272cc.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-v-fr-3364991272cc.json",
+      "file": "assets_atlas_fiches-v-fr-3364991272cc.json",
+      "bytes": 38223,
+      "indexed": 6
+    },
+    {
+      "path": "/assets/atlas/fiches-v-hi-4383e7a902a8.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-v-hi-4383e7a902a8.json",
+      "file": "assets_atlas_fiches-v-hi-4383e7a902a8.json",
+      "bytes": 81320,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-v-ja-5f05fdd5bb03.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-v-ja-5f05fdd5bb03.json",
+      "file": "assets_atlas_fiches-v-ja-5f05fdd5bb03.json",
+      "bytes": 35331,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-v-ko-c90443404ce0.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-v-ko-c90443404ce0.json",
+      "file": "assets_atlas_fiches-v-ko-c90443404ce0.json",
+      "bytes": 34164,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-v-la-970696835b93.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-v-la-970696835b93.json",
+      "file": "assets_atlas_fiches-v-la-970696835b93.json",
+      "bytes": 36117,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-v-pt-194af5756cba.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-v-pt-194af5756cba.json",
+      "file": "assets_atlas_fiches-v-pt-194af5756cba.json",
+      "bytes": 36521,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-v-zh-a49637da7ecb.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-v-zh-a49637da7ecb.json",
+      "file": "assets_atlas_fiches-v-zh-a49637da7ecb.json",
+      "bytes": 29031,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-w-ar-4c760709cb43.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-w-ar-4c760709cb43.json",
+      "file": "assets_atlas_fiches-w-ar-4c760709cb43.json",
+      "bytes": 10123,
+      "indexed": 3
+    },
+    {
+      "path": "/assets/atlas/fiches-w-de-72b58afe9de7.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-w-de-72b58afe9de7.json",
+      "file": "assets_atlas_fiches-w-de-72b58afe9de7.json",
+      "bytes": 7169,
+      "indexed": 3
+    },
+    {
+      "path": "/assets/atlas/fiches-w-en-7bb3acddfa7a.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-w-en-7bb3acddfa7a.json",
+      "file": "assets_atlas_fiches-w-en-7bb3acddfa7a.json",
+      "bytes": 6986,
+      "indexed": 1
+    },
+    {
+      "path": "/assets/atlas/fiches-w-es-e24503e13593.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-w-es-e24503e13593.json",
+      "file": "assets_atlas_fiches-w-es-e24503e13593.json",
+      "bytes": 7232,
+      "indexed": 1
+    },
+    {
+      "path": "/assets/atlas/fiches-w-fr-541fca917527.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-w-fr-541fca917527.json",
+      "file": "assets_atlas_fiches-w-fr-541fca917527.json",
+      "bytes": 7338,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-w-hi-b545e1b65025.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-w-hi-b545e1b65025.json",
+      "file": "assets_atlas_fiches-w-hi-b545e1b65025.json",
+      "bytes": 15515,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-w-ja-47120dc6d91b.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-w-ja-47120dc6d91b.json",
+      "file": "assets_atlas_fiches-w-ja-47120dc6d91b.json",
+      "bytes": 6460,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-w-ko-1f234ab382dc.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-w-ko-1f234ab382dc.json",
+      "file": "assets_atlas_fiches-w-ko-1f234ab382dc.json",
+      "bytes": 6200,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-w-la-6207ad22df85.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-w-la-6207ad22df85.json",
+      "file": "assets_atlas_fiches-w-la-6207ad22df85.json",
+      "bytes": 6987,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-w-pt-1f793973720e.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-w-pt-1f793973720e.json",
+      "file": "assets_atlas_fiches-w-pt-1f793973720e.json",
+      "bytes": 6986,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-w-zh-c2f41619dfa6.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-w-zh-c2f41619dfa6.json",
+      "file": "assets_atlas_fiches-w-zh-c2f41619dfa6.json",
+      "bytes": 5485,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-z-ar-dcb6f1c15de3.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-z-ar-dcb6f1c15de3.json",
+      "file": "assets_atlas_fiches-z-ar-dcb6f1c15de3.json",
+      "bytes": 9041,
+      "indexed": 3
+    },
+    {
+      "path": "/assets/atlas/fiches-z-de-1b7867b5c5b6.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-z-de-1b7867b5c5b6.json",
+      "file": "assets_atlas_fiches-z-de-1b7867b5c5b6.json",
+      "bytes": 6651,
+      "indexed": 3
+    },
+    {
+      "path": "/assets/atlas/fiches-z-en-e3de677a700d.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-z-en-e3de677a700d.json",
+      "file": "assets_atlas_fiches-z-en-e3de677a700d.json",
+      "bytes": 6182,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-z-es-7a706be70e9a.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-z-es-7a706be70e9a.json",
+      "file": "assets_atlas_fiches-z-es-7a706be70e9a.json",
+      "bytes": 6624,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-z-fr-5f4e149a0b67.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-z-fr-5f4e149a0b67.json",
+      "file": "assets_atlas_fiches-z-fr-5f4e149a0b67.json",
+      "bytes": 6753,
+      "indexed": 1
+    },
+    {
+      "path": "/assets/atlas/fiches-z-hi-494d559b8a52.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-z-hi-494d559b8a52.json",
+      "file": "assets_atlas_fiches-z-hi-494d559b8a52.json",
+      "bytes": 14979,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-z-ja-ab36cb36f961.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-z-ja-ab36cb36f961.json",
+      "file": "assets_atlas_fiches-z-ja-ab36cb36f961.json",
+      "bytes": 6855,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-z-ko-9e645f8b0f04.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-z-ko-9e645f8b0f04.json",
+      "file": "assets_atlas_fiches-z-ko-9e645f8b0f04.json",
+      "bytes": 6374,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-z-la-1ffedd3aff4b.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-z-la-1ffedd3aff4b.json",
+      "file": "assets_atlas_fiches-z-la-1ffedd3aff4b.json",
+      "bytes": 6173,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-z-pt-d09a33c9a325.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-z-pt-d09a33c9a325.json",
+      "file": "assets_atlas_fiches-z-pt-d09a33c9a325.json",
+      "bytes": 6407,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/fiches-z-zh-5f022766cc3a.json",
+      "url": "https://easyanat.com/assets/atlas/fiches-z-zh-5f022766cc3a.json",
+      "file": "assets_atlas_fiches-z-zh-5f022766cc3a.json",
+      "bytes": 5276,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/perles-mu-ar-1fcf1c1efd1e.json",
+      "url": "https://easyanat.com/assets/atlas/perles-mu-ar-1fcf1c1efd1e.json",
+      "file": "assets_atlas_perles-mu-ar-1fcf1c1efd1e.json",
+      "bytes": 89571,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/perles-mu-de-730f30418bae.json",
+      "url": "https://easyanat.com/assets/atlas/perles-mu-de-730f30418bae.json",
+      "file": "assets_atlas_perles-mu-de-730f30418bae.json",
+      "bytes": 66698,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/perles-mu-en-9b4ffec0ed57.json",
+      "url": "https://easyanat.com/assets/atlas/perles-mu-en-9b4ffec0ed57.json",
+      "file": "assets_atlas_perles-mu-en-9b4ffec0ed57.json",
+      "bytes": 61783,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/perles-mu-es-7449b018d37d.json",
+      "url": "https://easyanat.com/assets/atlas/perles-mu-es-7449b018d37d.json",
+      "file": "assets_atlas_perles-mu-es-7449b018d37d.json",
+      "bytes": 64633,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/perles-mu-fr-bde7c5b54c97.json",
+      "url": "https://easyanat.com/assets/atlas/perles-mu-fr-bde7c5b54c97.json",
+      "file": "assets_atlas_perles-mu-fr-bde7c5b54c97.json",
+      "bytes": 64941,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/perles-mu-hi-d4c2287e198a.json",
+      "url": "https://easyanat.com/assets/atlas/perles-mu-hi-d4c2287e198a.json",
+      "file": "assets_atlas_perles-mu-hi-d4c2287e198a.json",
+      "bytes": 148683,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/perles-mu-ja-6c0535c860b4.json",
+      "url": "https://easyanat.com/assets/atlas/perles-mu-ja-6c0535c860b4.json",
+      "file": "assets_atlas_perles-mu-ja-6c0535c860b4.json",
+      "bytes": 66614,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/perles-mu-ko-28f6cff86c2a.json",
+      "url": "https://easyanat.com/assets/atlas/perles-mu-ko-28f6cff86c2a.json",
+      "file": "assets_atlas_perles-mu-ko-28f6cff86c2a.json",
+      "bytes": 64959,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/perles-mu-la-9b4ffec0ed57.json",
+      "url": "https://easyanat.com/assets/atlas/perles-mu-la-9b4ffec0ed57.json",
+      "file": "assets_atlas_perles-mu-la-9b4ffec0ed57.json",
+      "bytes": 61783,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/perles-mu-pt-9a4f419fb310.json",
+      "url": "https://easyanat.com/assets/atlas/perles-mu-pt-9a4f419fb310.json",
+      "file": "assets_atlas_perles-mu-pt-9a4f419fb310.json",
+      "bytes": 63102,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/perles-mu-zh-51d55cca9d0b.json",
+      "url": "https://easyanat.com/assets/atlas/perles-mu-zh-51d55cca9d0b.json",
+      "file": "assets_atlas_perles-mu-zh-51d55cca9d0b.json",
+      "bytes": 48819,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/perles-os-ar-b66bbfc5af44.json",
+      "url": "https://easyanat.com/assets/atlas/perles-os-ar-b66bbfc5af44.json",
+      "file": "assets_atlas_perles-os-ar-b66bbfc5af44.json",
+      "bytes": 69235,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/perles-os-de-6a34731201b7.json",
+      "url": "https://easyanat.com/assets/atlas/perles-os-de-6a34731201b7.json",
+      "file": "assets_atlas_perles-os-de-6a34731201b7.json",
+      "bytes": 51559,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/perles-os-en-b7f2679d5f70.json",
+      "url": "https://easyanat.com/assets/atlas/perles-os-en-b7f2679d5f70.json",
+      "file": "assets_atlas_perles-os-en-b7f2679d5f70.json",
+      "bytes": 47147,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/perles-os-es-a5adfce8cf96.json",
+      "url": "https://easyanat.com/assets/atlas/perles-os-es-a5adfce8cf96.json",
+      "file": "assets_atlas_perles-os-es-a5adfce8cf96.json",
+      "bytes": 49999,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/perles-os-fr-d318e236a5b2.json",
+      "url": "https://easyanat.com/assets/atlas/perles-os-fr-d318e236a5b2.json",
+      "file": "assets_atlas_perles-os-fr-d318e236a5b2.json",
+      "bytes": 49822,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/perles-os-hi-cc643da16688.json",
+      "url": "https://easyanat.com/assets/atlas/perles-os-hi-cc643da16688.json",
+      "file": "assets_atlas_perles-os-hi-cc643da16688.json",
+      "bytes": 110848,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/perles-os-ja-70d60fe2f8ff.json",
+      "url": "https://easyanat.com/assets/atlas/perles-os-ja-70d60fe2f8ff.json",
+      "file": "assets_atlas_perles-os-ja-70d60fe2f8ff.json",
+      "bytes": 51829,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/perles-os-ko-62f1510d5eb7.json",
+      "url": "https://easyanat.com/assets/atlas/perles-os-ko-62f1510d5eb7.json",
+      "file": "assets_atlas_perles-os-ko-62f1510d5eb7.json",
+      "bytes": 50422,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/perles-os-la-b7f2679d5f70.json",
+      "url": "https://easyanat.com/assets/atlas/perles-os-la-b7f2679d5f70.json",
+      "file": "assets_atlas_perles-os-la-b7f2679d5f70.json",
+      "bytes": 47147,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/perles-os-pt-aabc2cade921.json",
+      "url": "https://easyanat.com/assets/atlas/perles-os-pt-aabc2cade921.json",
+      "file": "assets_atlas_perles-os-pt-aabc2cade921.json",
+      "bytes": 48521,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/perles-os-zh-045f27b492bc.json",
+      "url": "https://easyanat.com/assets/atlas/perles-os-zh-045f27b492bc.json",
+      "file": "assets_atlas_perles-os-zh-045f27b492bc.json",
+      "bytes": 37974,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/perles-rep-ar-c50d1d18f34b.json",
+      "url": "https://easyanat.com/assets/atlas/perles-rep-ar-c50d1d18f34b.json",
+      "file": "assets_atlas_perles-rep-ar-c50d1d18f34b.json",
+      "bytes": 118542,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/perles-rep-de-4e724574c428.json",
+      "url": "https://easyanat.com/assets/atlas/perles-rep-de-4e724574c428.json",
+      "file": "assets_atlas_perles-rep-de-4e724574c428.json",
+      "bytes": 88437,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/perles-rep-en-b0078c410358.json",
+      "url": "https://easyanat.com/assets/atlas/perles-rep-en-b0078c410358.json",
+      "file": "assets_atlas_perles-rep-en-b0078c410358.json",
+      "bytes": 81783,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/perles-rep-es-e56f11b8747d.json",
+      "url": "https://easyanat.com/assets/atlas/perles-rep-es-e56f11b8747d.json",
+      "file": "assets_atlas_perles-rep-es-e56f11b8747d.json",
+      "bytes": 87300,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/perles-rep-fr-228e637157ff.json",
+      "url": "https://easyanat.com/assets/atlas/perles-rep-fr-228e637157ff.json",
+      "file": "assets_atlas_perles-rep-fr-228e637157ff.json",
+      "bytes": 86486,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/perles-rep-hi-f0d98fae6ee8.json",
+      "url": "https://easyanat.com/assets/atlas/perles-rep-hi-f0d98fae6ee8.json",
+      "file": "assets_atlas_perles-rep-hi-f0d98fae6ee8.json",
+      "bytes": 190786,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/perles-rep-ja-3d894bfc432b.json",
+      "url": "https://easyanat.com/assets/atlas/perles-rep-ja-3d894bfc432b.json",
+      "file": "assets_atlas_perles-rep-ja-3d894bfc432b.json",
+      "bytes": 89832,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/perles-rep-ko-b00b0f2855c9.json",
+      "url": "https://easyanat.com/assets/atlas/perles-rep-ko-b00b0f2855c9.json",
+      "file": "assets_atlas_perles-rep-ko-b00b0f2855c9.json",
+      "bytes": 86460,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/perles-rep-la-b0078c410358.json",
+      "url": "https://easyanat.com/assets/atlas/perles-rep-la-b0078c410358.json",
+      "file": "assets_atlas_perles-rep-la-b0078c410358.json",
+      "bytes": 81783,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/perles-rep-pt-7c96584bf9f5.json",
+      "url": "https://easyanat.com/assets/atlas/perles-rep-pt-7c96584bf9f5.json",
+      "file": "assets_atlas_perles-rep-pt-7c96584bf9f5.json",
+      "bytes": 84441,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/perles-rep-zh-dbe8055ca58d.json",
+      "url": "https://easyanat.com/assets/atlas/perles-rep-zh-dbe8055ca58d.json",
+      "file": "assets_atlas_perles-rep-zh-dbe8055ca58d.json",
+      "bytes": 66047,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/perles-za-ac-ar-53f97485d597.json",
+      "url": "https://easyanat.com/assets/atlas/perles-za-ac-ar-53f97485d597.json",
+      "file": "assets_atlas_perles-za-ac-ar-53f97485d597.json",
+      "bytes": 152122,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/perles-za-ac-de-bfe4d9638663.json",
+      "url": "https://easyanat.com/assets/atlas/perles-za-ac-de-bfe4d9638663.json",
+      "file": "assets_atlas_perles-za-ac-de-bfe4d9638663.json",
+      "bytes": 111637,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/perles-za-ac-en-a4e6991c2cd5.json",
+      "url": "https://easyanat.com/assets/atlas/perles-za-ac-en-a4e6991c2cd5.json",
+      "file": "assets_atlas_perles-za-ac-en-a4e6991c2cd5.json",
+      "bytes": 101465,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/perles-za-ac-es-b941334adc3e.json",
+      "url": "https://easyanat.com/assets/atlas/perles-za-ac-es-b941334adc3e.json",
+      "file": "assets_atlas_perles-za-ac-es-b941334adc3e.json",
+      "bytes": 109435,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/perles-za-ac-fr-525bd0137fb5.json",
+      "url": "https://easyanat.com/assets/atlas/perles-za-ac-fr-525bd0137fb5.json",
+      "file": "assets_atlas_perles-za-ac-fr-525bd0137fb5.json",
+      "bytes": 107276,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/perles-za-ac-hi-f9a9ea39a31f.json",
+      "url": "https://easyanat.com/assets/atlas/perles-za-ac-hi-f9a9ea39a31f.json",
+      "file": "assets_atlas_perles-za-ac-hi-f9a9ea39a31f.json",
+      "bytes": 245964,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/perles-za-ac-ja-b670e226bd46.json",
+      "url": "https://easyanat.com/assets/atlas/perles-za-ac-ja-b670e226bd46.json",
+      "file": "assets_atlas_perles-za-ac-ja-b670e226bd46.json",
+      "bytes": 110986,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/perles-za-ac-ko-7d314523286f.json",
+      "url": "https://easyanat.com/assets/atlas/perles-za-ac-ko-7d314523286f.json",
+      "file": "assets_atlas_perles-za-ac-ko-7d314523286f.json",
+      "bytes": 107323,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/perles-za-ac-la-de6c37a3f746.json",
+      "url": "https://easyanat.com/assets/atlas/perles-za-ac-la-de6c37a3f746.json",
+      "file": "assets_atlas_perles-za-ac-la-de6c37a3f746.json",
+      "bytes": 101491,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/perles-za-ac-pt-637ff7406449.json",
+      "url": "https://easyanat.com/assets/atlas/perles-za-ac-pt-637ff7406449.json",
+      "file": "assets_atlas_perles-za-ac-pt-637ff7406449.json",
+      "bytes": 107699,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/perles-za-ac-zh-5179efbd09e8.json",
+      "url": "https://easyanat.com/assets/atlas/perles-za-ac-zh-5179efbd09e8.json",
+      "file": "assets_atlas_perles-za-ac-zh-5179efbd09e8.json",
+      "bytes": 83642,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/perles-za-dh-ar-bc587415e3ca.json",
+      "url": "https://easyanat.com/assets/atlas/perles-za-dh-ar-bc587415e3ca.json",
+      "file": "assets_atlas_perles-za-dh-ar-bc587415e3ca.json",
+      "bytes": 86849,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/perles-za-dh-de-cbcdf1716d77.json",
+      "url": "https://easyanat.com/assets/atlas/perles-za-dh-de-cbcdf1716d77.json",
+      "file": "assets_atlas_perles-za-dh-de-cbcdf1716d77.json",
+      "bytes": 63414,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/perles-za-dh-en-bb1c50fa47d2.json",
+      "url": "https://easyanat.com/assets/atlas/perles-za-dh-en-bb1c50fa47d2.json",
+      "file": "assets_atlas_perles-za-dh-en-bb1c50fa47d2.json",
+      "bytes": 57038,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/perles-za-dh-es-a6b1cf4eee6f.json",
+      "url": "https://easyanat.com/assets/atlas/perles-za-dh-es-a6b1cf4eee6f.json",
+      "file": "assets_atlas_perles-za-dh-es-a6b1cf4eee6f.json",
+      "bytes": 61792,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/perles-za-dh-fr-7d21e1173f10.json",
+      "url": "https://easyanat.com/assets/atlas/perles-za-dh-fr-7d21e1173f10.json",
+      "file": "assets_atlas_perles-za-dh-fr-7d21e1173f10.json",
+      "bytes": 60525,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/perles-za-dh-hi-ce1519a94a96.json",
+      "url": "https://easyanat.com/assets/atlas/perles-za-dh-hi-ce1519a94a96.json",
+      "file": "assets_atlas_perles-za-dh-hi-ce1519a94a96.json",
+      "bytes": 142753,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/perles-za-dh-ja-40a80eb95506.json",
+      "url": "https://easyanat.com/assets/atlas/perles-za-dh-ja-40a80eb95506.json",
+      "file": "assets_atlas_perles-za-dh-ja-40a80eb95506.json",
+      "bytes": 63021,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/perles-za-dh-ko-99631f6307e5.json",
+      "url": "https://easyanat.com/assets/atlas/perles-za-dh-ko-99631f6307e5.json",
+      "file": "assets_atlas_perles-za-dh-ko-99631f6307e5.json",
+      "bytes": 61513,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/perles-za-dh-la-7388a06435f2.json",
+      "url": "https://easyanat.com/assets/atlas/perles-za-dh-la-7388a06435f2.json",
+      "file": "assets_atlas_perles-za-dh-la-7388a06435f2.json",
+      "bytes": 57032,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/perles-za-dh-pt-e6f10d096050.json",
+      "url": "https://easyanat.com/assets/atlas/perles-za-dh-pt-e6f10d096050.json",
+      "file": "assets_atlas_perles-za-dh-pt-e6f10d096050.json",
+      "bytes": 61173,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/perles-za-dh-zh-344be7a79656.json",
+      "url": "https://easyanat.com/assets/atlas/perles-za-dh-zh-344be7a79656.json",
+      "file": "assets_atlas_perles-za-dh-zh-344be7a79656.json",
+      "bytes": 47581,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/perles-za-il-ar-332bde39e833.json",
+      "url": "https://easyanat.com/assets/atlas/perles-za-il-ar-332bde39e833.json",
+      "file": "assets_atlas_perles-za-il-ar-332bde39e833.json",
+      "bytes": 141391,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/perles-za-il-de-b4019786c7d1.json",
+      "url": "https://easyanat.com/assets/atlas/perles-za-il-de-b4019786c7d1.json",
+      "file": "assets_atlas_perles-za-il-de-b4019786c7d1.json",
+      "bytes": 105696,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/perles-za-il-en-b6ea2e715576.json",
+      "url": "https://easyanat.com/assets/atlas/perles-za-il-en-b6ea2e715576.json",
+      "file": "assets_atlas_perles-za-il-en-b6ea2e715576.json",
+      "bytes": 96575,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/perles-za-il-es-aa4539db1e59.json",
+      "url": "https://easyanat.com/assets/atlas/perles-za-il-es-aa4539db1e59.json",
+      "file": "assets_atlas_perles-za-il-es-aa4539db1e59.json",
+      "bytes": 103066,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/perles-za-il-fr-1c17f0aa309c.json",
+      "url": "https://easyanat.com/assets/atlas/perles-za-il-fr-1c17f0aa309c.json",
+      "file": "assets_atlas_perles-za-il-fr-1c17f0aa309c.json",
+      "bytes": 103392,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/perles-za-il-hi-bb2d2375f349.json",
+      "url": "https://easyanat.com/assets/atlas/perles-za-il-hi-bb2d2375f349.json",
+      "file": "assets_atlas_perles-za-il-hi-bb2d2375f349.json",
+      "bytes": 229908,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/perles-za-il-ja-90d713b8d869.json",
+      "url": "https://easyanat.com/assets/atlas/perles-za-il-ja-90d713b8d869.json",
+      "file": "assets_atlas_perles-za-il-ja-90d713b8d869.json",
+      "bytes": 105936,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/perles-za-il-ko-215505b9e232.json",
+      "url": "https://easyanat.com/assets/atlas/perles-za-il-ko-215505b9e232.json",
+      "file": "assets_atlas_perles-za-il-ko-215505b9e232.json",
+      "bytes": 100651,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/perles-za-il-la-11f6ddc239fa.json",
+      "url": "https://easyanat.com/assets/atlas/perles-za-il-la-11f6ddc239fa.json",
+      "file": "assets_atlas_perles-za-il-la-11f6ddc239fa.json",
+      "bytes": 96556,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/perles-za-il-pt-2beec7892d04.json",
+      "url": "https://easyanat.com/assets/atlas/perles-za-il-pt-2beec7892d04.json",
+      "file": "assets_atlas_perles-za-il-pt-2beec7892d04.json",
+      "bytes": 100517,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/perles-za-il-zh-c41550bd49ec.json",
+      "url": "https://easyanat.com/assets/atlas/perles-za-il-zh-c41550bd49ec.json",
+      "file": "assets_atlas_perles-za-il-zh-c41550bd49ec.json",
+      "bytes": 78618,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/perles-za-mp-ar-b2a0b8eab1ca.json",
+      "url": "https://easyanat.com/assets/atlas/perles-za-mp-ar-b2a0b8eab1ca.json",
+      "file": "assets_atlas_perles-za-mp-ar-b2a0b8eab1ca.json",
+      "bytes": 175760,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/perles-za-mp-de-848db0d17629.json",
+      "url": "https://easyanat.com/assets/atlas/perles-za-mp-de-848db0d17629.json",
+      "file": "assets_atlas_perles-za-mp-de-848db0d17629.json",
+      "bytes": 131198,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/perles-za-mp-en-aef12ddd2d81.json",
+      "url": "https://easyanat.com/assets/atlas/perles-za-mp-en-aef12ddd2d81.json",
+      "file": "assets_atlas_perles-za-mp-en-aef12ddd2d81.json",
+      "bytes": 120052,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/perles-za-mp-es-a9b42aadf839.json",
+      "url": "https://easyanat.com/assets/atlas/perles-za-mp-es-a9b42aadf839.json",
+      "file": "assets_atlas_perles-za-mp-es-a9b42aadf839.json",
+      "bytes": 127405,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/perles-za-mp-fr-28f6ba9f6716.json",
+      "url": "https://easyanat.com/assets/atlas/perles-za-mp-fr-28f6ba9f6716.json",
+      "file": "assets_atlas_perles-za-mp-fr-28f6ba9f6716.json",
+      "bytes": 127949,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/perles-za-mp-hi-23d97c53798d.json",
+      "url": "https://easyanat.com/assets/atlas/perles-za-mp-hi-23d97c53798d.json",
+      "file": "assets_atlas_perles-za-mp-hi-23d97c53798d.json",
+      "bytes": 286753,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/perles-za-mp-ja-15dd9bb7acad.json",
+      "url": "https://easyanat.com/assets/atlas/perles-za-mp-ja-15dd9bb7acad.json",
+      "file": "assets_atlas_perles-za-mp-ja-15dd9bb7acad.json",
+      "bytes": 131960,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/perles-za-mp-ko-f295464c008a.json",
+      "url": "https://easyanat.com/assets/atlas/perles-za-mp-ko-f295464c008a.json",
+      "file": "assets_atlas_perles-za-mp-ko-f295464c008a.json",
+      "bytes": 126014,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/perles-za-mp-la-2f957b6eb776.json",
+      "url": "https://easyanat.com/assets/atlas/perles-za-mp-la-2f957b6eb776.json",
+      "file": "assets_atlas_perles-za-mp-la-2f957b6eb776.json",
+      "bytes": 120038,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/perles-za-mp-pt-70cce45974d1.json",
+      "url": "https://easyanat.com/assets/atlas/perles-za-mp-pt-70cce45974d1.json",
+      "file": "assets_atlas_perles-za-mp-pt-70cce45974d1.json",
+      "bytes": 124149,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/perles-za-mp-zh-b62e3f96ba3d.json",
+      "url": "https://easyanat.com/assets/atlas/perles-za-mp-zh-b62e3f96ba3d.json",
+      "file": "assets_atlas_perles-za-mp-zh-b62e3f96ba3d.json",
+      "bytes": 97550,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/perles-za-qz-ar-fd98c3ada6ea.json",
+      "url": "https://easyanat.com/assets/atlas/perles-za-qz-ar-fd98c3ada6ea.json",
+      "file": "assets_atlas_perles-za-qz-ar-fd98c3ada6ea.json",
+      "bytes": 164687,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/perles-za-qz-de-cc18139e8b5a.json",
+      "url": "https://easyanat.com/assets/atlas/perles-za-qz-de-cc18139e8b5a.json",
+      "file": "assets_atlas_perles-za-qz-de-cc18139e8b5a.json",
+      "bytes": 123048,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/perles-za-qz-en-c0a8aa73e6db.json",
+      "url": "https://easyanat.com/assets/atlas/perles-za-qz-en-c0a8aa73e6db.json",
+      "file": "assets_atlas_perles-za-qz-en-c0a8aa73e6db.json",
+      "bytes": 112648,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/perles-za-qz-es-a46ab7469bc6.json",
+      "url": "https://easyanat.com/assets/atlas/perles-za-qz-es-a46ab7469bc6.json",
+      "file": "assets_atlas_perles-za-qz-es-a46ab7469bc6.json",
+      "bytes": 119796,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/perles-za-qz-fr-d62e07e91b5a.json",
+      "url": "https://easyanat.com/assets/atlas/perles-za-qz-fr-d62e07e91b5a.json",
+      "file": "assets_atlas_perles-za-qz-fr-d62e07e91b5a.json",
+      "bytes": 120270,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/perles-za-qz-hi-060cdaa6655c.json",
+      "url": "https://easyanat.com/assets/atlas/perles-za-qz-hi-060cdaa6655c.json",
+      "file": "assets_atlas_perles-za-qz-hi-060cdaa6655c.json",
+      "bytes": 270770,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/perles-za-qz-ja-87d4525fdfd0.json",
+      "url": "https://easyanat.com/assets/atlas/perles-za-qz-ja-87d4525fdfd0.json",
+      "file": "assets_atlas_perles-za-qz-ja-87d4525fdfd0.json",
+      "bytes": 123667,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/perles-za-qz-ko-0fee2a8d313a.json",
+      "url": "https://easyanat.com/assets/atlas/perles-za-qz-ko-0fee2a8d313a.json",
+      "file": "assets_atlas_perles-za-qz-ko-0fee2a8d313a.json",
+      "bytes": 117743,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/perles-za-qz-la-a5094b3ee10c.json",
+      "url": "https://easyanat.com/assets/atlas/perles-za-qz-la-a5094b3ee10c.json",
+      "file": "assets_atlas_perles-za-qz-la-a5094b3ee10c.json",
+      "bytes": 112641,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/perles-za-qz-pt-a7948cbcd3a6.json",
+      "url": "https://easyanat.com/assets/atlas/perles-za-qz-pt-a7948cbcd3a6.json",
+      "file": "assets_atlas_perles-za-qz-pt-a7948cbcd3a6.json",
+      "bytes": 116633,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/perles-za-qz-zh-47e15e90386e.json",
+      "url": "https://easyanat.com/assets/atlas/perles-za-qz-zh-47e15e90386e.json",
+      "file": "assets_atlas_perles-za-qz-zh-47e15e90386e.json",
+      "bytes": 92172,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/serie-bronches-bdd53817a6d5.json",
+      "url": "https://easyanat.com/assets/atlas/serie-bronches-bdd53817a6d5.json",
+      "file": "assets_atlas_serie-bronches-bdd53817a6d5.json",
+      "bytes": 86982,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/serie-carotides-62d9485616ca.json",
+      "url": "https://easyanat.com/assets/atlas/serie-carotides-62d9485616ca.json",
+      "file": "assets_atlas_serie-carotides-62d9485616ca.json",
+      "bytes": 33633,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/serie-cervical-b46df5280cf1.json",
+      "url": "https://easyanat.com/assets/atlas/serie-cervical-b46df5280cf1.json",
+      "file": "assets_atlas_serie-cervical-b46df5280cf1.json",
+      "bytes": 82573,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/serie-cheville-a22209e891d0.json",
+      "url": "https://easyanat.com/assets/atlas/serie-cheville-a22209e891d0.json",
+      "file": "assets_atlas_serie-cheville-a22209e891d0.json",
+      "bytes": 308457,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/serie-coeliaque-e96226f711f5.json",
+      "url": "https://easyanat.com/assets/atlas/serie-coeliaque-e96226f711f5.json",
+      "file": "assets_atlas_serie-coeliaque-e96226f711f5.json",
+      "bytes": 51698,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/serie-coeur-f0c64784b70f.json",
+      "url": "https://easyanat.com/assets/atlas/serie-coeur-f0c64784b70f.json",
+      "file": "assets_atlas_serie-coeur-f0c64784b70f.json",
+      "bytes": 519050,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/serie-coiffe-8cce0f6276d6.json",
+      "url": "https://easyanat.com/assets/atlas/serie-coiffe-8cce0f6276d6.json",
+      "file": "assets_atlas_serie-coiffe-8cce0f6276d6.json",
+      "bytes": 208388,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/serie-confluent-b4d3161a1b77.json",
+      "url": "https://easyanat.com/assets/atlas/serie-confluent-b4d3161a1b77.json",
+      "file": "assets_atlas_serie-confluent-b4d3161a1b77.json",
+      "bytes": 72011,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/serie-coude-06928fd07545.json",
+      "url": "https://easyanat.com/assets/atlas/serie-coude-06928fd07545.json",
+      "file": "assets_atlas_serie-coude-06928fd07545.json",
+      "bytes": 118041,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/serie-epaule-d822f6ef3ed2.json",
+      "url": "https://easyanat.com/assets/atlas/serie-epaule-d822f6ef3ed2.json",
+      "file": "assets_atlas_serie-epaule-d822f6ef3ed2.json",
+      "bytes": 127353,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/serie-fessiers-fd2cb70e789e.json",
+      "url": "https://easyanat.com/assets/atlas/serie-fessiers-fd2cb70e789e.json",
+      "file": "assets_atlas_serie-fessiers-fd2cb70e789e.json",
+      "bytes": 1417521,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/serie-foie-265105e0b740.json",
+      "url": "https://easyanat.com/assets/atlas/serie-foie-265105e0b740.json",
+      "file": "assets_atlas_serie-foie-265105e0b740.json",
+      "bytes": 431861,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/serie-genou-os-05b31ccc462a.json",
+      "url": "https://easyanat.com/assets/atlas/serie-genou-os-05b31ccc462a.json",
+      "file": "assets_atlas_serie-genou-os-05b31ccc462a.json",
+      "bytes": 391014,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/serie-hanches-ddc4e9385314.json",
+      "url": "https://easyanat.com/assets/atlas/serie-hanches-ddc4e9385314.json",
+      "file": "assets_atlas_serie-hanches-ddc4e9385314.json",
+      "bytes": 1002855,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/serie-hepatiques-b262f9c8256f.json",
+      "url": "https://easyanat.com/assets/atlas/serie-hepatiques-b262f9c8256f.json",
+      "file": "assets_atlas_serie-hepatiques-b262f9c8256f.json",
+      "bytes": 118419,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/serie-hiles-b982b551025b.json",
+      "url": "https://easyanat.com/assets/atlas/serie-hiles-b982b551025b.json",
+      "file": "assets_atlas_serie-hiles-b982b551025b.json",
+      "bytes": 189439,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/serie-iliaques-62ba0545b717.json",
+      "url": "https://easyanat.com/assets/atlas/serie-iliaques-62ba0545b717.json",
+      "file": "assets_atlas_serie-iliaques-62ba0545b717.json",
+      "bytes": 149902,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/serie-jambe-0c86462f334a.json",
+      "url": "https://easyanat.com/assets/atlas/serie-jambe-0c86462f334a.json",
+      "file": "assets_atlas_serie-jambe-0c86462f334a.json",
+      "bytes": 839338,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/serie-lobes-7040a4416244.json",
+      "url": "https://easyanat.com/assets/atlas/serie-lobes-7040a4416244.json",
+      "file": "assets_atlas_serie-lobes-7040a4416244.json",
+      "bytes": 1902559,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/serie-lombaire-a733a85980e7.json",
+      "url": "https://easyanat.com/assets/atlas/serie-lombaire-a733a85980e7.json",
+      "file": "assets_atlas_serie-lombaire-a733a85980e7.json",
+      "bytes": 132459,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/serie-lombes-8c375edc60e8.json",
+      "url": "https://easyanat.com/assets/atlas/serie-lombes-8c375edc60e8.json",
+      "file": "assets_atlas_serie-lombes-8c375edc60e8.json",
+      "bytes": 669935,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/serie-mediastin-4d7938870dd2.json",
+      "url": "https://easyanat.com/assets/atlas/serie-mediastin-4d7938870dd2.json",
+      "file": "assets_atlas_serie-mediastin-4d7938870dd2.json",
+      "bytes": 135117,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/serie-mesentere-acfe21ed6c10.json",
+      "url": "https://easyanat.com/assets/atlas/serie-mesentere-acfe21ed6c10.json",
+      "file": "assets_atlas_serie-mesentere-acfe21ed6c10.json",
+      "bytes": 62116,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/serie-noyaux-ebc5ed0e168b.json",
+      "url": "https://easyanat.com/assets/atlas/serie-noyaux-ebc5ed0e168b.json",
+      "file": "assets_atlas_serie-noyaux-ebc5ed0e168b.json",
+      "bytes": 118359,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/serie-pancreas-f41c004b0fdf.json",
+      "url": "https://easyanat.com/assets/atlas/serie-pancreas-f41c004b0fdf.json",
+      "file": "assets_atlas_serie-pancreas-f41c004b0fdf.json",
+      "bytes": 118576,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/serie-paroi-0b23e4a58d61.json",
+      "url": "https://easyanat.com/assets/atlas/serie-paroi-0b23e4a58d61.json",
+      "file": "assets_atlas_serie-paroi-0b23e4a58d61.json",
+      "bytes": 1165841,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/serie-pelvis-5785a771db69.json",
+      "url": "https://easyanat.com/assets/atlas/serie-pelvis-5785a771db69.json",
+      "file": "assets_atlas_serie-pelvis-5785a771db69.json",
+      "bytes": 332168,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/serie-porte-ef558b75e707.json",
+      "url": "https://easyanat.com/assets/atlas/serie-porte-ef558b75e707.json",
+      "file": "assets_atlas_serie-porte-ef558b75e707.json",
+      "bytes": 64080,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/serie-pulmonaires-66ad6dd3b647.json",
+      "url": "https://easyanat.com/assets/atlas/serie-pulmonaires-66ad6dd3b647.json",
+      "file": "assets_atlas_serie-pulmonaires-66ad6dd3b647.json",
+      "bytes": 87100,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/serie-rate-9993acecbdb5.json",
+      "url": "https://easyanat.com/assets/atlas/serie-rate-9993acecbdb5.json",
+      "file": "assets_atlas_serie-rate-9993acecbdb5.json",
+      "bytes": 294558,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/serie-reins-9a3c670a5b01.json",
+      "url": "https://easyanat.com/assets/atlas/serie-reins-9a3c670a5b01.json",
+      "file": "assets_atlas_serie-reins-9a3c670a5b01.json",
+      "bytes": 223081,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/serie-scalenes-34b2099e32fe.json",
+      "url": "https://easyanat.com/assets/atlas/serie-scalenes-34b2099e32fe.json",
+      "file": "assets_atlas_serie-scalenes-34b2099e32fe.json",
+      "bytes": 47039,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/serie-serie-0-46f20957f134.json",
+      "url": "https://easyanat.com/assets/atlas/serie-serie-0-46f20957f134.json",
+      "file": "assets_atlas_serie-serie-0-46f20957f134.json",
+      "bytes": 1147835,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/serie-serie-1-fa89b6f4c0b8.json",
+      "url": "https://easyanat.com/assets/atlas/serie-serie-1-fa89b6f4c0b8.json",
+      "file": "assets_atlas_serie-serie-1-fa89b6f4c0b8.json",
+      "bytes": 1236326,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/serie-serie-2-ad59556198f9.json",
+      "url": "https://easyanat.com/assets/atlas/serie-serie-2-ad59556198f9.json",
+      "file": "assets_atlas_serie-serie-2-ad59556198f9.json",
+      "bytes": 883809,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/serie-serie-3-ed7d1c09c4a3.json",
+      "url": "https://easyanat.com/assets/atlas/serie-serie-3-ed7d1c09c4a3.json",
+      "file": "assets_atlas_serie-serie-3-ed7d1c09c4a3.json",
+      "bytes": 900308,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/serie-serie-4-197a026ac58e.json",
+      "url": "https://easyanat.com/assets/atlas/serie-serie-4-197a026ac58e.json",
+      "file": "assets_atlas_serie-serie-4-197a026ac58e.json",
+      "bytes": 1495561,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/serie-sternum-45f426c07699.json",
+      "url": "https://easyanat.com/assets/atlas/serie-sternum-45f426c07699.json",
+      "file": "assets_atlas_serie-sternum-45f426c07699.json",
+      "bytes": 126776,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/serie-surrenales-872bfab97eff.json",
+      "url": "https://easyanat.com/assets/atlas/serie-surrenales-872bfab97eff.json",
+      "file": "assets_atlas_serie-surrenales-872bfab97eff.json",
+      "bytes": 251970,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/serie-sylviennes-915813d05404.json",
+      "url": "https://easyanat.com/assets/atlas/serie-sylviennes-915813d05404.json",
+      "file": "assets_atlas_serie-sylviennes-915813d05404.json",
+      "bytes": 37415,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/serie-tarse-1d5639dba312.json",
+      "url": "https://easyanat.com/assets/atlas/serie-tarse-1d5639dba312.json",
+      "file": "assets_atlas_serie-tarse-1d5639dba312.json",
+      "bytes": 187173,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/serie-temporal-99f32c2a28ab.json",
+      "url": "https://easyanat.com/assets/atlas/serie-temporal-99f32c2a28ab.json",
+      "file": "assets_atlas_serie-temporal-99f32c2a28ab.json",
+      "bytes": 74246,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/serie-thoracique-b7eea741c498.json",
+      "url": "https://easyanat.com/assets/atlas/serie-thoracique-b7eea741c498.json",
+      "file": "assets_atlas_serie-thoracique-b7eea741c498.json",
+      "bytes": 99024,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/serie-tronc-890e615750ad.json",
+      "url": "https://easyanat.com/assets/atlas/serie-tronc-890e615750ad.json",
+      "file": "assets_atlas_serie-tronc-890e615750ad.json",
+      "bytes": 75169,
+      "indexed": 0
+    },
+    {
+      "path": "/assets/atlas/serie-ventricules-bbf73ec5f967.json",
+      "url": "https://easyanat.com/assets/atlas/serie-ventricules-bbf73ec5f967.json",
+      "file": "assets_atlas_serie-ventricules-bbf73ec5f967.json",
+      "bytes": 107418,
+      "indexed": 0
+    },
+    {
+      "path": "/data/dissection/coupes.json",
+      "url": "https://easyanat.com/data/dissection/coupes.json",
+      "file": "data_dissection_coupes.json",
+      "bytes": 471971,
+      "indexed": 0
+    },
+    {
+      "path": "/data/dissection/fiches.json",
+      "url": "https://easyanat.com/data/dissection/fiches.json",
+      "file": "data_dissection_fiches.json",
+      "bytes": 3,
+      "indexed": 0
+    },
+    {
+      "path": "/data/dissection/thorax.json",
+      "url": "https://easyanat.com/data/dissection/thorax.json",
+      "file": "data_dissection_thorax.json",
+      "bytes": 23457,
+      "indexed": 0
+    },
+    {
+      "path": "/data/reperes_poses.json",
+      "url": "https://easyanat.com/data/reperes_poses.json",
+      "file": "data_reperes_poses.json",
+      "bytes": 867,
+      "indexed": 4
+    },
+    {
+      "path": "/i18n/ar/noms.json",
+      "url": "https://easyanat.com/i18n/ar/noms.json?v=591e86543c",
+      "file": "i18n_ar_noms.json",
+      "bytes": 752968,
+      "indexed": 0
+    },
+    {
+      "path": "/i18n/ar/ui.json",
+      "url": "https://easyanat.com/i18n/ar/ui.json?v=fd1b391d28",
+      "file": "i18n_ar_ui.json",
+      "bytes": 422584,
+      "indexed": 0
+    },
+    {
+      "path": "/i18n/de/noms.json",
+      "url": "https://easyanat.com/i18n/de/noms.json?v=3ed167a8f9",
+      "file": "i18n_de_noms.json",
+      "bytes": 523418,
+      "indexed": 0
+    },
+    {
+      "path": "/i18n/de/ui.json",
+      "url": "https://easyanat.com/i18n/de/ui.json?v=788675ff72",
+      "file": "i18n_de_ui.json",
+      "bytes": 319863,
+      "indexed": 0
+    },
+    {
+      "path": "/i18n/en/noms.json",
+      "url": "https://easyanat.com/i18n/en/noms.json?v=dfed6c0554",
+      "file": "i18n_en_noms.json",
+      "bytes": 520888,
+      "indexed": 0
+    },
+    {
+      "path": "/i18n/en/ui.json",
+      "url": "https://easyanat.com/i18n/en/ui.json?v=067ecad0d7",
+      "file": "i18n_en_ui.json",
+      "bytes": 303748,
+      "indexed": 0
+    },
+    {
+      "path": "/i18n/es/noms.json",
+      "url": "https://easyanat.com/i18n/es/noms.json?v=c110dfda31",
+      "file": "i18n_es_noms.json",
+      "bytes": 537562,
+      "indexed": 0
+    },
+    {
+      "path": "/i18n/es/ui.json",
+      "url": "https://easyanat.com/i18n/es/ui.json?v=6eff06afc9",
+      "file": "i18n_es_ui.json",
+      "bytes": 312789,
+      "indexed": 0
+    },
+    {
+      "path": "/i18n/hi/noms.json",
+      "url": "https://easyanat.com/i18n/hi/noms.json?v=d08d8cdef8",
+      "file": "i18n_hi_noms.json",
+      "bytes": 1010622,
+      "indexed": 0
+    },
+    {
+      "path": "/i18n/hi/ui.json",
+      "url": "https://easyanat.com/i18n/hi/ui.json?v=282a8de750",
+      "file": "i18n_hi_ui.json",
+      "bytes": 583724,
+      "indexed": 0
+    },
+    {
+      "path": "/i18n/ja/noms.json",
+      "url": "https://easyanat.com/i18n/ja/noms.json?v=d6243929cb",
+      "file": "i18n_ja_noms.json",
+      "bytes": 409645,
+      "indexed": 0
+    },
+    {
+      "path": "/i18n/ja/ui.json",
+      "url": "https://easyanat.com/i18n/ja/ui.json?v=e8cca55433",
+      "file": "i18n_ja_ui.json",
+      "bytes": 306634,
+      "indexed": 0
+    },
+    {
+      "path": "/i18n/ko/noms.json",
+      "url": "https://easyanat.com/i18n/ko/noms.json?v=205b39add5",
+      "file": "i18n_ko_noms.json",
+      "bytes": 462836,
+      "indexed": 0
+    },
+    {
+      "path": "/i18n/ko/ui.json",
+      "url": "https://easyanat.com/i18n/ko/ui.json?v=bcd8b9b669",
+      "file": "i18n_ko_ui.json",
+      "bytes": 308949,
+      "indexed": 0
+    },
+    {
+      "path": "/i18n/la/noms.json",
+      "url": "https://easyanat.com/i18n/la/noms.json?v=33080ff1dd",
+      "file": "i18n_la_noms.json",
+      "bytes": 553739,
+      "indexed": 0
+    },
+    {
+      "path": "/i18n/la/ui.json",
+      "url": "https://easyanat.com/i18n/la/ui.json?v=c40d26de45",
+      "file": "i18n_la_ui.json",
+      "bytes": 300620,
+      "indexed": 0
+    },
+    {
+      "path": "/i18n/pt/noms.json",
+      "url": "https://easyanat.com/i18n/pt/noms.json?v=bb3ad9587b",
+      "file": "i18n_pt_noms.json",
+      "bytes": 526609,
+      "indexed": 0
+    },
+    {
+      "path": "/i18n/pt/ui.json",
+      "url": "https://easyanat.com/i18n/pt/ui.json?v=2526149e88",
+      "file": "i18n_pt_ui.json",
+      "bytes": 307760,
+      "indexed": 0
+    },
+    {
+      "path": "/i18n/zh/noms.json",
+      "url": "https://easyanat.com/i18n/zh/noms.json?v=65426e1df9",
+      "file": "i18n_zh_noms.json",
+      "bytes": 385358,
+      "indexed": 0
+    },
+    {
+      "path": "/i18n/zh/ui.json",
+      "url": "https://easyanat.com/i18n/zh/ui.json?v=723875b8b4",
+      "file": "i18n_zh_ui.json",
+      "bytes": 258808,
+      "indexed": 0
+    }
+  ],
+  "youtube_urls_found": 1,
+  "youtube_urls_sample": [
+    "https://www.youtube.com/watch?v=7fH-crhv4Vo"
+  ],
+  "indexed_structures": 1214
+}

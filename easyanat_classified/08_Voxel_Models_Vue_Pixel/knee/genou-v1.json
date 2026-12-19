@@ -1,0 +1,259 @@
+{
+ "version": "genou-v1",
+ "titre": "Genou gauche · IRM 7 T",
+ "pas_mm": 1.0,
+ "dims": [
+  112,
+  158,
+  158
+ ],
+ "codage": "rle-varint-u8",
+ "fichier": "genou-v1.bin",
+ "structures": {
+  "1": {
+   "nom": "Fémur",
+   "g": "Os",
+   "t": "os",
+   "clinique": "Fractures sus- et intercondyliennes, contusions osseuses (pivot shift : condyle latéral), ostéonécrose (SPONK) du condyle médial.",
+   "n": 161115
+  },
+  "2": {
+   "nom": "Tibia",
+   "g": "Os",
+   "t": "os",
+   "clinique": "Fractures du plateau (Schatzker), fracture de Segond (tubercule tibial latéral), avulsion des épines (LCA) ou de la facette du LCP. Pente latérale forte et plateau médial peu creux : facteurs de risque de rupture du LCA.",
+   "n": 97354
+  },
+  "3": {
+   "nom": "Fibula",
+   "g": "Os",
+   "t": "os",
+   "clinique": "Fracture-avulsion de l'apex (« arcuate sign ») = lésion du point d'angle postéro-latéral ; à ne pas confondre avec une cyamella. Nerf fibulaire commun au col.",
+   "n": 9518
+  },
+  "4": {
+   "nom": "Patella",
+   "g": "Os",
+   "t": "os",
+   "clinique": "Luxation latérale (contusions en miroir : facette médiale patellaire + condyle latéral), fracture, patella bipartita (supéro-latérale), défect dorsal.",
+   "n": 12582
+  },
+  "5": {
+   "nom": "Cartilage fémoral",
+   "g": "Cartilages et ménisques",
+   "t": "cartilage",
+   "clinique": "Chondropathie (grades ICRS), lésions ostéochondrales, ostéochondrite disséquante (face latérale du condyle médial).",
+   "n": 11320
+  },
+  "6": {
+   "nom": "Cartilage tibial médial",
+   "g": "Cartilages et ménisques",
+   "t": "cartilage",
+   "n": 2276
+  },
+  "7": {
+   "nom": "Cartilage tibial latéral",
+   "g": "Cartilages et ménisques",
+   "t": "cartilage",
+   "n": 2072
+  },
+  "8": {
+   "nom": "Cartilage patellaire",
+   "g": "Cartilages et ménisques",
+   "t": "cartilage",
+   "clinique": "Cartilage le plus épais du corps ; épaisseur variable d'un point à l'autre (surfaces osseuse et cartilagineuse non parallèles). Chondromalacie.",
+   "n": 3965
+  },
+  "9": {
+   "nom": "Ménisque médial",
+   "g": "Cartilages et ménisques",
+   "t": "cartilage",
+   "clinique": "Lésions de la corne postérieure (les plus fréquentes), anse de seau (double LCP), lésion radiaire de racine postérieure, lésion de rampe (associée au LCA). Extrusion ≥ 3 mm sur la coupe coronale médiane : seuil à moduler avec l'âge.",
+   "n": 1447
+  },
+  "10": {
+   "nom": "Ménisque latéral",
+   "g": "Cartilages et ménisques",
+   "t": "cartilage",
+   "clinique": "Plus circulaire et mobile. Lésion de racine postérieure associée au LCA, ménisque discoïde (variante), kyste méniscal. Extrusion peu pertinente au ML (les LMF limitent la subluxation).",
+   "n": 1467
+  },
+  "11": {
+   "nom": "Ligament croisé antérieur",
+   "g": "Ligaments",
+   "t": "cartilage",
+   "clinique": "Rupture (pivot, signes indirects : contusions en miroir, tiroir, Segond, LCP plicaturé). Kyste mucoïde, dégénérescence éosinophile (« céleri »). Faisceau intermédiaire et forme « en ruban » près du fémur décrits, sans consensus : pas de zone dédiée.",
+   "n": 2465
+  },
+  "12": {
+   "nom": "Ligament croisé postérieur",
+   "g": "Ligaments",
+   "t": "cartilage",
+   "clinique": "Rupture (tableau de bord, hyperextension), avulsion de la facette tibiale postérieure. Signe du « double LCP » = anse de seau du ménisque médial. Intra-capsulaire, extra-synovial.",
+   "n": 1387
+  },
+  "13": {
+   "nom": "Ligament collatéral médial",
+   "g": "Ligaments",
+   "t": "cartilage",
+   "clinique": "Lésion la plus fréquente du genou (valgus). Grades I-III ; maladie de Pellegrini-Stieda (calcification proximale).",
+   "n": 2217
+  },
+  "14": {
+   "nom": "Ligament collatéral latéral",
+   "g": "Ligaments",
+   "t": "cartilage",
+   "clinique": "Premier frein au varus, surtout à 30° de flexion. Lésion en varus ; isolée rare : rechercher une lésion du point d'angle postéro-latéral (PAPL) associée, grave si méconnue.",
+   "n": 397
+  },
+  "15": {
+   "nom": "Ligament patellaire",
+   "g": "Ligaments",
+   "t": "cartilage",
+   "clinique": "Tendinopathie proximale (jumper's knee), Osgood-Schlatter (distal), Sinding-Larsen (apex). Patella alta / baja. Variantes normales : signal en V proximal postérieur, ondulation.",
+   "n": 4011
+  },
+  "16": {
+   "nom": "Tendon quadricipital",
+   "g": "Tendons",
+   "t": "cartilage",
+   "clinique": "Rupture (sujet âgé, terrain), tendinopathie d'insertion. Zone critique hypovasculaire 1 à 2 cm au-dessus de la patella.",
+   "n": 5001
+  },
+  "17": {
+   "nom": "Tendon du muscle poplité",
+   "g": "Tendons",
+   "t": "cartilage",
+   "clinique": "Plus puissant stabilisateur latéral dynamique du PAPL (frein de la rotation latérale du tibia) ; tendon intra-articulaire mais extra-synovial. Cyamella = sésamoïde, pas une avulsion.",
+   "n": 566
+  },
+  "18": {
+   "nom": "Tendon du biceps fémoral",
+   "g": "Tendons",
+   "t": "cartilage",
+   "clinique": "Avulsion de la tête fibulaire. Le LCL passe entre les chefs long et court ; empreintes distinctes mais contiguës (le « tendon conjoint » est une simplification) ; région physiologiquement hétérogène.",
+   "n": 1369
+  },
+  "19": {
+   "nom": "Muscle vaste médial",
+   "g": "Muscles",
+   "t": "muscle",
+   "n": 41035
+  },
+  "20": {
+   "nom": "Muscle vaste latéral",
+   "g": "Muscles",
+   "t": "muscle",
+   "n": 19756
+  },
+  "21": {
+   "nom": "Muscle vaste intermédiaire",
+   "g": "Muscles",
+   "t": "muscle",
+   "n": 1306
+  },
+  "23": {
+   "nom": "Muscle sartorius",
+   "g": "Muscles",
+   "t": "muscle",
+   "clinique": "Encore largement charnu à hauteur des condyles ; donne la limite haute du tendon `po_sart`.",
+   "n": 19957
+  },
+  "24": {
+   "nom": "Muscle gracile",
+   "g": "Muscles",
+   "t": "muscle",
+   "clinique": "Greffon DIDT avec le semi-tendineux.",
+   "n": 1249
+  },
+  "25": {
+   "nom": "Muscle semi-tendineux",
+   "g": "Muscles",
+   "t": "muscle",
+   "clinique": "Portion charnue jusqu'à la jonction myotendineuse ; au-delà, le tendon = `po_st`.",
+   "n": 2334
+  },
+  "26": {
+   "nom": "Muscle semi-membraneux",
+   "g": "Muscles",
+   "t": "muscle",
+   "clinique": "Jusqu'à 8 attaches (LaPrade 2007) ; 3 bras majeurs consensuels (direct, antérieur, expansion au LPO) ; 5 en IRM selon Beltran 2003, 6 selon De Maeseneer 2014. Stabilisateur dynamique du PAPM ; avulsion du bras direct.",
+   "n": 34871
+  },
+  "27": {
+   "nom": "Muscle biceps fémoral",
+   "g": "Muscles",
+   "t": "muscle",
+   "clinique": "Avulsion de la tête fibulaire. Le LCL passe entre les chefs long et court ; empreintes distinctes mais contiguës (le « tendon conjoint » est une simplification) ; région physiologiquement hétérogène.",
+   "n": 30447
+  },
+  "28": {
+   "nom": "Muscle gastrocnémien médial",
+   "g": "Muscles",
+   "t": "muscle",
+   "clinique": "Repère du kyste poplité (collet entre son tendon et le semi-membraneux).",
+   "n": 87989
+  },
+  "29": {
+   "nom": "Muscle gastrocnémien latéral",
+   "g": "Muscles",
+   "t": "muscle",
+   "clinique": "Insertion sur la fabella si présente ; renforce la coque latérale.",
+   "n": 64268
+  },
+  "30": {
+   "nom": "Muscle poplité",
+   "g": "Muscles",
+   "t": "muscle",
+   "clinique": "Plus puissant stabilisateur latéral dynamique du PAPL (frein de la rotation latérale du tibia) ; tendon intra-articulaire mais extra-synovial. Cyamella = sésamoïde, pas une avulsion.",
+   "n": 11107
+  },
+  "32": {
+   "nom": "Artère poplitée",
+   "g": "Vaisseaux",
+   "t": "artere",
+   "clinique": "Lésion dans les luxations du genou ; anévrisme poplité ; syndrome de l'artère poplitée piégée (types I-VI) ; kyste adventiciel ; variantes de division (7,8 % ; naissance haute de la tibiale antérieure 2 %).",
+   "n": 3192
+  },
+  "33": {
+   "nom": "Veine poplitée",
+   "g": "Vaisseaux",
+   "t": "veine",
+   "clinique": "Thrombose veineuse profonde découverte sur IRM de genou ; compression par un kyste poplité.",
+   "n": 4207
+  },
+  "34": {
+   "nom": "Nerf tibial",
+   "g": "Nerfs",
+   "t": "nerf",
+   "clinique": "Étirement dans les luxations du genou ; compression par un kyste poplité ou mucoïde ; kyste intraneural venu de l'articulation tibio-fibulaire proximale.",
+   "n": 2060
+  },
+  "35": {
+   "nom": "Nerf fibulaire commun",
+   "g": "Nerfs",
+   "t": "nerf",
+   "clinique": "Contourne le col de la fibula : paralysie (steppage) dans les lésions du PAPL, les fractures du col et les kystes mucoïdes tibio-fibulaires.",
+   "n": 805
+  },
+  "36": {
+   "nom": "Corps adipeux infrapatellaire (Hoffa)",
+   "g": "Autres",
+   "t": "graisse",
+   "clinique": "Conflit supéro-latéral, maladie de Hoffa, kyste mucoïde (0,1-0,3 %), hernie antéro-latérale, cyclope après ligamentoplastie.",
+   "n": 19672
+  },
+  "40": {
+   "nom": "Peau",
+   "g": "Enveloppe",
+   "t": "peau",
+   "n": 84010
+  },
+  "41": {
+   "nom": "Tissus mous (graisse, fascias)",
+   "g": "Enveloppe",
+   "t": "graisse_sc",
+   "n": 1026504
+  }
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "version": "squelette-hd-cuisse-d",
+ "titre": "Hanche et cuisse droits · 1 mm",
+ "pas_mm": 1.0,
+ "dims": [
+  171,
+  548,
+  162
+ ],
+ "codage": "rle-varint-u16",
+ "fichier": "squelette-hd-cuisse-d.bin",
+ "structures": {
+  "78": {
+   "nom": "Fémur droit",
+   "g": "Membre inférieur",
+   "sg": "Membre inférieur",
+   "t": "os",
+   "n": 488549
+  },
+  "79": {
+   "nom": "Patella droite",
+   "g": "Membre inférieur",
+   "sg": "Membre inférieur",
+   "t": "os",
+   "n": 22998
+  },
+  "80": {
+   "nom": "Os coxal droit",
+   "g": "Membre inférieur",
+   "sg": "Membre inférieur",
+   "t": "os",
+   "n": 356377
+  }
+ },
+ "source": "Visible Human (femme), U.S. National Library of Medicine ; segmentation des os BoneHub, CC BY 4.0"
+}

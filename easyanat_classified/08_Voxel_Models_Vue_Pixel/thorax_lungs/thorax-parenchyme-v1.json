@@ -1,0 +1,1435 @@
+{
+ "version": "thorax-parenchyme-v1",
+ "titre": "Thorax (parenchyme) · scanner photonique",
+ "pas_mm": 1.25,
+ "dims": [
+  263,
+  284,
+  213
+ ],
+ "codage": "rle-varint-u16",
+ "fichier": "thorax-parenchyme-v1.bin",
+ "structures": {
+  "1": {
+   "nom": "Glande surrénale gauche",
+   "g": "Glandes et cou",
+   "sg": "Glandes",
+   "t": "glande",
+   "n": 1031,
+   "c": "#b475a3"
+  },
+  "2": {
+   "nom": "Glande surrénale droite",
+   "g": "Glandes et cou",
+   "sg": "Glandes",
+   "t": "glande",
+   "n": 807,
+   "c": "#bf7cad"
+  },
+  "8": {
+   "nom": "Duodénum",
+   "g": "Tube digestif",
+   "sg": "Tube digestif",
+   "t": "digestif",
+   "n": 10618,
+   "c": "#e1ae89"
+  },
+  "9": {
+   "nom": "Vésicule biliaire",
+   "g": "Foie, pancréas, rate",
+   "sg": "Foie, pancréas, rate",
+   "t": "bile",
+   "n": 13601,
+   "c": "#598b3f"
+  },
+  "10": {
+   "nom": "Rein gauche",
+   "g": "Reins et pelvis",
+   "sg": "Reins et pelvis",
+   "t": "rein",
+   "n": 46591,
+   "c": "#a75a43"
+  },
+  "11": {
+   "nom": "Rein droit",
+   "g": "Reins et pelvis",
+   "sg": "Reins et pelvis",
+   "t": "rein",
+   "n": 40096,
+   "c": "#b05f47"
+  },
+  "24": {
+   "nom": "Intestin grêle",
+   "g": "Tube digestif",
+   "sg": "Tube digestif",
+   "t": "digestif",
+   "n": 45466,
+   "c": "#dda47b"
+  },
+  "25": {
+   "nom": "Rate",
+   "g": "Foie, pancréas, rate",
+   "sg": "Foie, pancréas, rate",
+   "t": "rate",
+   "n": 184114,
+   "c": "#9d5c7a"
+  },
+  "26": {
+   "nom": "Estomac",
+   "g": "Tube digestif",
+   "sg": "Tube digestif",
+   "t": "digestif",
+   "n": 74978,
+   "c": "#e1ae89"
+  },
+  "34": {
+   "nom": "Cartilage cricoïde",
+   "g": "Glandes et cou",
+   "sg": "Cou",
+   "t": "cartilage",
+   "n": 1457,
+   "c": "#adcfd1"
+  },
+  "35": {
+   "nom": "Constricteur inférieur du pharynx",
+   "g": "Glandes et cou",
+   "sg": "Cou",
+   "t": "muscle",
+   "n": 568,
+   "c": "#c4756e"
+  },
+  "36": {
+   "nom": "Larynx",
+   "g": "Bronches",
+   "sg": "Cou",
+   "t": "air",
+   "n": 1488,
+   "c": "#72a9ba"
+  },
+  "38": {
+   "nom": "Cartilage thyroïde",
+   "g": "Glandes et cou",
+   "sg": "Cou",
+   "t": "cartilage",
+   "n": 1503,
+   "c": "#8fb3b5"
+  },
+  "40": {
+   "nom": "Aorte ascendante",
+   "g": "Vaisseaux",
+   "sg": "Artères",
+   "t": "artere",
+   "n": 13826,
+   "c": "#e0453a"
+  },
+  "41": {
+   "nom": "Aorte thoracique descendante",
+   "g": "Vaisseaux",
+   "sg": "Artères",
+   "t": "artere",
+   "n": 33172,
+   "c": "#e24e44"
+  },
+  "42": {
+   "nom": "Crosse de l'aorte",
+   "g": "Vaisseaux",
+   "sg": "Artères",
+   "t": "artere",
+   "n": 13439,
+   "c": "#e3584e"
+  },
+  "45": {
+   "nom": "Auricule gauche",
+   "g": "Cœur et médiastin",
+   "sg": "Cœur et médiastin",
+   "t": "coeur",
+   "n": 1611,
+   "c": "#9b343e"
+  },
+  "47": {
+   "nom": "Tronc artériel brachiocéphalique",
+   "g": "Vaisseaux",
+   "sg": "Artères",
+   "t": "artere",
+   "n": 2256,
+   "c": "#ca3e34"
+  },
+  "48": {
+   "nom": "Tronc veineux brachiocéphalique gauche",
+   "g": "Vaisseaux",
+   "sg": "Veines",
+   "t": "veine",
+   "n": 6102,
+   "c": "#466ebf"
+  },
+  "49": {
+   "nom": "Tronc veineux brachiocéphalique droit",
+   "g": "Vaisseaux",
+   "sg": "Veines",
+   "t": "veine",
+   "n": 2438,
+   "c": "#4a74c9"
+  },
+  "51": {
+   "nom": "Artère carotide commune gauche",
+   "g": "Vaisseaux",
+   "sg": "Artères",
+   "t": "artere",
+   "n": 1822,
+   "c": "#e3584e"
+  },
+  "52": {
+   "nom": "Artère carotide commune droite",
+   "g": "Vaisseaux",
+   "sg": "Artères",
+   "t": "artere",
+   "n": 957,
+   "c": "#e56158"
+  },
+  "54": {
+   "nom": "Oreillette gauche",
+   "g": "Cœur et médiastin",
+   "sg": "Cœur et médiastin",
+   "t": "coeur",
+   "n": 16325,
+   "c": "#9b343e"
+  },
+  "59": {
+   "nom": "Bronche segmentaire de Nelson (B6) gauche",
+   "g": "Bronches",
+   "sg": "Bronches segmentaires",
+   "t": "air",
+   "n": 571,
+   "c": "#95d5e9"
+  },
+  "60": {
+   "nom": "Bronche segmentaire basale médiale (B7) gauche",
+   "g": "Bronches",
+   "sg": "Bronches segmentaires",
+   "t": "air",
+   "n": 217,
+   "c": "#9ad7ea"
+  },
+  "61": {
+   "nom": "Bronche segmentaire basale antérieure (B8) gauche",
+   "g": "Bronches",
+   "sg": "Bronches segmentaires",
+   "t": "air",
+   "n": 252,
+   "c": "#a0daeb"
+  },
+  "62": {
+   "nom": "Bronche segmentaire basale latérale (B9) gauche",
+   "g": "Bronches",
+   "sg": "Bronches segmentaires",
+   "t": "air",
+   "n": 347,
+   "c": "#a5dced"
+  },
+  "63": {
+   "nom": "Bronche segmentaire basale postérieure (B10) gauche",
+   "g": "Bronches",
+   "sg": "Bronches segmentaires",
+   "t": "air",
+   "n": 614,
+   "c": "#72a9ba"
+  },
+  "64": {
+   "nom": "Côlon",
+   "g": "Tube digestif",
+   "sg": "Tube digestif",
+   "t": "digestif",
+   "n": 62976,
+   "c": "#b8835c"
+  },
+  "66": {
+   "nom": "Veine cave inférieure",
+   "g": "Vaisseaux",
+   "sg": "Veines",
+   "t": "veine",
+   "n": 29051,
+   "c": "#466ebf"
+  },
+  "67": {
+   "nom": "Veine jugulaire interne gauche",
+   "g": "Vaisseaux",
+   "sg": "Veines",
+   "t": "veine",
+   "n": 266,
+   "c": "#4a74c9"
+  },
+  "68": {
+   "nom": "Veine jugulaire interne droite",
+   "g": "Vaisseaux",
+   "sg": "Veines",
+   "t": "veine",
+   "n": 70,
+   "c": "#537bcc"
+  },
+  "76": {
+   "nom": "Tronc de l'artère pulmonaire",
+   "g": "Vaisseaux pulmonaires",
+   "sg": "Artères",
+   "t": "artere_pulm",
+   "n": 8993,
+   "c": "#5f86d9"
+  },
+  "81": {
+   "nom": "Artère subclavière gauche",
+   "g": "Vaisseaux",
+   "sg": "Artères",
+   "t": "artere",
+   "n": 2567,
+   "c": "#b3372e"
+  },
+  "82": {
+   "nom": "Artère subclavière droite",
+   "g": "Vaisseaux",
+   "sg": "Artères",
+   "t": "artere",
+   "n": 2403,
+   "c": "#be3b31"
+  },
+  "86": {
+   "nom": "Veine cave supérieure",
+   "g": "Vaisseaux",
+   "sg": "Veines",
+   "t": "veine",
+   "n": 6776,
+   "c": "#537bcc"
+  },
+  "89": {
+   "nom": "Scalène antérieur gauche",
+   "g": "Muscles",
+   "sg": "Muscles",
+   "t": "muscle",
+   "n": 2998,
+   "c": "#c4756e"
+  },
+  "90": {
+   "nom": "Scalène antérieur droit",
+   "g": "Muscles",
+   "sg": "Muscles",
+   "t": "muscle",
+   "n": 2910,
+   "c": "#91423b"
+  },
+  "91": {
+   "nom": "Muscles paravertébraux gauches",
+   "g": "Muscles",
+   "sg": "Muscles",
+   "t": "muscle",
+   "n": 18471,
+   "c": "#9a463f"
+  },
+  "92": {
+   "nom": "Muscles paravertébraux droits",
+   "g": "Muscles",
+   "sg": "Muscles",
+   "t": "muscle",
+   "n": 15941,
+   "c": "#a34a43"
+  },
+  "93": {
+   "nom": "Érecteur du rachis gauche",
+   "g": "Muscles",
+   "sg": "Muscles",
+   "t": "muscle",
+   "n": 144152,
+   "c": "#ac4e46"
+  },
+  "94": {
+   "nom": "Érecteur du rachis droit",
+   "g": "Muscles",
+   "sg": "Muscles",
+   "t": "muscle",
+   "n": 133951,
+   "c": "#b5524a"
+  },
+  "95": {
+   "nom": "Oblique externe gauche",
+   "g": "Muscles",
+   "sg": "Muscles",
+   "t": "muscle",
+   "n": 31259,
+   "c": "#b95b53"
+  },
+  "96": {
+   "nom": "Oblique externe droit",
+   "g": "Muscles",
+   "sg": "Muscles",
+   "t": "muscle",
+   "n": 33175,
+   "c": "#bc635c"
+  },
+  "99": {
+   "nom": "Bronches du lobe inférieur droit",
+   "g": "Poumons",
+   "sg": "Poumons et voies aériennes",
+   "t": "mou",
+   "n": 407,
+   "c": "#72a9ba"
+  },
+  "100": {
+   "nom": "Bronches du lobe supérieur gauche",
+   "g": "Poumons",
+   "sg": "Poumons et voies aériennes",
+   "t": "mou",
+   "n": 64,
+   "c": "#7ab3c5"
+  },
+  "101": {
+   "nom": "Bronches du lobe inférieur gauche",
+   "g": "Poumons",
+   "sg": "Poumons et voies aériennes",
+   "t": "mou",
+   "n": 277,
+   "c": "#81bed1"
+  },
+  "104": {
+   "nom": "Ilio-psoas droit",
+   "g": "Muscles",
+   "sg": "Muscles",
+   "t": "muscle",
+   "n": 408,
+   "c": "#b95b53"
+  },
+  "105": {
+   "nom": "Oblique interne gauche",
+   "g": "Muscles",
+   "sg": "Muscles",
+   "t": "muscle",
+   "n": 3932,
+   "c": "#bc635c"
+  },
+  "106": {
+   "nom": "Oblique interne droit",
+   "g": "Muscles",
+   "sg": "Muscles",
+   "t": "muscle",
+   "n": 5257,
+   "c": "#c06c65"
+  },
+  "107": {
+   "nom": "Grand dorsal gauche",
+   "g": "Muscles",
+   "sg": "Muscles",
+   "t": "muscle",
+   "n": 81197,
+   "c": "#c4756e"
+  },
+  "108": {
+   "nom": "Grand dorsal droit",
+   "g": "Muscles",
+   "sg": "Muscles",
+   "t": "muscle",
+   "n": 85223,
+   "c": "#91423b"
+  },
+  "109": {
+   "nom": "Élévateur de la scapula gauche",
+   "g": "Muscles",
+   "sg": "Muscles",
+   "t": "muscle",
+   "n": 5522,
+   "c": "#9a463f"
+  },
+  "110": {
+   "nom": "Élévateur de la scapula droit",
+   "g": "Muscles",
+   "sg": "Muscles",
+   "t": "muscle",
+   "n": 5335,
+   "c": "#a34a43"
+  },
+  "111": {
+   "nom": "Scalène moyen gauche",
+   "g": "Muscles",
+   "sg": "Muscles",
+   "t": "muscle",
+   "n": 1877,
+   "c": "#ac4e46"
+  },
+  "112": {
+   "nom": "Scalène moyen droit",
+   "g": "Muscles",
+   "sg": "Muscles",
+   "t": "muscle",
+   "n": 1280,
+   "c": "#b5524a"
+  },
+  "113": {
+   "nom": "Grand pectoral gauche",
+   "g": "Muscles",
+   "sg": "Muscles",
+   "t": "muscle",
+   "n": 60275,
+   "c": "#b95b53"
+  },
+  "114": {
+   "nom": "Grand pectoral droit",
+   "g": "Muscles",
+   "sg": "Muscles",
+   "t": "muscle",
+   "n": 66752,
+   "c": "#bc635c"
+  },
+  "117": {
+   "nom": "Scalène postérieur gauche",
+   "g": "Muscles",
+   "sg": "Muscles",
+   "t": "muscle",
+   "n": 393,
+   "c": "#91423b"
+  },
+  "118": {
+   "nom": "Scalène postérieur droit",
+   "g": "Muscles",
+   "sg": "Muscles",
+   "t": "muscle",
+   "n": 247,
+   "c": "#9a463f"
+  },
+  "119": {
+   "nom": "Muscles prévertébraux gauches",
+   "g": "Muscles",
+   "sg": "Muscles",
+   "t": "muscle",
+   "n": 986,
+   "c": "#a34a43"
+  },
+  "120": {
+   "nom": "Muscles prévertébraux droits",
+   "g": "Muscles",
+   "sg": "Muscles",
+   "t": "muscle",
+   "n": 1497,
+   "c": "#ac4e46"
+  },
+  "121": {
+   "nom": "Grand psoas gauche",
+   "g": "Muscles",
+   "sg": "Muscles",
+   "t": "muscle",
+   "n": 9314,
+   "c": "#b5524a"
+  },
+  "122": {
+   "nom": "Grand psoas droit",
+   "g": "Muscles",
+   "sg": "Muscles",
+   "t": "muscle",
+   "n": 8287,
+   "c": "#b95b53"
+  },
+  "123": {
+   "nom": "Carré des lombes gauche",
+   "g": "Muscles",
+   "sg": "Muscles",
+   "t": "muscle",
+   "n": 6908,
+   "c": "#bc635c"
+  },
+  "124": {
+   "nom": "Carré des lombes droit",
+   "g": "Muscles",
+   "sg": "Muscles",
+   "t": "muscle",
+   "n": 5360,
+   "c": "#c06c65"
+  },
+  "125": {
+   "nom": "Droit de l'abdomen gauche",
+   "g": "Muscles",
+   "sg": "Muscles",
+   "t": "muscle",
+   "n": 35769,
+   "c": "#c4756e"
+  },
+  "126": {
+   "nom": "Droit de l'abdomen droit",
+   "g": "Muscles",
+   "sg": "Muscles",
+   "t": "muscle",
+   "n": 38408,
+   "c": "#91423b"
+  },
+  "127": {
+   "nom": "Dentelé antérieur gauche",
+   "g": "Muscles",
+   "sg": "Muscles",
+   "t": "muscle",
+   "n": 54465,
+   "c": "#9a463f"
+  },
+  "128": {
+   "nom": "Dentelé antérieur droit",
+   "g": "Muscles",
+   "sg": "Muscles",
+   "t": "muscle",
+   "n": 53932,
+   "c": "#a34a43"
+  },
+  "129": {
+   "nom": "Sterno-thyroïdien gauche",
+   "g": "Muscles",
+   "sg": "Muscles",
+   "t": "muscle",
+   "n": 1740,
+   "c": "#ac4e46"
+  },
+  "130": {
+   "nom": "Sterno-thyroïdien droit",
+   "g": "Muscles",
+   "sg": "Muscles",
+   "t": "muscle",
+   "n": 1840,
+   "c": "#b5524a"
+  },
+  "131": {
+   "nom": "Sterno-cléido-mastoïdien gauche",
+   "g": "Muscles",
+   "sg": "Muscles",
+   "t": "muscle",
+   "n": 5125,
+   "c": "#b95b53"
+  },
+  "132": {
+   "nom": "Sterno-cléido-mastoïdien droit",
+   "g": "Muscles",
+   "sg": "Muscles",
+   "t": "muscle",
+   "n": 5652,
+   "c": "#bc635c"
+  },
+  "133": {
+   "nom": "Thyro-hyoïdien gauche",
+   "g": "Muscles",
+   "sg": "Muscles",
+   "t": "muscle",
+   "n": 264,
+   "c": "#c06c65"
+  },
+  "134": {
+   "nom": "Thyro-hyoïdien droit",
+   "g": "Muscles",
+   "sg": "Muscles",
+   "t": "muscle",
+   "n": 259,
+   "c": "#c4756e"
+  },
+  "135": {
+   "nom": "Transversaire épineux gauche",
+   "g": "Muscles",
+   "sg": "Muscles",
+   "t": "muscle",
+   "n": 37059,
+   "c": "#91423b"
+  },
+  "136": {
+   "nom": "Transversaire épineux droit",
+   "g": "Muscles",
+   "sg": "Muscles",
+   "t": "muscle",
+   "n": 36918,
+   "c": "#9a463f"
+  },
+  "137": {
+   "nom": "Trapèze gauche",
+   "g": "Muscles",
+   "sg": "Muscles",
+   "t": "muscle",
+   "n": 75967,
+   "c": "#a34a43"
+  },
+  "138": {
+   "nom": "Trapèze droit",
+   "g": "Muscles",
+   "sg": "Muscles",
+   "t": "muscle",
+   "n": 80450,
+   "c": "#ac4e46"
+  },
+  "139": {
+   "nom": "Clavicule gauche",
+   "g": "Os",
+   "sg": "Os",
+   "t": "os",
+   "n": 11906,
+   "c": "#e6dcc4"
+  },
+  "140": {
+   "nom": "Clavicule droite",
+   "g": "Os",
+   "sg": "Os",
+   "t": "os",
+   "n": 12286,
+   "c": "#e7dec7"
+  },
+  "141": {
+   "nom": "Cartilages costaux",
+   "g": "Os",
+   "sg": "Os",
+   "t": "cartilage",
+   "n": 60383,
+   "c": "#a9cdce"
+  },
+  "144": {
+   "nom": "Humérus gauche",
+   "g": "Os",
+   "sg": "Os",
+   "t": "os",
+   "n": 27213,
+   "c": "#b8b09d"
+  },
+  "145": {
+   "nom": "Humérus droit",
+   "g": "Os",
+   "sg": "Os",
+   "t": "os",
+   "n": 25006,
+   "c": "#c4bba7"
+  },
+  "146": {
+   "nom": "Côte 1 gauche",
+   "g": "Os",
+   "sg": "Os",
+   "t": "os",
+   "n": 3874,
+   "c": "#cfc6b0"
+  },
+  "147": {
+   "nom": "Côte 10 gauche",
+   "g": "Os",
+   "sg": "Os",
+   "t": "os",
+   "n": 5794,
+   "c": "#dad1ba"
+  },
+  "148": {
+   "nom": "Côte 11 gauche",
+   "g": "Os",
+   "sg": "Os",
+   "t": "os",
+   "n": 4105,
+   "c": "#e6dcc4"
+  },
+  "149": {
+   "nom": "Côte 12 gauche",
+   "g": "Os",
+   "sg": "Os",
+   "t": "os",
+   "n": 992,
+   "c": "#e7dec7"
+  },
+  "150": {
+   "nom": "Côte 2 gauche",
+   "g": "Os",
+   "sg": "Os",
+   "t": "os",
+   "n": 6196,
+   "c": "#e8e0ca"
+  },
+  "151": {
+   "nom": "Côte 3 gauche",
+   "g": "Os",
+   "sg": "Os",
+   "t": "os",
+   "n": 6664,
+   "c": "#eae1cd"
+  },
+  "152": {
+   "nom": "Côte 4 gauche",
+   "g": "Os",
+   "sg": "Os",
+   "t": "os",
+   "n": 7991,
+   "c": "#ebe3d0"
+  },
+  "153": {
+   "nom": "Côte 5 gauche",
+   "g": "Os",
+   "sg": "Os",
+   "t": "os",
+   "n": 9206,
+   "c": "#b8b09d"
+  },
+  "154": {
+   "nom": "Côte 6 gauche",
+   "g": "Os",
+   "sg": "Os",
+   "t": "os",
+   "n": 11007,
+   "c": "#c4bba7"
+  },
+  "155": {
+   "nom": "Côte 7 gauche",
+   "g": "Os",
+   "sg": "Os",
+   "t": "os",
+   "n": 11105,
+   "c": "#cfc6b0"
+  },
+  "156": {
+   "nom": "Côte 8 gauche",
+   "g": "Os",
+   "sg": "Os",
+   "t": "os",
+   "n": 8641,
+   "c": "#dad1ba"
+  },
+  "157": {
+   "nom": "Côte 9 gauche",
+   "g": "Os",
+   "sg": "Os",
+   "t": "os",
+   "n": 7580,
+   "c": "#e6dcc4"
+  },
+  "158": {
+   "nom": "Côte 1 droite",
+   "g": "Os",
+   "sg": "Os",
+   "t": "os",
+   "n": 4273,
+   "c": "#e7dec7"
+  },
+  "159": {
+   "nom": "Côte 10 droite",
+   "g": "Os",
+   "sg": "Os",
+   "t": "os",
+   "n": 5457,
+   "c": "#e8e0ca"
+  },
+  "160": {
+   "nom": "Côte 11 droite",
+   "g": "Os",
+   "sg": "Os",
+   "t": "os",
+   "n": 3765,
+   "c": "#eae1cd"
+  },
+  "161": {
+   "nom": "Côte 12 droite",
+   "g": "Os",
+   "sg": "Os",
+   "t": "os",
+   "n": 843,
+   "c": "#ebe3d0"
+  },
+  "162": {
+   "nom": "Côte 2 droite",
+   "g": "Os",
+   "sg": "Os",
+   "t": "os",
+   "n": 5646,
+   "c": "#b8b09d"
+  },
+  "163": {
+   "nom": "Côte 3 droite",
+   "g": "Os",
+   "sg": "Os",
+   "t": "os",
+   "n": 7264,
+   "c": "#c4bba7"
+  },
+  "164": {
+   "nom": "Côte 4 droite",
+   "g": "Os",
+   "sg": "Os",
+   "t": "os",
+   "n": 8939,
+   "c": "#cfc6b0"
+  },
+  "165": {
+   "nom": "Côte 5 droite",
+   "g": "Os",
+   "sg": "Os",
+   "t": "os",
+   "n": 10623,
+   "c": "#dad1ba"
+  },
+  "166": {
+   "nom": "Côte 6 droite",
+   "g": "Os",
+   "sg": "Os",
+   "t": "os",
+   "n": 11248,
+   "c": "#e6dcc4"
+  },
+  "167": {
+   "nom": "Côte 7 droite",
+   "g": "Os",
+   "sg": "Os",
+   "t": "os",
+   "n": 10608,
+   "c": "#e7dec7"
+  },
+  "168": {
+   "nom": "Côte 8 droite",
+   "g": "Os",
+   "sg": "Os",
+   "t": "os",
+   "n": 9217,
+   "c": "#e8e0ca"
+  },
+  "169": {
+   "nom": "Côte 9 droite",
+   "g": "Os",
+   "sg": "Os",
+   "t": "os",
+   "n": 7542,
+   "c": "#eae1cd"
+  },
+  "170": {
+   "nom": "Scapula gauche",
+   "g": "Os",
+   "sg": "Os",
+   "t": "os",
+   "n": 49993,
+   "c": "#ebe3d0"
+  },
+  "171": {
+   "nom": "Scapula droite",
+   "g": "Os",
+   "sg": "Os",
+   "t": "os",
+   "n": 46132,
+   "c": "#b8b09d"
+  },
+  "173": {
+   "nom": "Sternum",
+   "g": "Os",
+   "sg": "Os",
+   "t": "os",
+   "n": 34871,
+   "c": "#cfc6b0"
+  },
+  "176": {
+   "nom": "Moelle épinière",
+   "g": "Rachis",
+   "sg": "Rachis",
+   "t": "nerf",
+   "n": 35724,
+   "c": "#f3d454"
+  },
+  "179": {
+   "nom": "Vertèbre C6",
+   "g": "Rachis",
+   "sg": "Rachis",
+   "t": "os",
+   "n": 2709,
+   "c": "#ebe3d0"
+  },
+  "180": {
+   "nom": "Vertèbre C7",
+   "g": "Rachis",
+   "sg": "Rachis",
+   "t": "os",
+   "n": 7531,
+   "c": "#b8b09d"
+  },
+  "181": {
+   "nom": "Vertèbre L1",
+   "g": "Rachis",
+   "sg": "Rachis",
+   "t": "os",
+   "n": 21370,
+   "c": "#c4bba7"
+  },
+  "182": {
+   "nom": "Vertèbre L2",
+   "g": "Rachis",
+   "sg": "Rachis",
+   "t": "os",
+   "n": 18404,
+   "c": "#cfc6b0"
+  },
+  "187": {
+   "nom": "Vertèbre T1",
+   "g": "Rachis",
+   "sg": "Rachis",
+   "t": "os",
+   "n": 8988,
+   "c": "#eae1cd"
+  },
+  "188": {
+   "nom": "Vertèbre T10",
+   "g": "Rachis",
+   "sg": "Rachis",
+   "t": "os",
+   "n": 14953,
+   "c": "#ebe3d0"
+  },
+  "189": {
+   "nom": "Vertèbre T11",
+   "g": "Rachis",
+   "sg": "Rachis",
+   "t": "os",
+   "n": 16750,
+   "c": "#b8b09d"
+  },
+  "190": {
+   "nom": "Vertèbre T12",
+   "g": "Rachis",
+   "sg": "Rachis",
+   "t": "os",
+   "n": 18485,
+   "c": "#c4bba7"
+  },
+  "191": {
+   "nom": "Vertèbre T2",
+   "g": "Rachis",
+   "sg": "Rachis",
+   "t": "os",
+   "n": 8268,
+   "c": "#cfc6b0"
+  },
+  "192": {
+   "nom": "Vertèbre T3",
+   "g": "Rachis",
+   "sg": "Rachis",
+   "t": "os",
+   "n": 8353,
+   "c": "#dad1ba"
+  },
+  "193": {
+   "nom": "Vertèbre T4",
+   "g": "Rachis",
+   "sg": "Rachis",
+   "t": "os",
+   "n": 9176,
+   "c": "#e6dcc4"
+  },
+  "194": {
+   "nom": "Vertèbre T5",
+   "g": "Rachis",
+   "sg": "Rachis",
+   "t": "os",
+   "n": 10096,
+   "c": "#e7dec7"
+  },
+  "195": {
+   "nom": "Vertèbre T6",
+   "g": "Rachis",
+   "sg": "Rachis",
+   "t": "os",
+   "n": 11185,
+   "c": "#e8e0ca"
+  },
+  "196": {
+   "nom": "Vertèbre T7",
+   "g": "Rachis",
+   "sg": "Rachis",
+   "t": "os",
+   "n": 11931,
+   "c": "#eae1cd"
+  },
+  "197": {
+   "nom": "Vertèbre T8",
+   "g": "Rachis",
+   "sg": "Rachis",
+   "t": "os",
+   "n": 12617,
+   "c": "#ebe3d0"
+  },
+  "198": {
+   "nom": "Vertèbre T9",
+   "g": "Rachis",
+   "sg": "Rachis",
+   "t": "os",
+   "n": 13698,
+   "c": "#b8b09d"
+  },
+  "200": {
+   "nom": "Œsophage",
+   "g": "Tube digestif",
+   "sg": "Tube digestif",
+   "t": "digestif",
+   "n": 13247,
+   "c": "#c38b61"
+  },
+  "209": {
+   "nom": "Bronche souche gauche",
+   "g": "Bronches",
+   "sg": "Poumons et voies aériennes",
+   "t": "air",
+   "n": 2981,
+   "c": "#81bed1"
+  },
+  "210": {
+   "nom": "Bronche souche droite",
+   "g": "Bronches",
+   "sg": "Poumons et voies aériennes",
+   "t": "air",
+   "n": 2029,
+   "c": "#88c8dc"
+  },
+  "212": {
+   "nom": "Thyroïde",
+   "g": "Glandes et cou",
+   "sg": "Glandes",
+   "t": "glande",
+   "n": 9816,
+   "c": "#d690c3"
+  },
+  "213": {
+   "nom": "Trachée",
+   "g": "Bronches",
+   "sg": "Poumons et voies aériennes",
+   "t": "air",
+   "n": 12655,
+   "c": "#9ad7ea"
+  },
+  "214": {
+   "nom": "Artère pulmonaire droite",
+   "g": "Vaisseaux pulmonaires",
+   "sg": "Artères",
+   "t": "artere_pulm",
+   "n": 59283,
+   "c": "#7798df"
+  },
+  "215": {
+   "nom": "Artère pulmonaire gauche",
+   "g": "Vaisseaux pulmonaires",
+   "sg": "Artères",
+   "t": "artere_pulm",
+   "n": 59740,
+   "c": "#7f9ee1"
+  },
+  "216": {
+   "nom": "Segment apical (S1) du poumon droit",
+   "g": "Segments pulmonaires",
+   "sg": "Segments pulmonaires",
+   "t": "poumon",
+   "n": 52468,
+   "c": "#e9a3a8"
+  },
+  "217": {
+   "nom": "Segment postérieur (S2) du poumon droit",
+   "g": "Segments pulmonaires",
+   "sg": "Segments pulmonaires",
+   "t": "poumon",
+   "n": 149545,
+   "c": "#c9799a"
+  },
+  "218": {
+   "nom": "Segment antérieur (S3) du poumon droit",
+   "g": "Segments pulmonaires",
+   "sg": "Segments pulmonaires",
+   "t": "poumon",
+   "n": 119227,
+   "c": "#f2bb8a"
+  },
+  "219": {
+   "nom": "Segment latéral (S4) du lobe moyen",
+   "g": "Segments pulmonaires",
+   "sg": "Segments pulmonaires",
+   "t": "poumon",
+   "n": 103035,
+   "c": "#b89ae0"
+  },
+  "220": {
+   "nom": "Segment médial (S5) du lobe moyen",
+   "g": "Segments pulmonaires",
+   "sg": "Segments pulmonaires",
+   "t": "poumon",
+   "n": 76451,
+   "c": "#8f7fd6"
+  },
+  "221": {
+   "nom": "Segment supérieur (S6) du poumon droit",
+   "g": "Segments pulmonaires",
+   "sg": "Segments pulmonaires",
+   "t": "poumon",
+   "n": 144316,
+   "c": "#e0806e"
+  },
+  "222": {
+   "nom": "Segment basal médial (S7) du poumon droit",
+   "g": "Segments pulmonaires",
+   "sg": "Segments pulmonaires",
+   "t": "poumon",
+   "n": 59823,
+   "c": "#f4cfc4"
+  },
+  "223": {
+   "nom": "Segment basal antérieur (S8) du poumon droit",
+   "g": "Segments pulmonaires",
+   "sg": "Segments pulmonaires",
+   "t": "poumon",
+   "n": 145280,
+   "c": "#d6a85f"
+  },
+  "224": {
+   "nom": "Segment basal latéral (S9) du poumon droit",
+   "g": "Segments pulmonaires",
+   "sg": "Segments pulmonaires",
+   "t": "poumon",
+   "n": 60055,
+   "c": "#b0719c"
+  },
+  "225": {
+   "nom": "Segment basal postérieur (S10) du poumon droit",
+   "g": "Segments pulmonaires",
+   "sg": "Segments pulmonaires",
+   "t": "poumon",
+   "n": 185699,
+   "c": "#ef7f98"
+  },
+  "226": {
+   "nom": "Segment apico-postérieur (S1+2) du poumon gauche",
+   "g": "Segments pulmonaires",
+   "sg": "Segments pulmonaires",
+   "t": "poumon",
+   "n": 191257,
+   "c": "#e9a3a8"
+  },
+  "227": {
+   "nom": "Segment antérieur (S3) du poumon gauche",
+   "g": "Segments pulmonaires",
+   "sg": "Segments pulmonaires",
+   "t": "poumon",
+   "n": 143796,
+   "c": "#f2bb8a"
+  },
+  "228": {
+   "nom": "Segment lingulaire supérieur (S4) du poumon gauche",
+   "g": "Segments pulmonaires",
+   "sg": "Segments pulmonaires",
+   "t": "poumon",
+   "n": 67727,
+   "c": "#b89ae0"
+  },
+  "229": {
+   "nom": "Segment lingulaire inférieur (S5) du poumon gauche",
+   "g": "Segments pulmonaires",
+   "sg": "Segments pulmonaires",
+   "t": "poumon",
+   "n": 62885,
+   "c": "#8f7fd6"
+  },
+  "230": {
+   "nom": "Segment supérieur (S6) du poumon gauche",
+   "g": "Segments pulmonaires",
+   "sg": "Segments pulmonaires",
+   "t": "poumon",
+   "n": 170565,
+   "c": "#e0806e"
+  },
+  "231": {
+   "nom": "Segment basal médial (S7) du poumon gauche",
+   "g": "Segments pulmonaires",
+   "sg": "Segments pulmonaires",
+   "t": "poumon",
+   "n": 71949,
+   "c": "#f4cfc4"
+  },
+  "232": {
+   "nom": "Segment basal antérieur (S8) du poumon gauche",
+   "g": "Segments pulmonaires",
+   "sg": "Segments pulmonaires",
+   "t": "poumon",
+   "n": 82861,
+   "c": "#d6a85f"
+  },
+  "233": {
+   "nom": "Segment basal latéral (S9) du poumon gauche",
+   "g": "Segments pulmonaires",
+   "sg": "Segments pulmonaires",
+   "t": "poumon",
+   "n": 72602,
+   "c": "#b0719c"
+  },
+  "234": {
+   "nom": "Segment basal postérieur (S10) du poumon gauche",
+   "g": "Segments pulmonaires",
+   "sg": "Segments pulmonaires",
+   "t": "poumon",
+   "n": 154567,
+   "c": "#ef7f98"
+  },
+  "235": {
+   "nom": "Cœur",
+   "g": "Cœur et médiastin",
+   "sg": "Cœur et médiastin",
+   "t": "mou",
+   "n": 181763,
+   "c": "#a53741"
+  },
+  "236": {
+   "nom": "Veines pulmonaires droites",
+   "g": "Vaisseaux",
+   "sg": "Veines",
+   "t": "veine",
+   "n": 54029,
+   "c": "#da6b58"
+  },
+  "237": {
+   "nom": "Veines pulmonaires gauches",
+   "g": "Vaisseaux",
+   "sg": "Veines",
+   "t": "veine",
+   "n": 54070,
+   "c": "#c95c4a"
+  },
+  "238": {
+   "nom": "Foie",
+   "g": "Foie, pancréas, rate",
+   "sg": "Foie, pancréas, rate",
+   "t": "mou",
+   "n": 683745,
+   "c": "#9b4f37"
+  },
+  "239": {
+   "nom": "Pancréas",
+   "g": "Foie, pancréas, rate",
+   "sg": "Foie, pancréas, rate",
+   "t": "mou",
+   "n": 38966,
+   "c": "#e4c372"
+  },
+  "242": {
+   "nom": "Bronche segmentaire apicale (B1) droite",
+   "g": "Bronches",
+   "sg": "Bronches segmentaires",
+   "t": "air",
+   "n": 189,
+   "c": "#a5dced"
+  },
+  "243": {
+   "nom": "Bronche segmentaire postérieure (B2) droite",
+   "g": "Bronches",
+   "sg": "Bronches segmentaires",
+   "t": "air",
+   "n": 486,
+   "c": "#72a9ba"
+  },
+  "244": {
+   "nom": "Bronche segmentaire antérieure (B3) droite",
+   "g": "Bronches",
+   "sg": "Bronches segmentaires",
+   "t": "air",
+   "n": 544,
+   "c": "#7ab3c5"
+  },
+  "245": {
+   "nom": "Bronche segmentaire latérale du lobe moyen (B4) droite",
+   "g": "Bronches",
+   "sg": "Bronches segmentaires",
+   "t": "air",
+   "n": 265,
+   "c": "#81bed1"
+  },
+  "246": {
+   "nom": "Bronche segmentaire médiale du lobe moyen (B5) droite",
+   "g": "Bronches",
+   "sg": "Bronches segmentaires",
+   "t": "air",
+   "n": 390,
+   "c": "#88c8dc"
+  },
+  "247": {
+   "nom": "Bronche segmentaire de Nelson (B6) droite",
+   "g": "Bronches",
+   "sg": "Bronches segmentaires",
+   "t": "air",
+   "n": 404,
+   "c": "#8fd3e8"
+  },
+  "248": {
+   "nom": "Bronche segmentaire basale médiale (B7) droite",
+   "g": "Bronches",
+   "sg": "Bronches segmentaires",
+   "t": "air",
+   "n": 268,
+   "c": "#95d5e9"
+  },
+  "249": {
+   "nom": "Bronche segmentaire basale antérieure (B8) droite",
+   "g": "Bronches",
+   "sg": "Bronches segmentaires",
+   "t": "air",
+   "n": 360,
+   "c": "#9ad7ea"
+  },
+  "250": {
+   "nom": "Bronche segmentaire basale latérale (B9) droite",
+   "g": "Bronches",
+   "sg": "Bronches segmentaires",
+   "t": "air",
+   "n": 196,
+   "c": "#a0daeb"
+  },
+  "251": {
+   "nom": "Bronche segmentaire basale postérieure (B10) droite",
+   "g": "Bronches",
+   "sg": "Bronches segmentaires",
+   "t": "air",
+   "n": 781,
+   "c": "#a5dced"
+  },
+  "252": {
+   "nom": "Bronche segmentaire apico-postérieure (B1+2) gauche",
+   "g": "Bronches",
+   "sg": "Bronches segmentaires",
+   "t": "air",
+   "n": 704,
+   "c": "#72a9ba"
+  },
+  "253": {
+   "nom": "Bronche segmentaire antérieure (B3) gauche",
+   "g": "Bronches",
+   "sg": "Bronches segmentaires",
+   "t": "air",
+   "n": 488,
+   "c": "#7ab3c5"
+  },
+  "254": {
+   "nom": "Bronche segmentaire lingulaire supérieure (B4) gauche",
+   "g": "Bronches",
+   "sg": "Bronches segmentaires",
+   "t": "air",
+   "n": 216,
+   "c": "#81bed1"
+  },
+  "255": {
+   "nom": "Bronche segmentaire lingulaire inférieure (B5) gauche",
+   "g": "Bronches",
+   "sg": "Bronches segmentaires",
+   "t": "air",
+   "n": 282,
+   "c": "#88c8dc"
+  },
+  "300": {
+   "nom": "Peau",
+   "g": "Enveloppe",
+   "sg": "Enveloppe",
+   "t": "peau",
+   "n": 389269
+  },
+  "301": {
+   "nom": "Graisse sous-cutanée",
+   "g": "Enveloppe",
+   "sg": "Enveloppe",
+   "t": "graisse_sc",
+   "n": 2897621
+  },
+  "302": {
+   "nom": "Graisse profonde (médiastin, viscères)",
+   "g": "Tissus profonds",
+   "sg": "Tissus profonds",
+   "t": "graisse",
+   "n": 1042481
+  },
+  "303": {
+   "nom": "Tissus mous non segmentés (muscles intercostaux, fascias…)",
+   "g": "Tissus profonds",
+   "sg": "Tissus profonds",
+   "t": "mou",
+   "n": 1628064
+  }
+ },
+ "source": "Scanner thoracique sans injection, scanner à comptage photonique (coupes natives de 0,4 mm), examen anonymisé. Organes, vaisseaux, os et muscles : TotalSegmentator (Wasserthal et al.), tâches libres, non validés anatomiquement. Lobes recalés sur les scissures visibles ; segments : territoires des bronches segmentaires (calcul Easy Anat), non validés."
+}

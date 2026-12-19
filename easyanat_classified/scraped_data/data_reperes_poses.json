@@ -1,0 +1,54 @@
+[
+ {
+  "p": [
+   -0.0437,
+   1.54056,
+   0.02705
+  ],
+  "fr": "Branche de la mandibule",
+  "os": "Mandible",
+  "nom": "Ramus of mandible",
+  "cote": "c",
+  "pose": true,
+  "priorite": 2
+ },
+ {
+  "p": [
+   -0.06241,
+   1.57567,
+   0.03119
+  ],
+  "fr": "Processus zygomatique du temporal",
+  "os": "Temporal bone.r",
+  "nom": "Zygomatic process of temporal bone",
+  "cote": "r",
+  "pose": true,
+  "priorite": 1
+ },
+ {
+  "p": [
+   0.05146,
+   1.60114,
+   0.06052
+  ],
+  "fr": "Processus frontal de l'os zygomatique",
+  "os": "Zygomatic bone.l",
+  "nom": "Frontal process of zygomatic bone",
+  "cote": "l",
+  "pose": true,
+  "priorite": 1
+ },
+ {
+  "p": [
+   0.06066,
+   1.57351,
+   0.04178
+  ],
+  "fr": "Processus temporal de l'os zygomatique",
+  "os": "Zygomatic bone.l",
+  "nom": "Temporal process of zygomatic bone",
+  "cote": "l",
+  "pose": true,
+  "priorite": 1
+ }
+]

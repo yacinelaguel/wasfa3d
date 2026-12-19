@@ -1,0 +1,29 @@
+{
+  "folder": "08_Voxel_Models_Vue_Pixel/brain",
+  "file_count": 2,
+  "total_mb": 2.185,
+  "items": [
+    {
+      "title": "Vue Pixel: Brain",
+      "description": "Interactive voxel/cube brain model and metadata.",
+      "filename": "cerveau-v1.bin",
+      "folder": "08_Voxel_Models_Vue_Pixel/brain",
+      "source_url": "https://easyanat.com/data/cubes/cerveau-v1.bin",
+      "bytes": 2234908,
+      "mb": 2.131,
+      "content_type": "local",
+      "status": "copied_from_previous_run"
+    },
+    {
+      "title": "Vue Pixel: Brain",
+      "description": "Interactive voxel/cube brain model and metadata.",
+      "filename": "cerveau-v1.json",
+      "folder": "08_Voxel_Models_Vue_Pixel/brain",
+      "source_url": "https://easyanat.com/data/cubes/cerveau-v1.json",
+      "bytes": 56936,
+      "mb": 0.054,
+      "content_type": "local",
+      "status": "copied_from_previous_run"
+    }
+  ]
+}

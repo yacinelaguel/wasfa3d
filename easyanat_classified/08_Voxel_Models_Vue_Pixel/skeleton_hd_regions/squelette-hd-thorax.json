@@ -1,0 +1,302 @@
+{
+ "version": "squelette-hd-thorax",
+ "titre": "Thorax · 1 mm",
+ "pas_mm": 1.0,
+ "dims": [
+  339,
+  400,
+  183
+ ],
+ "codage": "rle-varint-u16",
+ "fichier": "squelette-hd-thorax.bin",
+ "structures": {
+  "90": {
+   "nom": "Vertèbre T1",
+   "g": "Rachis",
+   "sg": "Rachis",
+   "t": "os",
+   "n": 20315
+  },
+  "91": {
+   "nom": "Vertèbre T2",
+   "g": "Rachis",
+   "sg": "Rachis",
+   "t": "os",
+   "n": 21020
+  },
+  "92": {
+   "nom": "Vertèbre T3",
+   "g": "Rachis",
+   "sg": "Rachis",
+   "t": "os",
+   "n": 21325
+  },
+  "93": {
+   "nom": "Vertèbre T4",
+   "g": "Rachis",
+   "sg": "Rachis",
+   "t": "os",
+   "n": 21048
+  },
+  "94": {
+   "nom": "Vertèbre T5",
+   "g": "Rachis",
+   "sg": "Rachis",
+   "t": "os",
+   "n": 21625
+  },
+  "95": {
+   "nom": "Vertèbre T6",
+   "g": "Rachis",
+   "sg": "Rachis",
+   "t": "os",
+   "n": 23087
+  },
+  "96": {
+   "nom": "Vertèbre T7",
+   "g": "Rachis",
+   "sg": "Rachis",
+   "t": "os",
+   "n": 24909
+  },
+  "97": {
+   "nom": "Vertèbre T8",
+   "g": "Rachis",
+   "sg": "Rachis",
+   "t": "os",
+   "n": 26933
+  },
+  "98": {
+   "nom": "Vertèbre T9",
+   "g": "Rachis",
+   "sg": "Rachis",
+   "t": "os",
+   "n": 27777
+  },
+  "99": {
+   "nom": "Vertèbre T10",
+   "g": "Rachis",
+   "sg": "Rachis",
+   "t": "os",
+   "n": 33453
+  },
+  "100": {
+   "nom": "Vertèbre T11",
+   "g": "Rachis",
+   "sg": "Rachis",
+   "t": "os",
+   "n": 36789
+  },
+  "101": {
+   "nom": "Vertèbre T12",
+   "g": "Rachis",
+   "sg": "Rachis",
+   "t": "os",
+   "n": 41565
+  },
+  "109": {
+   "nom": "Sternum",
+   "g": "Thorax",
+   "sg": "Thorax",
+   "t": "os",
+   "n": 50768
+  },
+  "110": {
+   "nom": "Côte 1 gauche",
+   "g": "Thorax",
+   "sg": "Thorax",
+   "t": "os",
+   "n": 9630
+  },
+  "111": {
+   "nom": "Côte 2 gauche",
+   "g": "Thorax",
+   "sg": "Thorax",
+   "t": "os",
+   "n": 12424
+  },
+  "112": {
+   "nom": "Côte 3 gauche",
+   "g": "Thorax",
+   "sg": "Thorax",
+   "t": "os",
+   "n": 13364
+  },
+  "113": {
+   "nom": "Côte 4 gauche",
+   "g": "Thorax",
+   "sg": "Thorax",
+   "t": "os",
+   "n": 15395
+  },
+  "114": {
+   "nom": "Côte 5 gauche",
+   "g": "Thorax",
+   "sg": "Thorax",
+   "t": "os",
+   "n": 18159
+  },
+  "115": {
+   "nom": "Côte 6 gauche",
+   "g": "Thorax",
+   "sg": "Thorax",
+   "t": "os",
+   "n": 18514
+  },
+  "116": {
+   "nom": "Côte 7 gauche",
+   "g": "Thorax",
+   "sg": "Thorax",
+   "t": "os",
+   "n": 21782
+  },
+  "117": {
+   "nom": "Côte 8 gauche",
+   "g": "Thorax",
+   "sg": "Thorax",
+   "t": "os",
+   "n": 20787
+  },
+  "118": {
+   "nom": "Côte 9 gauche",
+   "g": "Thorax",
+   "sg": "Thorax",
+   "t": "os",
+   "n": 17711
+  },
+  "119": {
+   "nom": "Côte 10 gauche",
+   "g": "Thorax",
+   "sg": "Thorax",
+   "t": "os",
+   "n": 14934
+  },
+  "120": {
+   "nom": "Côte 11 gauche",
+   "g": "Thorax",
+   "sg": "Thorax",
+   "t": "os",
+   "n": 9411
+  },
+  "121": {
+   "nom": "Côte 12 gauche",
+   "g": "Thorax",
+   "sg": "Thorax",
+   "t": "os",
+   "n": 5057
+  },
+  "122": {
+   "nom": "Côte 1 droite",
+   "g": "Thorax",
+   "sg": "Thorax",
+   "t": "os",
+   "n": 10430
+  },
+  "123": {
+   "nom": "Côte 2 droite",
+   "g": "Thorax",
+   "sg": "Thorax",
+   "t": "os",
+   "n": 12059
+  },
+  "124": {
+   "nom": "Côte 3 droite",
+   "g": "Thorax",
+   "sg": "Thorax",
+   "t": "os",
+   "n": 13226
+  },
+  "125": {
+   "nom": "Côte 4 droite",
+   "g": "Thorax",
+   "sg": "Thorax",
+   "t": "os",
+   "n": 15234
+  },
+  "126": {
+   "nom": "Côte 5 droite",
+   "g": "Thorax",
+   "sg": "Thorax",
+   "t": "os",
+   "n": 18245
+  },
+  "127": {
+   "nom": "Côte 6 droite",
+   "g": "Thorax",
+   "sg": "Thorax",
+   "t": "os",
+   "n": 19581
+  },
+  "128": {
+   "nom": "Côte 7 droite",
+   "g": "Thorax",
+   "sg": "Thorax",
+   "t": "os",
+   "n": 22110
+  },
+  "129": {
+   "nom": "Côte 8 droite",
+   "g": "Thorax",
+   "sg": "Thorax",
+   "t": "os",
+   "n": 18792
+  },
+  "130": {
+   "nom": "Côte 9 droite",
+   "g": "Thorax",
+   "sg": "Thorax",
+   "t": "os",
+   "n": 17685
+  },
+  "131": {
+   "nom": "Côte 10 droite",
+   "g": "Thorax",
+   "sg": "Thorax",
+   "t": "os",
+   "n": 12095
+  },
+  "132": {
+   "nom": "Côte 11 droite",
+   "g": "Thorax",
+   "sg": "Thorax",
+   "t": "os",
+   "n": 10018
+  },
+  "133": {
+   "nom": "Côte 12 droite",
+   "g": "Thorax",
+   "sg": "Thorax",
+   "t": "os",
+   "n": 7003
+  },
+  "134": {
+   "nom": "Clavicule gauche",
+   "g": "Membre supérieur",
+   "sg": "Membre supérieur",
+   "t": "os",
+   "n": 26326
+  },
+  "135": {
+   "nom": "Scapula gauche",
+   "g": "Membre supérieur",
+   "sg": "Membre supérieur",
+   "t": "os",
+   "n": 81560
+  },
+  "139": {
+   "nom": "Clavicule droite",
+   "g": "Membre supérieur",
+   "sg": "Membre supérieur",
+   "t": "os",
+   "n": 30820
+  },
+  "140": {
+   "nom": "Scapula droite",
+   "g": "Membre supérieur",
+   "sg": "Membre supérieur",
+   "t": "os",
+   "n": 79291
+  }
+ },
+ "source": "Visible Human (femme), U.S. National Library of Medicine ; segmentation des os BoneHub, CC BY 4.0"
+}

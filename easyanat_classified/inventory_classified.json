@@ -1,0 +1,26 @@
+{
+  "source": "https://easyanat.com",
+  "total_discovered": 128,
+  "downloaded_count": 128,
+  "failed_count": 0,
+  "total_mb": 181.92,
+  "folders": {
+    "01_Skeleton_and_Bones": 5,
+    "02_Muscles_and_Attachments": 6,
+    "03_Cardiovascular_and_Lymphatic": 5,
+    "04_Nervous_System_and_Senses": 6,
+    "05_Internal_Organs_and_Systems": 11,
+    "06_Joints_and_Workshops": 5,
+    "07_Biomechanics_Movements_BIN": 28,
+    "08_Voxel_Models_Vue_Pixel/abdomen": 2,
+    "08_Voxel_Models_Vue_Pixel/brain": 2,
+    "08_Voxel_Models_Vue_Pixel/knee": 2,
+    "08_Voxel_Models_Vue_Pixel/skeleton": 4,
+    "08_Voxel_Models_Vue_Pixel/skeleton_hd_regions": 22,
+    "08_Voxel_Models_Vue_Pixel/thorax_lungs": 2,
+    "08_Voxel_Models_Vue_Pixel/thorax_mediastinum": 2,
+    "09_LOD_Low_Detail_Models": 3,
+    "09_LOD_Low_Detail_Models/systemes": 23
+  },
+  "failed_urls": []
+}

@@ -1,0 +1,2205 @@
+{
+ "version": "cerveau-v1",
+ "titre": "Cerveau · IRM 7 T",
+ "pas_mm": 0.75,
+ "dims": [
+  211,
+  225,
+  259
+ ],
+ "codage": "rle-varint-u16",
+ "fichier": "cerveau-v1.bin",
+ "structures": {
+  "1": {
+   "nom": "Artère carotide interne, portion intracrânienne droite",
+   "g": "Vaisseaux",
+   "sg": "Artères",
+   "t": "artere",
+   "c": "#D62828",
+   "n": 1786,
+   "clinique": "Sa dissection : cervicalgie, Claude Bernard-Horner douloureux, AVC du sujet jeune ; une sténose symptomatique serrée relève de l'endartériectomie."
+  },
+  "2": {
+   "nom": "Artère carotide interne, portion intracrânienne gauche",
+   "g": "Vaisseaux",
+   "sg": "Artères",
+   "t": "artere",
+   "c": "#D62828",
+   "n": 1060,
+   "clinique": "Sa dissection : cervicalgie, Claude Bernard-Horner douloureux, AVC du sujet jeune ; une sténose symptomatique serrée relève de l'endartériectomie."
+  },
+  "3": {
+   "nom": "Artère cérébrale moyenne, segment M1 droite",
+   "g": "Vaisseaux",
+   "sg": "Artères",
+   "t": "artere",
+   "c": "#F77F00",
+   "n": 418,
+   "clinique": "Occlusion : hémiplégie brachio-faciale, aphasie ou négligence, déviation des yeux vers la lésion ; signe de l'artère hyperdense au scanner."
+  },
+  "4": {
+   "nom": "Artère cérébrale moyenne, segment M1 gauche",
+   "g": "Vaisseaux",
+   "sg": "Artères",
+   "t": "artere",
+   "c": "#F77F00",
+   "n": 392,
+   "clinique": "Occlusion : hémiplégie brachio-faciale, aphasie ou négligence, déviation des yeux vers la lésion ; signe de l'artère hyperdense au scanner."
+  },
+  "5": {
+   "nom": "Artère cérébrale antérieure, segment A1 droite",
+   "g": "Vaisseaux",
+   "sg": "Artères",
+   "t": "artere",
+   "c": "#9D0208",
+   "n": 685,
+   "clinique": "Infarctus de son territoire : hémiplégie à prédominance crurale, troubles sphinctériens, aboulie et grasping controlatéral."
+  },
+  "6": {
+   "nom": "Artère cérébrale antérieure, segment A1 gauche",
+   "g": "Vaisseaux",
+   "sg": "Artères",
+   "t": "artere",
+   "c": "#9D0208",
+   "n": 164,
+   "clinique": "Infarctus de son territoire : hémiplégie à prédominance crurale, troubles sphinctériens, aboulie et grasping controlatéral."
+  },
+  "7": {
+   "nom": "Artères cérébrales antérieures, segment A2 proximal (droite et gauche accolées)",
+   "g": "Vaisseaux",
+   "sg": "Artères",
+   "t": "artere",
+   "c": "#E85D04",
+   "n": 92
+  },
+  "8": {
+   "nom": "Artère communicante postérieure droite",
+   "g": "Vaisseaux",
+   "sg": "Artères",
+   "t": "artere",
+   "c": "#FF8FA3",
+   "n": 131
+  },
+  "9": {
+   "nom": "Artère communicante postérieure gauche",
+   "g": "Vaisseaux",
+   "sg": "Artères",
+   "t": "artere",
+   "c": "#FF8FA3",
+   "n": 134
+  },
+  "10": {
+   "nom": "Tronc basilaire, extrémité distale",
+   "g": "Vaisseaux",
+   "sg": "Artères",
+   "t": "artere",
+   "c": "#6A040F",
+   "n": 561,
+   "clinique": "Thrombose : coma, tétraplégie et troubles oculomoteurs fluctuants, d'évolution souvent fatale sans thrombectomie en urgence."
+  },
+  "11": {
+   "nom": "Artère cérébrale postérieure, segment P1 droite",
+   "g": "Vaisseaux",
+   "sg": "Artères",
+   "t": "artere",
+   "c": "#C9184A",
+   "n": 217,
+   "clinique": "Occlusion : hémianopsie latérale homonyme, mais aussi syndrome thalamique par ses perforantes ; cécité corticale si l'atteinte est bilatérale."
+  },
+  "12": {
+   "nom": "Artère cérébrale postérieure, segment P1 gauche",
+   "g": "Vaisseaux",
+   "sg": "Artères",
+   "t": "artere",
+   "c": "#C9184A",
+   "n": 196,
+   "clinique": "Occlusion : hémianopsie latérale homonyme, mais aussi syndrome thalamique par ses perforantes ; cécité corticale si l'atteinte est bilatérale."
+  },
+  "13": {
+   "nom": "Artère cérébrale postérieure, segment P2 proximal droite",
+   "g": "Vaisseaux",
+   "sg": "Artères",
+   "t": "artere",
+   "c": "#FF4D6D",
+   "n": 100,
+   "clinique": "Occlusion : hémianopsie latérale homonyme, mais aussi syndrome thalamique par ses perforantes ; cécité corticale si l'atteinte est bilatérale."
+  },
+  "14": {
+   "nom": "Artère cérébrale postérieure, segment P2 proximal gauche",
+   "g": "Vaisseaux",
+   "sg": "Artères",
+   "t": "artere",
+   "c": "#FF4D6D",
+   "n": 126,
+   "clinique": "Occlusion : hémianopsie latérale homonyme, mais aussi syndrome thalamique par ses perforantes ; cécité corticale si l'atteinte est bilatérale."
+  },
+  "15": {
+   "nom": "Hypophyse, lobe antérieur",
+   "g": "Noyaux gris",
+   "sg": "Diencéphale et hypophyse",
+   "t": "glande",
+   "c": "#F728F8",
+   "n": 522
+  },
+  "16": {
+   "nom": "Hypophyse, lobe postérieur",
+   "g": "Noyaux gris",
+   "sg": "Diencéphale et hypophyse",
+   "t": "glande",
+   "c": "#28F7F8",
+   "n": 176
+  },
+  "17": {
+   "nom": "Tige pituitaire (infundibulum)",
+   "g": "Noyaux gris",
+   "sg": "Diencéphale et hypophyse",
+   "t": "glande",
+   "c": "#FF8000",
+   "n": 21
+  },
+  "18": {
+   "nom": "Glande pinéale",
+   "g": "Noyaux gris",
+   "sg": "Diencéphale et hypophyse",
+   "t": "glande",
+   "c": "#990000",
+   "n": 328,
+   "clinique": "Calcifiée chez l'adulte, repère médian au scanner ; ses tumeurs compriment l'aqueduc, d'où hydrocéphalie et syndrome de Parinaud."
+  },
+  "19": {
+   "nom": "Hypothalamus gauche",
+   "g": "Noyaux gris",
+   "sg": "Diencéphale et hypophyse",
+   "t": "noyau",
+   "c": "#005000",
+   "n": 1032,
+   "clinique": "Hamartome à ce niveau : crises gélastiques (de rire) et puberté précoce ; une lésion peut aussi donner un diabète insipide central."
+  },
+  "20": {
+   "nom": "Hypothalamus droit",
+   "g": "Noyaux gris",
+   "sg": "Diencéphale et hypophyse",
+   "t": "noyau",
+   "c": "#0FA50F",
+   "n": 946,
+   "clinique": "Hamartome à ce niveau : crises gélastiques (de rire) et puberté précoce ; une lésion peut aussi donner un diabète insipide central."
+  },
+  "21": {
+   "nom": "Fornix gauche",
+   "g": "Substance blanche",
+   "sg": "Commissures et voies",
+   "t": "blanc",
+   "c": "#00FFFF",
+   "n": 1163,
+   "clinique": "Sa section bilatérale, par exemple lors de l'abord d'un kyste colloïde du 3e ventricule, donne une amnésie antérograde durable."
+  },
+  "22": {
+   "nom": "Fornix droit",
+   "g": "Substance blanche",
+   "sg": "Commissures et voies",
+   "t": "blanc",
+   "c": "#1BBBFD",
+   "n": 905,
+   "clinique": "Sa section bilatérale, par exemple lors de l'abord d'un kyste colloïde du 3e ventricule, donne une amnésie antérograde durable."
+  },
+  "23": {
+   "nom": "Corps mamillaire gauche",
+   "g": "Noyaux gris",
+   "sg": "Diencéphale et hypophyse",
+   "t": "noyau",
+   "c": "#B2FF50",
+   "n": 106
+  },
+  "24": {
+   "nom": "Corps mamillaire droit",
+   "g": "Noyaux gris",
+   "sg": "Diencéphale et hypophyse",
+   "t": "noyau",
+   "c": "#19F650",
+   "n": 110
+  },
+  "25": {
+   "nom": "Commissure antérieure",
+   "g": "Substance blanche",
+   "sg": "Commissures et voies",
+   "t": "blanc",
+   "c": "#3C3AD2",
+   "n": 334
+  },
+  "26": {
+   "nom": "Noyau basal (substance innominée) gauche",
+   "g": "Noyaux gris",
+   "sg": "Noyaux gris centraux",
+   "t": "noyau",
+   "c": "#AA5500",
+   "n": 415
+  },
+  "27": {
+   "nom": "Noyau basal (substance innominée) droit",
+   "g": "Noyaux gris",
+   "sg": "Noyaux gris centraux",
+   "t": "noyau",
+   "c": "#8B4513",
+   "n": 586
+  },
+  "28": {
+   "nom": "Noyaux septaux gauche",
+   "g": "Noyaux gris",
+   "sg": "Système limbique",
+   "t": "noyau",
+   "c": "#FFAAFF",
+   "n": 250
+  },
+  "29": {
+   "nom": "Noyaux septaux droit",
+   "g": "Noyaux gris",
+   "sg": "Système limbique",
+   "t": "noyau",
+   "c": "#BF7FBF",
+   "n": 203
+  },
+  "30": {
+   "nom": "Claustrum gauche",
+   "g": "Substance blanche",
+   "sg": "Capsules et claustrum",
+   "t": "noyau",
+   "c": "#B5179E",
+   "n": 2593
+  },
+  "31": {
+   "nom": "Claustrum droit",
+   "g": "Substance blanche",
+   "sg": "Capsules et claustrum",
+   "t": "noyau",
+   "c": "#B5179E",
+   "n": 2990
+  },
+  "32": {
+   "nom": "Mésencéphale",
+   "g": "Tronc et cervelet",
+   "sg": "Tronc cérébral et cervelet",
+   "t": "blanc",
+   "c": "#C08552",
+   "n": 14851,
+   "clinique": "Maladie de Parkinson : dégénérescence de sa substance noire, avec perte du signe « de l'hirondelle » en IRM SWI."
+  },
+  "33": {
+   "nom": "Pont",
+   "g": "Tronc et cervelet",
+   "sg": "Tronc cérébral et cervelet",
+   "t": "blanc",
+   "c": "#B5838D",
+   "n": 36541,
+   "clinique": "Locked-in syndrome par thrombose basilaire : tétraplégie et mutisme, conscience intacte, seuls les mouvements verticaux des yeux persistent."
+  },
+  "34": {
+   "nom": "Bulbe",
+   "g": "Tronc et cervelet",
+   "sg": "Tronc cérébral et cervelet",
+   "t": "blanc",
+   "c": "#8C5E3C",
+   "n": 9666,
+   "clinique": "Syndrome de Wallenberg (occlusion vertébrale ou PICA) : Horner et hypoesthésie faciale du côté lésé, déficit thermo-algique controlatéral."
+  },
+  "35": {
+   "nom": "Pédoncule cérébelleux supérieur",
+   "g": "Tronc et cervelet",
+   "sg": "Tronc cérébral et cervelet",
+   "t": "blanc",
+   "c": "#6C584C",
+   "n": 502
+  },
+  "36": {
+   "nom": "Ventricule latéral gauche",
+   "g": "Ventricules",
+   "sg": "Ventricules et LCS",
+   "t": "lcs",
+   "c": "#4CC9F0",
+   "n": 24071,
+   "clinique": "Index d'Evans > 0,3 : hydrocéphalie ; les cornes temporales sont les premières à se dilater, signe précoce au scanner."
+  },
+  "37": {
+   "nom": "Corne temporale du ventricule latéral gauche",
+   "g": "Ventricules",
+   "sg": "Ventricules et LCS",
+   "t": "lcs",
+   "c": "#48BFE3",
+   "n": 1849
+  },
+  "38": {
+   "nom": "Substance blanche cérébelleuse gauche",
+   "g": "Tronc et cervelet",
+   "sg": "Tronc cérébral et cervelet",
+   "t": "blanc",
+   "c": "#F2E2BA",
+   "n": 26550
+  },
+  "39": {
+   "nom": "Cortex cérébelleux gauche",
+   "g": "Tronc et cervelet",
+   "sg": "Tronc cérébral et cervelet",
+   "t": "gris",
+   "c": "#D4A373",
+   "n": 112860,
+   "clinique": "Une lésion d'un hémisphère cérébelleux donne un syndrome cérébelleux du même côté, pas du côté opposé."
+  },
+  "40": {
+   "nom": "Thalamus gauche",
+   "g": "Noyaux gris",
+   "sg": "Noyaux gris centraux",
+   "t": "noyau",
+   "c": "#2A9D8F",
+   "n": 18069,
+   "clinique": "Syndrome de Déjerine-Roussy : hémianesthésie controlatérale, puis douleurs neuropathiques intenses de l'hémicorps."
+  },
+  "41": {
+   "nom": "Noyau caudé gauche",
+   "g": "Noyaux gris",
+   "sg": "Noyaux gris centraux",
+   "t": "noyau",
+   "c": "#F2A65A",
+   "n": 8184,
+   "clinique": "Maladie de Huntington : atrophie de sa tête, cornes frontales élargies « en boîte », avec chorée et troubles cognitifs."
+  },
+  "42": {
+   "nom": "Putamen gauche",
+   "g": "Noyaux gris",
+   "sg": "Noyaux gris centraux",
+   "t": "noyau",
+   "c": "#E4572E",
+   "n": 12999,
+   "clinique": "Signe précoce d'ischémie sylvienne au scanner : il s'efface et devient indistinct de la capsule interne voisine."
+  },
+  "43": {
+   "nom": "Pallidum gauche",
+   "g": "Noyaux gris",
+   "sg": "Noyaux gris centraux",
+   "t": "noyau",
+   "c": "#A7C957",
+   "n": 4000,
+   "clinique": "Hypersignal T1 bilatéral en IRM : dépôt de manganèse dans la cirrhose ; nécrose bilatérale après intoxication au monoxyde de carbone."
+  },
+  "44": {
+   "nom": "Troisième ventricule",
+   "g": "Ventricules",
+   "sg": "Ventricules et LCS",
+   "t": "lcs",
+   "c": "#00B4D8",
+   "n": 2797,
+   "clinique": "Kyste colloïde de son toit : obstruction des foramens de Monro, hydrocéphalie aiguë et risque de mort subite."
+  },
+  "45": {
+   "nom": "Quatrième ventricule",
+   "g": "Ventricules",
+   "sg": "Ventricules et LCS",
+   "t": "lcs",
+   "c": "#0096C7",
+   "n": 6585,
+   "clinique": "Dandy-Walker : dilatation kystique de cette cavité avec hypoplasie du vermis ; les tumeurs de fosse postérieure de l'enfant l'obstruent."
+  },
+  "46": {
+   "nom": "Hippocampe gauche",
+   "g": "Noyaux gris",
+   "sg": "Système limbique",
+   "t": "noyau",
+   "c": "#FFD23F",
+   "n": 10401,
+   "clinique": "Sa sclérose, atrophique et en hypersignal FLAIR sur les coupes coronales, est la première cause d'épilepsie temporale pharmacorésistante."
+  },
+  "47": {
+   "nom": "Amygdale gauche",
+   "g": "Noyaux gris",
+   "sg": "Système limbique",
+   "t": "noyau",
+   "c": "#EE6C4D",
+   "n": 4219,
+   "clinique": "Lésion bilatérale (encéphalite herpétique) : syndrome de Klüver-Bucy, avec hyperoralité, hypersexualité et disparition de la peur."
+  },
+  "48": {
+   "nom": "LCS des espaces sous-arachnoïdiens (sillons et citernes)",
+   "g": "LCS",
+   "sg": "Espaces sous-arachnoïdiens",
+   "t": "lcs",
+   "c": "#90E0EF",
+   "n": 886689
+  },
+  "49": {
+   "nom": "Noyau accumbens gauche",
+   "g": "Noyaux gris",
+   "sg": "Noyaux gris centraux",
+   "t": "noyau",
+   "c": "#F4D35E",
+   "n": 1304
+  },
+  "50": {
+   "nom": "Diencéphale ventral gauche",
+   "g": "Noyaux gris",
+   "sg": "Noyaux gris centraux",
+   "t": "noyau",
+   "c": "#8E7DBE",
+   "n": 5968
+  },
+  "51": {
+   "nom": "Ventricule latéral droit",
+   "g": "Ventricules",
+   "sg": "Ventricules et LCS",
+   "t": "lcs",
+   "c": "#4CC9F0",
+   "n": 22479,
+   "clinique": "Index d'Evans > 0,3 : hydrocéphalie ; les cornes temporales sont les premières à se dilater, signe précoce au scanner."
+  },
+  "52": {
+   "nom": "Corne temporale du ventricule latéral droite",
+   "g": "Ventricules",
+   "sg": "Ventricules et LCS",
+   "t": "lcs",
+   "c": "#48BFE3",
+   "n": 1794
+  },
+  "53": {
+   "nom": "Substance blanche cérébelleuse droite",
+   "g": "Tronc et cervelet",
+   "sg": "Tronc cérébral et cervelet",
+   "t": "blanc",
+   "c": "#F2E2BA",
+   "n": 29225
+  },
+  "54": {
+   "nom": "Cortex cérébelleux droit",
+   "g": "Tronc et cervelet",
+   "sg": "Tronc cérébral et cervelet",
+   "t": "gris",
+   "c": "#D4A373",
+   "n": 114911,
+   "clinique": "Une lésion d'un hémisphère cérébelleux donne un syndrome cérébelleux du même côté, pas du côté opposé."
+  },
+  "55": {
+   "nom": "Thalamus droit",
+   "g": "Noyaux gris",
+   "sg": "Noyaux gris centraux",
+   "t": "noyau",
+   "c": "#2A9D8F",
+   "n": 17358,
+   "clinique": "Syndrome de Déjerine-Roussy : hémianesthésie controlatérale, puis douleurs neuropathiques intenses de l'hémicorps."
+  },
+  "56": {
+   "nom": "Noyau caudé droit",
+   "g": "Noyaux gris",
+   "sg": "Noyaux gris centraux",
+   "t": "noyau",
+   "c": "#F2A65A",
+   "n": 8414,
+   "clinique": "Maladie de Huntington : atrophie de sa tête, cornes frontales élargies « en boîte », avec chorée et troubles cognitifs."
+  },
+  "57": {
+   "nom": "Putamen droit",
+   "g": "Noyaux gris",
+   "sg": "Noyaux gris centraux",
+   "t": "noyau",
+   "c": "#E4572E",
+   "n": 12646,
+   "clinique": "Signe précoce d'ischémie sylvienne au scanner : il s'efface et devient indistinct de la capsule interne voisine."
+  },
+  "58": {
+   "nom": "Pallidum droit",
+   "g": "Noyaux gris",
+   "sg": "Noyaux gris centraux",
+   "t": "noyau",
+   "c": "#A7C957",
+   "n": 3741,
+   "clinique": "Hypersignal T1 bilatéral en IRM : dépôt de manganèse dans la cirrhose ; nécrose bilatérale après intoxication au monoxyde de carbone."
+  },
+  "59": {
+   "nom": "Hippocampe droit",
+   "g": "Noyaux gris",
+   "sg": "Système limbique",
+   "t": "noyau",
+   "c": "#FFD23F",
+   "n": 11295,
+   "clinique": "Sa sclérose, atrophique et en hypersignal FLAIR sur les coupes coronales, est la première cause d'épilepsie temporale pharmacorésistante."
+  },
+  "60": {
+   "nom": "Amygdale droite",
+   "g": "Noyaux gris",
+   "sg": "Système limbique",
+   "t": "noyau",
+   "c": "#EE6C4D",
+   "n": 4196,
+   "clinique": "Lésion bilatérale (encéphalite herpétique) : syndrome de Klüver-Bucy, avec hyperoralité, hypersexualité et disparition de la peur."
+  },
+  "61": {
+   "nom": "Noyau accumbens droit",
+   "g": "Noyaux gris",
+   "sg": "Noyaux gris centraux",
+   "t": "noyau",
+   "c": "#F4D35E",
+   "n": 1271
+  },
+  "62": {
+   "nom": "Diencéphale ventral droit",
+   "g": "Noyaux gris",
+   "sg": "Noyaux gris centraux",
+   "t": "noyau",
+   "c": "#8E7DBE",
+   "n": 6071
+  },
+  "63": {
+   "nom": "Corps calleux, splénium",
+   "g": "Substance blanche",
+   "sg": "Commissures et voies",
+   "t": "blanc",
+   "c": "#F1FAEE",
+   "n": 1495,
+   "clinique": "Lésions ovoïdes perpendiculaires aux ventricules (doigts de Dawson) au contact du septum : très évocatrices de SEP."
+  },
+  "64": {
+   "nom": "Corps calleux, isthme",
+   "g": "Substance blanche",
+   "sg": "Commissures et voies",
+   "t": "blanc",
+   "c": "#E3F2E6",
+   "n": 855,
+   "clinique": "Lésions ovoïdes perpendiculaires aux ventricules (doigts de Dawson) au contact du septum : très évocatrices de SEP."
+  },
+  "65": {
+   "nom": "Corps calleux, tronc",
+   "g": "Substance blanche",
+   "sg": "Commissures et voies",
+   "t": "blanc",
+   "c": "#D8EEDC",
+   "n": 849,
+   "clinique": "Lésions ovoïdes perpendiculaires aux ventricules (doigts de Dawson) au contact du septum : très évocatrices de SEP."
+  },
+  "66": {
+   "nom": "Corps calleux, tronc antérieur",
+   "g": "Substance blanche",
+   "sg": "Commissures et voies",
+   "t": "blanc",
+   "c": "#CBE8D1",
+   "n": 786,
+   "clinique": "Lésions ovoïdes perpendiculaires aux ventricules (doigts de Dawson) au contact du septum : très évocatrices de SEP."
+  },
+  "67": {
+   "nom": "Corps calleux, genou",
+   "g": "Substance blanche",
+   "sg": "Commissures et voies",
+   "t": "blanc",
+   "c": "#BFE2C6",
+   "n": 1757,
+   "clinique": "Lésions ovoïdes perpendiculaires aux ventricules (doigts de Dawson) au contact du septum : très évocatrices de SEP."
+  },
+  "68": {
+   "nom": "Vermis cérébelleux",
+   "g": "Tronc et cervelet",
+   "sg": "Tronc cérébral et cervelet",
+   "t": "blanc",
+   "c": "#E5989B",
+   "n": 33965
+  },
+  "69": {
+   "nom": "Capsule interne, genou gauche",
+   "g": "Substance blanche",
+   "sg": "Capsules et claustrum",
+   "t": "blanc",
+   "c": "#F4A261",
+   "n": 2086
+  },
+  "70": {
+   "nom": "Capsule interne, genou droite",
+   "g": "Substance blanche",
+   "sg": "Capsules et claustrum",
+   "t": "blanc",
+   "c": "#F4A261",
+   "n": 1861
+  },
+  "71": {
+   "nom": "Capsule interne, bras antérieur gauche",
+   "g": "Substance blanche",
+   "sg": "Capsules et claustrum",
+   "t": "blanc",
+   "c": "#E76F51",
+   "n": 10503
+  },
+  "72": {
+   "nom": "Capsule interne, bras antérieur droite",
+   "g": "Substance blanche",
+   "sg": "Capsules et claustrum",
+   "t": "blanc",
+   "c": "#E76F51",
+   "n": 10154
+  },
+  "73": {
+   "nom": "Capsule interne, bras postérieur gauche",
+   "g": "Substance blanche",
+   "sg": "Capsules et claustrum",
+   "t": "blanc",
+   "c": "#E9C46A",
+   "n": 8171
+  },
+  "74": {
+   "nom": "Capsule interne, bras postérieur droite",
+   "g": "Substance blanche",
+   "sg": "Capsules et claustrum",
+   "t": "blanc",
+   "c": "#E9C46A",
+   "n": 8061
+  },
+  "75": {
+   "nom": "Capsule externe gauche",
+   "g": "Substance blanche",
+   "sg": "Capsules et claustrum",
+   "t": "blanc",
+   "c": "#8AB17D",
+   "n": 5449
+  },
+  "76": {
+   "nom": "Capsule externe droite",
+   "g": "Substance blanche",
+   "sg": "Capsules et claustrum",
+   "t": "blanc",
+   "c": "#8AB17D",
+   "n": 5228
+  },
+  "77": {
+   "nom": "Capsule extrême gauche",
+   "g": "Substance blanche",
+   "sg": "Capsules et claustrum",
+   "t": "blanc",
+   "c": "#56CFE1",
+   "n": 4584
+  },
+  "78": {
+   "nom": "Capsule extrême droite",
+   "g": "Substance blanche",
+   "sg": "Capsules et claustrum",
+   "t": "blanc",
+   "c": "#56CFE1",
+   "n": 4959
+  },
+  "79": {
+   "nom": "Gyrus et sillon fronto-marginaux gauche",
+   "g": "Cortex",
+   "sg": "Lobe frontal",
+   "t": "gris",
+   "c": "#3E9BDA",
+   "n": 5431
+  },
+  "80": {
+   "nom": "Lobule paracentral (gyrus et sillons) gauche",
+   "g": "Cortex",
+   "sg": "Lobe frontal",
+   "t": "gris",
+   "c": "#69A3E2",
+   "n": 5543
+  },
+  "81": {
+   "nom": "Gyrus et sillons subcentraux gauche",
+   "g": "Cortex",
+   "sg": "Lobe frontal",
+   "t": "gris",
+   "c": "#94B3EB",
+   "n": 8192
+  },
+  "82": {
+   "nom": "Gyrus et sillon fronto-polaires transverses gauche",
+   "g": "Cortex",
+   "sg": "Lobe frontal",
+   "t": "gris",
+   "c": "#3E64DA",
+   "n": 5317
+  },
+  "83": {
+   "nom": "Gyrus frontal inférieur, partie operculaire gauche",
+   "g": "Cortex",
+   "sg": "Lobe frontal",
+   "t": "gris",
+   "c": "#69B1E2",
+   "n": 10807,
+   "clinique": "Aphasie non fluente avec agrammatisme et troubles arthriques, souvent avec hémiparésie droite brachio-faciale."
+  },
+  "84": {
+   "nom": "Gyrus frontal inférieur, partie orbitaire gauche",
+   "g": "Cortex",
+   "sg": "Lobe frontal",
+   "t": "gris",
+   "c": "#94BDEB",
+   "n": 2817,
+   "clinique": "Volontiers contuse avec la face inférieure du lobe dans les traumatismes crâniens : troubles du comportement et de la régulation sociale."
+  },
+  "85": {
+   "nom": "Gyrus frontal inférieur, partie triangulaire gauche",
+   "g": "Cortex",
+   "sg": "Lobe frontal",
+   "t": "gris",
+   "c": "#3E76DA",
+   "n": 9331,
+   "clinique": "Sa lésion donne manque du mot et réduction du langage ; repérée en IRM fonctionnelle avant une chirurgie de l'hémisphère gauche."
+  },
+  "86": {
+   "nom": "Gyrus frontal moyen gauche",
+   "g": "Cortex",
+   "sg": "Lobe frontal",
+   "t": "gris",
+   "c": "#6986E2",
+   "n": 25576,
+   "clinique": "Lésion aiguë du champ oculomoteur antérieur (aire 8) : déviation conjuguée des yeux, le patient « regarde sa lésion »."
+  },
+  "87": {
+   "nom": "Gyrus frontal supérieur gauche",
+   "g": "Cortex",
+   "sg": "Lobe frontal",
+   "t": "gris",
+   "c": "#94C7EB",
+   "n": 42144,
+   "clinique": "Syndrome de l'aire motrice supplémentaire après chirurgie : akinésie et mutisme transitoires controlatéraux."
+  },
+  "88": {
+   "nom": "Gyri orbitaires gauche",
+   "g": "Cortex",
+   "sg": "Lobe frontal",
+   "t": "gris",
+   "c": "#3E88DA",
+   "n": 16713
+  },
+  "89": {
+   "nom": "Gyrus précentral gauche",
+   "g": "Cortex",
+   "sg": "Lobe frontal",
+   "t": "gris",
+   "c": "#6995E2",
+   "n": 14204,
+   "clinique": "AVC sylvien superficiel : hémiplégie controlatérale non proportionnelle, à prédominance brachio-faciale."
+  },
+  "90": {
+   "nom": "Gyrus droit gauche",
+   "g": "Cortex",
+   "sg": "Lobe frontal",
+   "t": "gris",
+   "c": "#94A9EB",
+   "n": 5767,
+   "clinique": "Hématome à son niveau : signature classique de la rupture d'un anévrisme de la communicante antérieure."
+  },
+  "91": {
+   "nom": "Sillon central gauche",
+   "g": "Cortex",
+   "sg": "Lobe frontal",
+   "t": "gris",
+   "c": "#225477",
+   "n": 9302,
+   "clinique": "Lésion du « bouton de la main » juste devant lui : déficit isolé de la main pouvant mimer une atteinte périphérique."
+  },
+  "92": {
+   "nom": "Sillon frontal inférieur gauche",
+   "g": "Cortex",
+   "sg": "Lobe frontal",
+   "t": "gris",
+   "c": "#3068A6",
+   "n": 9903,
+   "clinique": "Limite supérieure de l'aire de Broca : repère de neuronavigation avant résection d'une lésion de l'hémisphère gauche."
+  },
+  "93": {
+   "nom": "Sillon frontal moyen gauche",
+   "g": "Cortex",
+   "sg": "Lobe frontal",
+   "t": "gris",
+   "c": "#4977CA",
+   "n": 4241
+  },
+  "94": {
+   "nom": "Sillon frontal supérieur gauche",
+   "g": "Cortex",
+   "sg": "Lobe frontal",
+   "t": "gris",
+   "c": "#223777",
+   "n": 12155,
+   "clinique": "En coupe axiale, il bute en arrière sur le gyrus moteur : repère simple pour trouver la région centrale."
+  },
+  "95": {
+   "nom": "Sillon orbitaire latéral gauche",
+   "g": "Cortex",
+   "sg": "Lobe frontal",
+   "t": "gris",
+   "c": "#3076A6",
+   "n": 1645
+  },
+  "96": {
+   "nom": "Sillon olfactif (orbitaire médial) gauche",
+   "g": "Cortex",
+   "sg": "Lobe frontal",
+   "t": "gris",
+   "c": "#4986CA",
+   "n": 2454
+  },
+  "97": {
+   "nom": "Sillons orbitaires en H gauche",
+   "g": "Cortex",
+   "sg": "Lobe frontal",
+   "t": "gris",
+   "c": "#224177",
+   "n": 6325
+  },
+  "98": {
+   "nom": "Sillon précentral, partie inférieure gauche",
+   "g": "Cortex",
+   "sg": "Lobe frontal",
+   "t": "gris",
+   "c": "#304DA6",
+   "n": 5556
+  },
+  "99": {
+   "nom": "Sillon précentral, partie supérieure gauche",
+   "g": "Cortex",
+   "sg": "Lobe frontal",
+   "t": "gris",
+   "c": "#4996CA",
+   "n": 4999
+  },
+  "100": {
+   "nom": "Sillon suborbitaire gauche",
+   "g": "Cortex",
+   "sg": "Lobe frontal",
+   "t": "gris",
+   "c": "#224A77",
+   "n": 2448
+  },
+  "101": {
+   "nom": "Gyrus et sillon occipitaux inférieurs gauche",
+   "g": "Cortex",
+   "sg": "Lobe occipital",
+   "t": "gris",
+   "c": "#DA3E67",
+   "n": 8387
+  },
+  "102": {
+   "nom": "Cunéus gauche",
+   "g": "Cortex",
+   "sg": "Lobe occipital",
+   "t": "gris",
+   "c": "#E2697A",
+   "n": 6860,
+   "clinique": "Lésion : quadranopsie latérale homonyme inférieure controlatérale, territoire de la cérébrale postérieure."
+  },
+  "103": {
+   "nom": "Gyrus occipital moyen gauche",
+   "g": "Cortex",
+   "sg": "Lobe occipital",
+   "t": "gris",
+   "c": "#EB9496",
+   "n": 13406
+  },
+  "104": {
+   "nom": "Gyrus occipital supérieur gauche",
+   "g": "Cortex",
+   "sg": "Lobe occipital",
+   "t": "gris",
+   "c": "#DA4D3E",
+   "n": 6580
+  },
+  "105": {
+   "nom": "Gyrus lingual gauche",
+   "g": "Cortex",
+   "sg": "Lobe occipital",
+   "t": "gris",
+   "c": "#E26988",
+   "n": 12011,
+   "clinique": "Lésion : quadranopsie latérale homonyme supérieure controlatérale ; bilatérale, achromatopsie possible."
+  },
+  "106": {
+   "nom": "Pôle occipital gauche",
+   "g": "Cortex",
+   "sg": "Lobe occipital",
+   "t": "gris",
+   "c": "#EB94A0",
+   "n": 9443
+  },
+  "107": {
+   "nom": "Sillon calcarin gauche",
+   "g": "Cortex",
+   "sg": "Lobe occipital",
+   "t": "gris",
+   "c": "#772225",
+   "n": 6786,
+   "clinique": "AVC de la cérébrale postérieure : hémianopsie latérale homonyme avec épargne maculaire ; bilatéral : cécité corticale."
+  },
+  "108": {
+   "nom": "Sillon collatéral transverse postérieur gauche",
+   "g": "Cortex",
+   "sg": "Lobe occipital",
+   "t": "gris",
+   "c": "#A63B30",
+   "n": 2096
+  },
+  "109": {
+   "nom": "Sillon occipital moyen et sillon semi-lunaire gauche",
+   "g": "Cortex",
+   "sg": "Lobe occipital",
+   "t": "gris",
+   "c": "#CA496B",
+   "n": 3427
+  },
+  "110": {
+   "nom": "Sillon occipital supérieur et sillon occipital transverse gauche",
+   "g": "Cortex",
+   "sg": "Lobe occipital",
+   "t": "gris",
+   "c": "#77222E",
+   "n": 4579
+  },
+  "111": {
+   "nom": "Sillon occipital antérieur gauche",
+   "g": "Cortex",
+   "sg": "Lobe occipital",
+   "t": "gris",
+   "c": "#A63033",
+   "n": 3009
+  },
+  "112": {
+   "nom": "Sillon collatéral (occipito-temporal médial) et sillon lingual gauche",
+   "g": "Cortex",
+   "sg": "Lobe occipital",
+   "t": "gris",
+   "c": "#CA5549",
+   "n": 8051
+  },
+  "113": {
+   "nom": "Gyrus et sillon cingulaires, partie antérieure gauche",
+   "g": "Cortex",
+   "sg": "Cortex cingulaire",
+   "t": "gris",
+   "c": "#DA713E",
+   "n": 12216
+  },
+  "114": {
+   "nom": "Gyrus et sillon cingulaires, partie moyenne antérieure gauche",
+   "g": "Cortex",
+   "sg": "Cortex cingulaire",
+   "t": "gris",
+   "c": "#E29F69",
+   "n": 6001
+  },
+  "115": {
+   "nom": "Gyrus et sillon cingulaires, partie moyenne postérieure gauche",
+   "g": "Cortex",
+   "sg": "Cortex cingulaire",
+   "t": "gris",
+   "c": "#EBC494",
+   "n": 5028
+  },
+  "116": {
+   "nom": "Gyrus cingulaire postérieur, partie dorsale gauche",
+   "g": "Cortex",
+   "sg": "Cortex cingulaire",
+   "t": "gris",
+   "c": "#DAA83E",
+   "n": 3450
+  },
+  "117": {
+   "nom": "Gyrus cingulaire postérieur, partie ventrale (isthme) gauche",
+   "g": "Cortex",
+   "sg": "Cortex cingulaire",
+   "t": "gris",
+   "c": "#E29169",
+   "n": 1687
+  },
+  "118": {
+   "nom": "Gyrus subcalleux gauche",
+   "g": "Cortex",
+   "sg": "Cortex cingulaire",
+   "t": "gris",
+   "c": "#EBBA94",
+   "n": 2698
+  },
+  "119": {
+   "nom": "Sillon cingulaire, partie marginale gauche",
+   "g": "Cortex",
+   "sg": "Cortex cingulaire",
+   "t": "gris",
+   "c": "#775122",
+   "n": 3865
+  },
+  "120": {
+   "nom": "Sillon péricalleux gauche",
+   "g": "Cortex",
+   "sg": "Cortex cingulaire",
+   "t": "gris",
+   "c": "#A68030",
+   "n": 3572
+  },
+  "121": {
+   "nom": "Gyrus long de l'insula et sillon central de l'insula gauche",
+   "g": "Cortex",
+   "sg": "Insula et scissure latérale",
+   "t": "gris",
+   "c": "#DAA03E",
+   "n": 3852
+  },
+  "122": {
+   "nom": "Gyri courts de l'insula gauche",
+   "g": "Cortex",
+   "sg": "Insula et scissure latérale",
+   "t": "gris",
+   "c": "#E2C369",
+   "n": 5702
+  },
+  "123": {
+   "nom": "Scissure latérale, rameau antérieur horizontal gauche",
+   "g": "Cortex",
+   "sg": "Insula et scissure latérale",
+   "t": "gris",
+   "c": "#CAB849",
+   "n": 774
+  },
+  "124": {
+   "nom": "Scissure latérale, rameau antérieur vertical gauche",
+   "g": "Cortex",
+   "sg": "Insula et scissure latérale",
+   "t": "gris",
+   "c": "#777422",
+   "n": 1349
+  },
+  "125": {
+   "nom": "Scissure latérale, rameau postérieur gauche",
+   "g": "Cortex",
+   "sg": "Insula et scissure latérale",
+   "t": "gris",
+   "c": "#A67A30",
+   "n": 2814
+  },
+  "126": {
+   "nom": "Sillon circulaire de l'insula, partie antérieure gauche",
+   "g": "Cortex",
+   "sg": "Insula et scissure latérale",
+   "t": "gris",
+   "c": "#CAA949",
+   "n": 2563,
+   "clinique": "Limite chirurgicale des gliomes de bas grade du lobe enfoui ; sa perte de contraste précoce au scanner signe l'AVC sylvien."
+  },
+  "127": {
+   "nom": "Sillon circulaire de l'insula, partie inférieure gauche",
+   "g": "Cortex",
+   "sg": "Insula et scissure latérale",
+   "t": "gris",
+   "c": "#776B22",
+   "n": 5056,
+   "clinique": "Limite chirurgicale des gliomes de bas grade du lobe enfoui ; sa perte de contraste précoce au scanner signe l'AVC sylvien."
+  },
+  "128": {
+   "nom": "Sillon circulaire de l'insula, partie supérieure gauche",
+   "g": "Cortex",
+   "sg": "Insula et scissure latérale",
+   "t": "gris",
+   "c": "#A6A330",
+   "n": 5625,
+   "clinique": "Limite chirurgicale des gliomes de bas grade du lobe enfoui ; sa perte de contraste précoce au scanner signe l'AVC sylvien."
+  },
+  "129": {
+   "nom": "Gyrus fusiforme (occipito-temporal latéral) gauche",
+   "g": "Cortex",
+   "sg": "Lobe temporal",
+   "t": "gris",
+   "c": "#7E3EDA",
+   "n": 11906
+  },
+  "130": {
+   "nom": "Gyrus parahippocampique gauche",
+   "g": "Cortex",
+   "sg": "Lobe temporal",
+   "t": "gris",
+   "c": "#A969E2",
+   "n": 6676
+  },
+  "131": {
+   "nom": "Gyrus temporal transverse antérieur (Heschl) gauche",
+   "g": "Cortex",
+   "sg": "Lobe temporal",
+   "t": "gris",
+   "c": "#CC94EB",
+   "n": 3535
+  },
+  "132": {
+   "nom": "Gyrus temporal supérieur, face latérale gauche",
+   "g": "Cortex",
+   "sg": "Lobe temporal",
+   "t": "gris",
+   "c": "#B53EDA",
+   "n": 15528
+  },
+  "133": {
+   "nom": "Planum polaire gauche",
+   "g": "Cortex",
+   "sg": "Lobe temporal",
+   "t": "gris",
+   "c": "#9B69E2",
+   "n": 4756
+  },
+  "134": {
+   "nom": "Planum temporal gauche",
+   "g": "Cortex",
+   "sg": "Lobe temporal",
+   "t": "gris",
+   "c": "#C194EB",
+   "n": 5620
+  },
+  "135": {
+   "nom": "Gyrus temporal inférieur gauche",
+   "g": "Cortex",
+   "sg": "Lobe temporal",
+   "t": "gris",
+   "c": "#A23EDA",
+   "n": 18248,
+   "clinique": "Atrophié dans la démence sémantique ; une lésion bilatérale de cette voie visuelle ventrale donne une agnosie des objets."
+  },
+  "136": {
+   "nom": "Gyrus temporal moyen gauche",
+   "g": "Cortex",
+   "sg": "Lobe temporal",
+   "t": "gris",
+   "c": "#C569E2",
+   "n": 18389,
+   "clinique": "Abrite l'aire V5 du mouvement : une lésion bilatérale donne une akinétopsie (le monde est vu en images figées)."
+  },
+  "137": {
+   "nom": "Pôle temporal gauche",
+   "g": "Cortex",
+   "sg": "Lobe temporal",
+   "t": "gris",
+   "c": "#B794EB",
+   "n": 11839
+  },
+  "138": {
+   "nom": "Sillon collatéral transverse antérieur gauche",
+   "g": "Cortex",
+   "sg": "Lobe temporal",
+   "t": "gris",
+   "c": "#4F2277",
+   "n": 3936
+  },
+  "139": {
+   "nom": "Sillon occipito-temporal latéral gauche",
+   "g": "Cortex",
+   "sg": "Lobe temporal",
+   "t": "gris",
+   "c": "#7C30A6",
+   "n": 4562
+  },
+  "140": {
+   "nom": "Sillon temporal inférieur gauche",
+   "g": "Cortex",
+   "sg": "Lobe temporal",
+   "t": "gris",
+   "c": "#AB49CA",
+   "n": 6462
+  },
+  "141": {
+   "nom": "Sillon temporal supérieur gauche",
+   "g": "Cortex",
+   "sg": "Lobe temporal",
+   "t": "gris",
+   "c": "#452277",
+   "n": 22472,
+   "clinique": "Ses berges postérieures participent à la perception des visages et de la voix ; repère de la région de Wernicke en IRM."
+  },
+  "142": {
+   "nom": "Sillon temporal transverse gauche",
+   "g": "Cortex",
+   "sg": "Lobe temporal",
+   "t": "gris",
+   "c": "#6E30A6",
+   "n": 1537
+  },
+  "143": {
+   "nom": "Gyrus angulaire gauche",
+   "g": "Cortex",
+   "sg": "Lobe pariétal",
+   "t": "gris",
+   "c": "#3EDA57",
+   "n": 14937,
+   "clinique": "Syndrome de Gerstmann (hémisphère dominant) : agraphie, acalculie, agnosie digitale, indistinction droite-gauche."
+  },
+  "144": {
+   "nom": "Gyrus supramarginal gauche",
+   "g": "Cortex",
+   "sg": "Lobe pariétal",
+   "t": "gris",
+   "c": "#69E28A",
+   "n": 16152,
+   "clinique": "Lésion dominante : aphasie de conduction, avec répétition très altérée et paraphasies phonémiques."
+  },
+  "145": {
+   "nom": "Lobule pariétal supérieur gauche",
+   "g": "Cortex",
+   "sg": "Lobe pariétal",
+   "t": "gris",
+   "c": "#94EBB6",
+   "n": 18010
+  },
+  "146": {
+   "nom": "Gyrus postcentral gauche",
+   "g": "Cortex",
+   "sg": "Lobe pariétal",
+   "t": "gris",
+   "c": "#3EDA8E",
+   "n": 8694,
+   "clinique": "Lésion : astéréognosie et perte du sens de position controlatérales ; crises à marche jacksonienne sensitive."
+  },
+  "147": {
+   "nom": "Précunéus gauche",
+   "g": "Cortex",
+   "sg": "Lobe pariétal",
+   "t": "gris",
+   "c": "#69E27C",
+   "n": 15117,
+   "clinique": "Atrophie cotée par le score de Koedam en IRM sagittale, précieuse dans les maladies d'Alzheimer à début précoce."
+  },
+  "148": {
+   "nom": "Sillon intermédiaire primaire (de Jensen) gauche",
+   "g": "Cortex",
+   "sg": "Lobe pariétal",
+   "t": "gris",
+   "c": "#49CA6D",
+   "n": 581
+  },
+  "149": {
+   "nom": "Sillon intrapariétal et sillons pariétaux transverses gauche",
+   "g": "Cortex",
+   "sg": "Lobe pariétal",
+   "t": "gris",
+   "c": "#227743",
+   "n": 13125,
+   "clinique": "Ses berges lésées donnent ataxie optique, héminégligence à droite et acalculie à gauche."
+  },
+  "150": {
+   "nom": "Sillon pariéto-occipital gauche",
+   "g": "Cortex",
+   "sg": "Lobe pariétal",
+   "t": "gris",
+   "c": "#30A66C",
+   "n": 7728,
+   "clinique": "Repère IRM sagittal : juste en arrière se trouve le cunéus, dont la lésion donne une quadranopsie inférieure controlatérale."
+  },
+  "151": {
+   "nom": "Sillon postcentral gauche",
+   "g": "Cortex",
+   "sg": "Lobe pariétal",
+   "t": "gris",
+   "c": "#49CA5E",
+   "n": 11006
+  },
+  "152": {
+   "nom": "Sillon subpariétal gauche",
+   "g": "Cortex",
+   "sg": "Lobe pariétal",
+   "t": "gris",
+   "c": "#22773A",
+   "n": 5456
+  },
+  "153": {
+   "nom": "Gyrus et sillon fronto-marginaux droit",
+   "g": "Cortex",
+   "sg": "Lobe frontal",
+   "t": "gris",
+   "c": "#3E9BDA",
+   "n": 4475
+  },
+  "154": {
+   "nom": "Lobule paracentral (gyrus et sillons) droit",
+   "g": "Cortex",
+   "sg": "Lobe frontal",
+   "t": "gris",
+   "c": "#69A3E2",
+   "n": 4298
+  },
+  "155": {
+   "nom": "Gyrus et sillons subcentraux droit",
+   "g": "Cortex",
+   "sg": "Lobe frontal",
+   "t": "gris",
+   "c": "#94B3EB",
+   "n": 8927
+  },
+  "156": {
+   "nom": "Gyrus et sillon fronto-polaires transverses droit",
+   "g": "Cortex",
+   "sg": "Lobe frontal",
+   "t": "gris",
+   "c": "#3E64DA",
+   "n": 6359
+  },
+  "157": {
+   "nom": "Gyrus frontal inférieur, partie operculaire droit",
+   "g": "Cortex",
+   "sg": "Lobe frontal",
+   "t": "gris",
+   "c": "#69B1E2",
+   "n": 10380,
+   "clinique": "Aphasie non fluente avec agrammatisme et troubles arthriques, souvent avec hémiparésie droite brachio-faciale."
+  },
+  "158": {
+   "nom": "Gyrus frontal inférieur, partie orbitaire droit",
+   "g": "Cortex",
+   "sg": "Lobe frontal",
+   "t": "gris",
+   "c": "#94BDEB",
+   "n": 2033,
+   "clinique": "Volontiers contuse avec la face inférieure du lobe dans les traumatismes crâniens : troubles du comportement et de la régulation sociale."
+  },
+  "159": {
+   "nom": "Gyrus frontal inférieur, partie triangulaire droit",
+   "g": "Cortex",
+   "sg": "Lobe frontal",
+   "t": "gris",
+   "c": "#3E76DA",
+   "n": 8605,
+   "clinique": "Sa lésion donne manque du mot et réduction du langage ; repérée en IRM fonctionnelle avant une chirurgie de l'hémisphère gauche."
+  },
+  "160": {
+   "nom": "Gyrus frontal moyen droit",
+   "g": "Cortex",
+   "sg": "Lobe frontal",
+   "t": "gris",
+   "c": "#6986E2",
+   "n": 26070,
+   "clinique": "Lésion aiguë du champ oculomoteur antérieur (aire 8) : déviation conjuguée des yeux, le patient « regarde sa lésion »."
+  },
+  "161": {
+   "nom": "Gyrus frontal supérieur droit",
+   "g": "Cortex",
+   "sg": "Lobe frontal",
+   "t": "gris",
+   "c": "#94C7EB",
+   "n": 38544,
+   "clinique": "Syndrome de l'aire motrice supplémentaire après chirurgie : akinésie et mutisme transitoires controlatéraux."
+  },
+  "162": {
+   "nom": "Gyri orbitaires droit",
+   "g": "Cortex",
+   "sg": "Lobe frontal",
+   "t": "gris",
+   "c": "#3E88DA",
+   "n": 20848
+  },
+  "163": {
+   "nom": "Gyrus précentral droit",
+   "g": "Cortex",
+   "sg": "Lobe frontal",
+   "t": "gris",
+   "c": "#6995E2",
+   "n": 13178,
+   "clinique": "AVC sylvien superficiel : hémiplégie controlatérale non proportionnelle, à prédominance brachio-faciale."
+  },
+  "164": {
+   "nom": "Gyrus droit droit",
+   "g": "Cortex",
+   "sg": "Lobe frontal",
+   "t": "gris",
+   "c": "#94A9EB",
+   "n": 4924,
+   "clinique": "Hématome à son niveau : signature classique de la rupture d'un anévrisme de la communicante antérieure."
+  },
+  "165": {
+   "nom": "Sillon central droit",
+   "g": "Cortex",
+   "sg": "Lobe frontal",
+   "t": "gris",
+   "c": "#225477",
+   "n": 9155,
+   "clinique": "Lésion du « bouton de la main » juste devant lui : déficit isolé de la main pouvant mimer une atteinte périphérique."
+  },
+  "166": {
+   "nom": "Sillon frontal inférieur droit",
+   "g": "Cortex",
+   "sg": "Lobe frontal",
+   "t": "gris",
+   "c": "#3068A6",
+   "n": 10454,
+   "clinique": "Limite supérieure de l'aire de Broca : repère de neuronavigation avant résection d'une lésion de l'hémisphère gauche."
+  },
+  "167": {
+   "nom": "Sillon frontal moyen droit",
+   "g": "Cortex",
+   "sg": "Lobe frontal",
+   "t": "gris",
+   "c": "#4977CA",
+   "n": 9644
+  },
+  "168": {
+   "nom": "Sillon frontal supérieur droit",
+   "g": "Cortex",
+   "sg": "Lobe frontal",
+   "t": "gris",
+   "c": "#223777",
+   "n": 11679,
+   "clinique": "En coupe axiale, il bute en arrière sur le gyrus moteur : repère simple pour trouver la région centrale."
+  },
+  "169": {
+   "nom": "Sillon orbitaire latéral droit",
+   "g": "Cortex",
+   "sg": "Lobe frontal",
+   "t": "gris",
+   "c": "#3076A6",
+   "n": 2477
+  },
+  "170": {
+   "nom": "Sillon olfactif (orbitaire médial) droit",
+   "g": "Cortex",
+   "sg": "Lobe frontal",
+   "t": "gris",
+   "c": "#4986CA",
+   "n": 2438
+  },
+  "171": {
+   "nom": "Sillons orbitaires en H droit",
+   "g": "Cortex",
+   "sg": "Lobe frontal",
+   "t": "gris",
+   "c": "#224177",
+   "n": 5960
+  },
+  "172": {
+   "nom": "Sillon précentral, partie inférieure droit",
+   "g": "Cortex",
+   "sg": "Lobe frontal",
+   "t": "gris",
+   "c": "#304DA6",
+   "n": 6515
+  },
+  "173": {
+   "nom": "Sillon précentral, partie supérieure droit",
+   "g": "Cortex",
+   "sg": "Lobe frontal",
+   "t": "gris",
+   "c": "#4996CA",
+   "n": 5289
+  },
+  "174": {
+   "nom": "Sillon suborbitaire droit",
+   "g": "Cortex",
+   "sg": "Lobe frontal",
+   "t": "gris",
+   "c": "#224A77",
+   "n": 1136
+  },
+  "175": {
+   "nom": "Gyrus et sillon occipitaux inférieurs droit",
+   "g": "Cortex",
+   "sg": "Lobe occipital",
+   "t": "gris",
+   "c": "#DA3E67",
+   "n": 5630
+  },
+  "176": {
+   "nom": "Cunéus droit",
+   "g": "Cortex",
+   "sg": "Lobe occipital",
+   "t": "gris",
+   "c": "#E2697A",
+   "n": 6844,
+   "clinique": "Lésion : quadranopsie latérale homonyme inférieure controlatérale, territoire de la cérébrale postérieure."
+  },
+  "177": {
+   "nom": "Gyrus occipital moyen droit",
+   "g": "Cortex",
+   "sg": "Lobe occipital",
+   "t": "gris",
+   "c": "#EB9496",
+   "n": 16899
+  },
+  "178": {
+   "nom": "Gyrus occipital supérieur droit",
+   "g": "Cortex",
+   "sg": "Lobe occipital",
+   "t": "gris",
+   "c": "#DA4D3E",
+   "n": 10202
+  },
+  "179": {
+   "nom": "Gyrus lingual droit",
+   "g": "Cortex",
+   "sg": "Lobe occipital",
+   "t": "gris",
+   "c": "#E26988",
+   "n": 10990,
+   "clinique": "Lésion : quadranopsie latérale homonyme supérieure controlatérale ; bilatérale, achromatopsie possible."
+  },
+  "180": {
+   "nom": "Pôle occipital droit",
+   "g": "Cortex",
+   "sg": "Lobe occipital",
+   "t": "gris",
+   "c": "#EB94A0",
+   "n": 12399
+  },
+  "181": {
+   "nom": "Sillon calcarin droit",
+   "g": "Cortex",
+   "sg": "Lobe occipital",
+   "t": "gris",
+   "c": "#772225",
+   "n": 7347,
+   "clinique": "AVC de la cérébrale postérieure : hémianopsie latérale homonyme avec épargne maculaire ; bilatéral : cécité corticale."
+  },
+  "182": {
+   "nom": "Sillon collatéral transverse postérieur droit",
+   "g": "Cortex",
+   "sg": "Lobe occipital",
+   "t": "gris",
+   "c": "#A63B30",
+   "n": 1129
+  },
+  "183": {
+   "nom": "Sillon occipital moyen et sillon semi-lunaire droit",
+   "g": "Cortex",
+   "sg": "Lobe occipital",
+   "t": "gris",
+   "c": "#CA496B",
+   "n": 3602
+  },
+  "184": {
+   "nom": "Sillon occipital supérieur et sillon occipital transverse droit",
+   "g": "Cortex",
+   "sg": "Lobe occipital",
+   "t": "gris",
+   "c": "#77222E",
+   "n": 6474
+  },
+  "185": {
+   "nom": "Sillon occipital antérieur droit",
+   "g": "Cortex",
+   "sg": "Lobe occipital",
+   "t": "gris",
+   "c": "#A63033",
+   "n": 1769
+  },
+  "186": {
+   "nom": "Sillon collatéral (occipito-temporal médial) et sillon lingual droit",
+   "g": "Cortex",
+   "sg": "Lobe occipital",
+   "t": "gris",
+   "c": "#CA5549",
+   "n": 7428
+  },
+  "187": {
+   "nom": "Gyrus et sillon cingulaires, partie antérieure droit",
+   "g": "Cortex",
+   "sg": "Cortex cingulaire",
+   "t": "gris",
+   "c": "#DA713E",
+   "n": 13764
+  },
+  "188": {
+   "nom": "Gyrus et sillon cingulaires, partie moyenne antérieure droit",
+   "g": "Cortex",
+   "sg": "Cortex cingulaire",
+   "t": "gris",
+   "c": "#E29F69",
+   "n": 7301
+  },
+  "189": {
+   "nom": "Gyrus et sillon cingulaires, partie moyenne postérieure droit",
+   "g": "Cortex",
+   "sg": "Cortex cingulaire",
+   "t": "gris",
+   "c": "#EBC494",
+   "n": 6874
+  },
+  "190": {
+   "nom": "Gyrus cingulaire postérieur, partie dorsale droit",
+   "g": "Cortex",
+   "sg": "Cortex cingulaire",
+   "t": "gris",
+   "c": "#DAA83E",
+   "n": 3645
+  },
+  "191": {
+   "nom": "Gyrus cingulaire postérieur, partie ventrale (isthme) droit",
+   "g": "Cortex",
+   "sg": "Cortex cingulaire",
+   "t": "gris",
+   "c": "#E29169",
+   "n": 1205
+  },
+  "192": {
+   "nom": "Gyrus subcalleux droit",
+   "g": "Cortex",
+   "sg": "Cortex cingulaire",
+   "t": "gris",
+   "c": "#EBBA94",
+   "n": 2479
+  },
+  "193": {
+   "nom": "Sillon cingulaire, partie marginale droit",
+   "g": "Cortex",
+   "sg": "Cortex cingulaire",
+   "t": "gris",
+   "c": "#775122",
+   "n": 3967
+  },
+  "194": {
+   "nom": "Sillon péricalleux droit",
+   "g": "Cortex",
+   "sg": "Cortex cingulaire",
+   "t": "gris",
+   "c": "#A68030",
+   "n": 4343
+  },
+  "195": {
+   "nom": "Gyrus long de l'insula et sillon central de l'insula droit",
+   "g": "Cortex",
+   "sg": "Insula et scissure latérale",
+   "t": "gris",
+   "c": "#DAA03E",
+   "n": 3902
+  },
+  "196": {
+   "nom": "Gyri courts de l'insula droit",
+   "g": "Cortex",
+   "sg": "Insula et scissure latérale",
+   "t": "gris",
+   "c": "#E2C369",
+   "n": 6296
+  },
+  "197": {
+   "nom": "Scissure latérale, rameau antérieur horizontal droite",
+   "g": "Cortex",
+   "sg": "Insula et scissure latérale",
+   "t": "gris",
+   "c": "#CAB849",
+   "n": 1008
+  },
+  "198": {
+   "nom": "Scissure latérale, rameau antérieur vertical droite",
+   "g": "Cortex",
+   "sg": "Insula et scissure latérale",
+   "t": "gris",
+   "c": "#777422",
+   "n": 1131
+  },
+  "199": {
+   "nom": "Scissure latérale, rameau postérieur droite",
+   "g": "Cortex",
+   "sg": "Insula et scissure latérale",
+   "t": "gris",
+   "c": "#A67A30",
+   "n": 4419
+  },
+  "200": {
+   "nom": "Sillon circulaire de l'insula, partie antérieure droit",
+   "g": "Cortex",
+   "sg": "Insula et scissure latérale",
+   "t": "gris",
+   "c": "#CAA949",
+   "n": 2469,
+   "clinique": "Limite chirurgicale des gliomes de bas grade du lobe enfoui ; sa perte de contraste précoce au scanner signe l'AVC sylvien."
+  },
+  "201": {
+   "nom": "Sillon circulaire de l'insula, partie inférieure droit",
+   "g": "Cortex",
+   "sg": "Insula et scissure latérale",
+   "t": "gris",
+   "c": "#776B22",
+   "n": 4222,
+   "clinique": "Limite chirurgicale des gliomes de bas grade du lobe enfoui ; sa perte de contraste précoce au scanner signe l'AVC sylvien."
+  },
+  "202": {
+   "nom": "Sillon circulaire de l'insula, partie supérieure droit",
+   "g": "Cortex",
+   "sg": "Insula et scissure latérale",
+   "t": "gris",
+   "c": "#A6A330",
+   "n": 5087,
+   "clinique": "Limite chirurgicale des gliomes de bas grade du lobe enfoui ; sa perte de contraste précoce au scanner signe l'AVC sylvien."
+  },
+  "203": {
+   "nom": "Gyrus fusiforme (occipito-temporal latéral) droit",
+   "g": "Cortex",
+   "sg": "Lobe temporal",
+   "t": "gris",
+   "c": "#7E3EDA",
+   "n": 12651
+  },
+  "204": {
+   "nom": "Gyrus parahippocampique droit",
+   "g": "Cortex",
+   "sg": "Lobe temporal",
+   "t": "gris",
+   "c": "#A969E2",
+   "n": 6407
+  },
+  "205": {
+   "nom": "Gyrus temporal transverse antérieur (Heschl) droit",
+   "g": "Cortex",
+   "sg": "Lobe temporal",
+   "t": "gris",
+   "c": "#CC94EB",
+   "n": 2800
+  },
+  "206": {
+   "nom": "Gyrus temporal supérieur, face latérale droit",
+   "g": "Cortex",
+   "sg": "Lobe temporal",
+   "t": "gris",
+   "c": "#B53EDA",
+   "n": 16259
+  },
+  "207": {
+   "nom": "Planum polaire droit",
+   "g": "Cortex",
+   "sg": "Lobe temporal",
+   "t": "gris",
+   "c": "#9B69E2",
+   "n": 5856
+  },
+  "208": {
+   "nom": "Planum temporal droit",
+   "g": "Cortex",
+   "sg": "Lobe temporal",
+   "t": "gris",
+   "c": "#C194EB",
+   "n": 4955
+  },
+  "209": {
+   "nom": "Gyrus temporal inférieur droit",
+   "g": "Cortex",
+   "sg": "Lobe temporal",
+   "t": "gris",
+   "c": "#A23EDA",
+   "n": 17985,
+   "clinique": "Atrophié dans la démence sémantique ; une lésion bilatérale de cette voie visuelle ventrale donne une agnosie des objets."
+  },
+  "210": {
+   "nom": "Gyrus temporal moyen droit",
+   "g": "Cortex",
+   "sg": "Lobe temporal",
+   "t": "gris",
+   "c": "#C569E2",
+   "n": 20810,
+   "clinique": "Abrite l'aire V5 du mouvement : une lésion bilatérale donne une akinétopsie (le monde est vu en images figées)."
+  },
+  "211": {
+   "nom": "Pôle temporal droit",
+   "g": "Cortex",
+   "sg": "Lobe temporal",
+   "t": "gris",
+   "c": "#B794EB",
+   "n": 16299
+  },
+  "212": {
+   "nom": "Sillon collatéral transverse antérieur droit",
+   "g": "Cortex",
+   "sg": "Lobe temporal",
+   "t": "gris",
+   "c": "#4F2277",
+   "n": 3956
+  },
+  "213": {
+   "nom": "Sillon occipito-temporal latéral droit",
+   "g": "Cortex",
+   "sg": "Lobe temporal",
+   "t": "gris",
+   "c": "#7C30A6",
+   "n": 4486
+  },
+  "214": {
+   "nom": "Sillon temporal inférieur droit",
+   "g": "Cortex",
+   "sg": "Lobe temporal",
+   "t": "gris",
+   "c": "#AB49CA",
+   "n": 4371
+  },
+  "215": {
+   "nom": "Sillon temporal supérieur droit",
+   "g": "Cortex",
+   "sg": "Lobe temporal",
+   "t": "gris",
+   "c": "#452277",
+   "n": 24635,
+   "clinique": "Ses berges postérieures participent à la perception des visages et de la voix ; repère de la région de Wernicke en IRM."
+  },
+  "216": {
+   "nom": "Sillon temporal transverse droit",
+   "g": "Cortex",
+   "sg": "Lobe temporal",
+   "t": "gris",
+   "c": "#6E30A6",
+   "n": 1040
+  },
+  "217": {
+   "nom": "Gyrus angulaire droit",
+   "g": "Cortex",
+   "sg": "Lobe pariétal",
+   "t": "gris",
+   "c": "#3EDA57",
+   "n": 19604,
+   "clinique": "Syndrome de Gerstmann (hémisphère dominant) : agraphie, acalculie, agnosie digitale, indistinction droite-gauche."
+  },
+  "218": {
+   "nom": "Gyrus supramarginal droit",
+   "g": "Cortex",
+   "sg": "Lobe pariétal",
+   "t": "gris",
+   "c": "#69E28A",
+   "n": 17290,
+   "clinique": "Lésion dominante : aphasie de conduction, avec répétition très altérée et paraphasies phonémiques."
+  },
+  "219": {
+   "nom": "Lobule pariétal supérieur droit",
+   "g": "Cortex",
+   "sg": "Lobe pariétal",
+   "t": "gris",
+   "c": "#94EBB6",
+   "n": 10278
+  },
+  "220": {
+   "nom": "Gyrus postcentral droit",
+   "g": "Cortex",
+   "sg": "Lobe pariétal",
+   "t": "gris",
+   "c": "#3EDA8E",
+   "n": 7994,
+   "clinique": "Lésion : astéréognosie et perte du sens de position controlatérales ; crises à marche jacksonienne sensitive."
+  },
+  "221": {
+   "nom": "Précunéus droit",
+   "g": "Cortex",
+   "sg": "Lobe pariétal",
+   "t": "gris",
+   "c": "#69E27C",
+   "n": 13474,
+   "clinique": "Atrophie cotée par le score de Koedam en IRM sagittale, précieuse dans les maladies d'Alzheimer à début précoce."
+  },
+  "222": {
+   "nom": "Sillon intermédiaire primaire (de Jensen) droit",
+   "g": "Cortex",
+   "sg": "Lobe pariétal",
+   "t": "gris",
+   "c": "#49CA6D",
+   "n": 1557
+  },
+  "223": {
+   "nom": "Sillon intrapariétal et sillons pariétaux transverses droit",
+   "g": "Cortex",
+   "sg": "Lobe pariétal",
+   "t": "gris",
+   "c": "#227743",
+   "n": 10140,
+   "clinique": "Ses berges lésées donnent ataxie optique, héminégligence à droite et acalculie à gauche."
+  },
+  "224": {
+   "nom": "Sillon pariéto-occipital droit",
+   "g": "Cortex",
+   "sg": "Lobe pariétal",
+   "t": "gris",
+   "c": "#30A66C",
+   "n": 11226,
+   "clinique": "Repère IRM sagittal : juste en arrière se trouve le cunéus, dont la lésion donne une quadranopsie inférieure controlatérale."
+  },
+  "225": {
+   "nom": "Sillon postcentral droit",
+   "g": "Cortex",
+   "sg": "Lobe pariétal",
+   "t": "gris",
+   "c": "#49CA5E",
+   "n": 6599
+  },
+  "226": {
+   "nom": "Sillon subpariétal droit",
+   "g": "Cortex",
+   "sg": "Lobe pariétal",
+   "t": "gris",
+   "c": "#22773A",
+   "n": 3528
+  },
+  "227": {
+   "nom": "Substance blanche juxtacorticale (fibres en U) gauche",
+   "g": "Substance blanche",
+   "sg": "Substance blanche",
+   "t": "blanc",
+   "c": "#FFF1A8",
+   "n": 133319
+  },
+  "228": {
+   "nom": "Substance blanche juxtacorticale (fibres en U) droite",
+   "g": "Substance blanche",
+   "sg": "Substance blanche",
+   "t": "blanc",
+   "c": "#FFF1A8",
+   "n": 132371
+  },
+  "229": {
+   "nom": "Substance blanche périventriculaire gauche",
+   "g": "Substance blanche",
+   "sg": "Substance blanche",
+   "t": "blanc",
+   "c": "#BFD7EA",
+   "n": 24459
+  },
+  "230": {
+   "nom": "Substance blanche périventriculaire droite",
+   "g": "Substance blanche",
+   "sg": "Substance blanche",
+   "t": "blanc",
+   "c": "#BFD7EA",
+   "n": 21618
+  },
+  "231": {
+   "nom": "Centre semi-ovale gauche",
+   "g": "Substance blanche",
+   "sg": "Substance blanche",
+   "t": "blanc",
+   "c": "#F6BD60",
+   "n": 122462
+  },
+  "232": {
+   "nom": "Centre semi-ovale droit",
+   "g": "Substance blanche",
+   "sg": "Substance blanche",
+   "t": "blanc",
+   "c": "#F6BD60",
+   "n": 123137
+  },
+  "233": {
+   "nom": "Couronne rayonnante (corona radiata) gauche",
+   "g": "Substance blanche",
+   "sg": "Substance blanche",
+   "t": "blanc",
+   "c": "#F28482",
+   "n": 28292
+  },
+  "234": {
+   "nom": "Couronne rayonnante (corona radiata) droite",
+   "g": "Substance blanche",
+   "sg": "Substance blanche",
+   "t": "blanc",
+   "c": "#F28482",
+   "n": 26417
+  },
+  "235": {
+   "nom": "Substance blanche frontale gauche",
+   "g": "Substance blanche",
+   "sg": "Substance blanche",
+   "t": "blanc",
+   "c": "#E6DFCF",
+   "n": 50757
+  },
+  "236": {
+   "nom": "Substance blanche frontale droite",
+   "g": "Substance blanche",
+   "sg": "Substance blanche",
+   "t": "blanc",
+   "c": "#E6DFCF",
+   "n": 50192
+  },
+  "237": {
+   "nom": "Substance blanche pariétale gauche",
+   "g": "Substance blanche",
+   "sg": "Substance blanche",
+   "t": "blanc",
+   "c": "#DCE6D2",
+   "n": 32033
+  },
+  "238": {
+   "nom": "Substance blanche pariétale droite",
+   "g": "Substance blanche",
+   "sg": "Substance blanche",
+   "t": "blanc",
+   "c": "#DCE6D2",
+   "n": 41211
+  },
+  "239": {
+   "nom": "Substance blanche temporale gauche",
+   "g": "Substance blanche",
+   "sg": "Substance blanche",
+   "t": "blanc",
+   "c": "#E3D9EA",
+   "n": 50388
+  },
+  "240": {
+   "nom": "Substance blanche temporale droite",
+   "g": "Substance blanche",
+   "sg": "Substance blanche",
+   "t": "blanc",
+   "c": "#E3D9EA",
+   "n": 48232
+  },
+  "241": {
+   "nom": "Substance blanche occipitale gauche",
+   "g": "Substance blanche",
+   "sg": "Substance blanche",
+   "t": "blanc",
+   "c": "#EAD8D8",
+   "n": 30265
+  },
+  "242": {
+   "nom": "Substance blanche occipitale droite",
+   "g": "Substance blanche",
+   "sg": "Substance blanche",
+   "t": "blanc",
+   "c": "#EAD8D8",
+   "n": 28515
+  },
+  "243": {
+   "nom": "Substance blanche cingulaire (cingulum) gauche",
+   "g": "Substance blanche",
+   "sg": "Substance blanche",
+   "t": "blanc",
+   "c": "#EFE3CF",
+   "n": 27066
+  },
+  "244": {
+   "nom": "Substance blanche cingulaire (cingulum) droite",
+   "g": "Substance blanche",
+   "sg": "Substance blanche",
+   "t": "blanc",
+   "c": "#EFE3CF",
+   "n": 25418
+  },
+  "245": {
+   "nom": "Substance blanche sous-insulaire gauche",
+   "g": "Substance blanche",
+   "sg": "Substance blanche",
+   "t": "blanc",
+   "c": "#EDE6C8",
+   "n": 6702
+  },
+  "246": {
+   "nom": "Substance blanche sous-insulaire droite",
+   "g": "Substance blanche",
+   "sg": "Substance blanche",
+   "t": "blanc",
+   "c": "#EDE6C8",
+   "n": 6680
+  },
+  "275": {
+   "nom": "Artère cérébrale moyenne, branches (M2 à M4) droite",
+   "g": "Vaisseaux",
+   "sg": "Branches artérielles",
+   "t": "artere",
+   "c": "#e4405e",
+   "n": 13991
+  },
+  "276": {
+   "nom": "Artère cérébrale moyenne, branches (M2 à M4) gauche",
+   "g": "Vaisseaux",
+   "sg": "Branches artérielles",
+   "t": "artere",
+   "c": "#eb4c28",
+   "n": 11555
+  },
+  "277": {
+   "nom": "Artère cérébrale antérieure, branches distales (péricalleuse, calloso-marginale)",
+   "g": "Vaisseaux",
+   "sg": "Branches artérielles",
+   "t": "artere",
+   "c": "#f25831",
+   "n": 6673,
+   "clinique": "Infarctus de son territoire : hémiplégie à prédominance crurale, troubles sphinctériens, aboulie et grasping controlatéral."
+  },
+  "278": {
+   "nom": "Artères cérébelleuses (supérieures et moyennes)",
+   "g": "Vaisseaux",
+   "sg": "Branches artérielles",
+   "t": "artere",
+   "c": "#f9643a",
+   "n": 360
+  },
+  "279": {
+   "nom": "Artère cérébrale postérieure, branches (P3-P4) droite",
+   "g": "Vaisseaux",
+   "sg": "Branches artérielles",
+   "t": "artere",
+   "c": "#c87043",
+   "n": 3972,
+   "clinique": "Occlusion : hémianopsie latérale homonyme, mais aussi syndrome thalamique par ses perforantes ; cécité corticale si l'atteinte est bilatérale."
+  },
+  "280": {
+   "nom": "Artère cérébrale postérieure, branches (P3-P4) gauche",
+   "g": "Vaisseaux",
+   "sg": "Branches artérielles",
+   "t": "artere",
+   "c": "#cf7c4c",
+   "n": 3004,
+   "clinique": "Occlusion : hémianopsie latérale homonyme, mais aussi syndrome thalamique par ses perforantes ; cécité corticale si l'atteinte est bilatérale."
+  },
+  "281": {
+   "nom": "Ampoule de Galien (grande veine cérébrale)",
+   "g": "Vaisseaux",
+   "sg": "Veines profondes",
+   "t": "veine",
+   "c": "#325ac8",
+   "n": 182
+  },
+  "282": {
+   "nom": "Veine cérébrale interne droite",
+   "g": "Vaisseaux",
+   "sg": "Veines profondes",
+   "t": "veine",
+   "c": "#3c66d0",
+   "n": 78
+  },
+  "283": {
+   "nom": "Veine cérébrale interne gauche",
+   "g": "Vaisseaux",
+   "sg": "Veines profondes",
+   "t": "veine",
+   "c": "#4672d8",
+   "n": 142
+  },
+  "284": {
+   "nom": "Veine thalamo-striée droite",
+   "g": "Vaisseaux",
+   "sg": "Veines profondes",
+   "t": "veine",
+   "c": "#507ee0",
+   "n": 31
+  },
+  "285": {
+   "nom": "Veine thalamo-striée gauche",
+   "g": "Vaisseaux",
+   "sg": "Veines profondes",
+   "t": "veine",
+   "c": "#5a8ae8",
+   "n": 74
+  },
+  "286": {
+   "nom": "Veine basale (de Rosenthal) droite",
+   "g": "Vaisseaux",
+   "sg": "Veines profondes",
+   "t": "veine",
+   "c": "#6496f0",
+   "n": 37
+  },
+  "287": {
+   "nom": "Veine basale (de Rosenthal) gauche",
+   "g": "Vaisseaux",
+   "sg": "Veines profondes",
+   "t": "veine",
+   "c": "#32a2c8",
+   "n": 35
+  },
+  "288": {
+   "nom": "Autres veines profondes (médullaires, septales)",
+   "g": "Vaisseaux",
+   "sg": "Veines profondes",
+   "t": "veine",
+   "c": "#3c5ad0",
+   "n": 1346
+  },
+  "289": {
+   "nom": "Veines corticales et médullaires superficielles",
+   "g": "Vaisseaux",
+   "sg": "Veines superficielles",
+   "t": "veine",
+   "c": "#4f7fd6",
+   "n": 17786
+  },
+  "253": {
+   "nom": "Crâne (os)",
+   "g": "Crâne",
+   "sg": "Crâne",
+   "t": "os",
+   "n": 962993
+  }
+ },
+ "source": "Lüsebrink et al. 2021, OpenNeuro ds003563 (CC0)"
+}

@@ -1,0 +1,249 @@
+{
+  "folder": "08_Voxel_Models_Vue_Pixel/skeleton_hd_regions",
+  "file_count": 22,
+  "total_mb": 1.832,
+  "items": [
+    {
+      "title": "Vue Pixel HD Skeleton: Bassin",
+      "description": "High-resolution voxel/cube region for Bassin.",
+      "filename": "squelette-hd-bassin.bin",
+      "folder": "08_Voxel_Models_Vue_Pixel/skeleton_hd_regions",
+      "source_url": "https://easyanat.com/data/cubes/squelette-hd-bassin.bin",
+      "bytes": 299974,
+      "mb": 0.286,
+      "content_type": "application/octet-stream",
+      "status": "downloaded"
+    },
+    {
+      "title": "Vue Pixel HD Skeleton: Bassin",
+      "description": "High-resolution voxel/cube region for Bassin.",
+      "filename": "squelette-hd-bassin.json",
+      "folder": "08_Voxel_Models_Vue_Pixel/skeleton_hd_regions",
+      "source_url": "https://easyanat.com/data/cubes/squelette-hd-bassin.json",
+      "bytes": 1368,
+      "mb": 0.001,
+      "content_type": "application/json",
+      "status": "downloaded"
+    },
+    {
+      "title": "Vue Pixel HD Skeleton: Cuisse D",
+      "description": "High-resolution voxel/cube region for Cuisse D.",
+      "filename": "squelette-hd-cuisse-d.bin",
+      "folder": "08_Voxel_Models_Vue_Pixel/skeleton_hd_regions",
+      "source_url": "https://easyanat.com/data/cubes/squelette-hd-cuisse-d.bin",
+      "bytes": 171079,
+      "mb": 0.163,
+      "content_type": "application/octet-stream",
+      "status": "downloaded"
+    },
+    {
+      "title": "Vue Pixel HD Skeleton: Cuisse D",
+      "description": "High-resolution voxel/cube region for Cuisse D.",
+      "filename": "squelette-hd-cuisse-d.json",
+      "folder": "08_Voxel_Models_Vue_Pixel/skeleton_hd_regions",
+      "source_url": "https://easyanat.com/data/cubes/squelette-hd-cuisse-d.json",
+      "bytes": 727,
+      "mb": 0.001,
+      "content_type": "application/json",
+      "status": "downloaded"
+    },
+    {
+      "title": "Vue Pixel HD Skeleton: Cuisse G",
+      "description": "High-resolution voxel/cube region for Cuisse G.",
+      "filename": "squelette-hd-cuisse-g.bin",
+      "folder": "08_Voxel_Models_Vue_Pixel/skeleton_hd_regions",
+      "source_url": "https://easyanat.com/data/cubes/squelette-hd-cuisse-g.bin",
+      "bytes": 171307,
+      "mb": 0.163,
+      "content_type": "application/octet-stream",
+      "status": "downloaded"
+    },
+    {
+      "title": "Vue Pixel HD Skeleton: Cuisse G",
+      "description": "High-resolution voxel/cube region for Cuisse G.",
+      "filename": "squelette-hd-cuisse-g.json",
+      "folder": "08_Voxel_Models_Vue_Pixel/skeleton_hd_regions",
+      "source_url": "https://easyanat.com/data/cubes/squelette-hd-cuisse-g.json",
+      "bytes": 730,
+      "mb": 0.001,
+      "content_type": "application/json",
+      "status": "downloaded"
+    },
+    {
+      "title": "Vue Pixel HD Skeleton: Epaule D",
+      "description": "High-resolution voxel/cube region for Epaule D.",
+      "filename": "squelette-hd-epaule-d.bin",
+      "folder": "08_Voxel_Models_Vue_Pixel/skeleton_hd_regions",
+      "source_url": "https://easyanat.com/data/cubes/squelette-hd-epaule-d.bin",
+      "bytes": 95458,
+      "mb": 0.091,
+      "content_type": "application/octet-stream",
+      "status": "downloaded"
+    },
+    {
+      "title": "Vue Pixel HD Skeleton: Epaule D",
+      "description": "High-resolution voxel/cube region for Epaule D.",
+      "filename": "squelette-hd-epaule-d.json",
+      "folder": "08_Voxel_Models_Vue_Pixel/skeleton_hd_regions",
+      "source_url": "https://easyanat.com/data/cubes/squelette-hd-epaule-d.json",
+      "bytes": 732,
+      "mb": 0.001,
+      "content_type": "application/json",
+      "status": "downloaded"
+    },
+    {
+      "title": "Vue Pixel HD Skeleton: Epaule G",
+      "description": "High-resolution voxel/cube region for Epaule G.",
+      "filename": "squelette-hd-epaule-g.bin",
+      "folder": "08_Voxel_Models_Vue_Pixel/skeleton_hd_regions",
+      "source_url": "https://easyanat.com/data/cubes/squelette-hd-epaule-g.bin",
+      "bytes": 91663,
+      "mb": 0.087,
+      "content_type": "application/octet-stream",
+      "status": "downloaded"
+    },
+    {
+      "title": "Vue Pixel HD Skeleton: Epaule G",
+      "description": "High-resolution voxel/cube region for Epaule G.",
+      "filename": "squelette-hd-epaule-g.json",
+      "folder": "08_Voxel_Models_Vue_Pixel/skeleton_hd_regions",
+      "source_url": "https://easyanat.com/data/cubes/squelette-hd-epaule-g.json",
+      "bytes": 734,
+      "mb": 0.001,
+      "content_type": "application/json",
+      "status": "downloaded"
+    },
+    {
+      "title": "Vue Pixel HD Skeleton: Main D",
+      "description": "High-resolution voxel/cube region for Main D.",
+      "filename": "squelette-hd-main-d.bin",
+      "folder": "08_Voxel_Models_Vue_Pixel/skeleton_hd_regions",
+      "source_url": "https://easyanat.com/data/cubes/squelette-hd-main-d.bin",
+      "bytes": 82022,
+      "mb": 0.078,
+      "content_type": "application/octet-stream",
+      "status": "downloaded"
+    },
+    {
+      "title": "Vue Pixel HD Skeleton: Main D",
+      "description": "High-resolution voxel/cube region for Main D.",
+      "filename": "squelette-hd-main-d.json",
+      "folder": "08_Voxel_Models_Vue_Pixel/skeleton_hd_regions",
+      "source_url": "https://easyanat.com/data/cubes/squelette-hd-main-d.json",
+      "bytes": 2550,
+      "mb": 0.002,
+      "content_type": "application/json",
+      "status": "downloaded"
+    },
+    {
+      "title": "Vue Pixel HD Skeleton: Main G",
+      "description": "High-resolution voxel/cube region for Main G.",
+      "filename": "squelette-hd-main-g.bin",
+      "folder": "08_Voxel_Models_Vue_Pixel/skeleton_hd_regions",
+      "source_url": "https://easyanat.com/data/cubes/squelette-hd-main-g.bin",
+      "bytes": 79441,
+      "mb": 0.076,
+      "content_type": "application/octet-stream",
+      "status": "downloaded"
+    },
+    {
+      "title": "Vue Pixel HD Skeleton: Main G",
+      "description": "High-resolution voxel/cube region for Main G.",
+      "filename": "squelette-hd-main-g.json",
+      "folder": "08_Voxel_Models_Vue_Pixel/skeleton_hd_regions",
+      "source_url": "https://easyanat.com/data/cubes/squelette-hd-main-g.json",
+      "bytes": 2569,
+      "mb": 0.002,
+      "content_type": "application/json",
+      "status": "downloaded"
+    },
+    {
+      "title": "Vue Pixel HD Skeleton: Pied D",
+      "description": "High-resolution voxel/cube region for Pied D.",
+      "filename": "squelette-hd-pied-d.bin",
+      "folder": "08_Voxel_Models_Vue_Pixel/skeleton_hd_regions",
+      "source_url": "https://easyanat.com/data/cubes/squelette-hd-pied-d.bin",
+      "bytes": 119216,
+      "mb": 0.114,
+      "content_type": "application/octet-stream",
+      "status": "downloaded"
+    },
+    {
+      "title": "Vue Pixel HD Skeleton: Pied D",
+      "description": "High-resolution voxel/cube region for Pied D.",
+      "filename": "squelette-hd-pied-d.json",
+      "folder": "08_Voxel_Models_Vue_Pixel/skeleton_hd_regions",
+      "source_url": "https://easyanat.com/data/cubes/squelette-hd-pied-d.json",
+      "bytes": 2619,
+      "mb": 0.002,
+      "content_type": "application/json",
+      "status": "downloaded"
+    },
+    {
+      "title": "Vue Pixel HD Skeleton: Pied G",
+      "description": "High-resolution voxel/cube region for Pied G.",
+      "filename": "squelette-hd-pied-g.bin",
+      "folder": "08_Voxel_Models_Vue_Pixel/skeleton_hd_regions",
+      "source_url": "https://easyanat.com/data/cubes/squelette-hd-pied-g.bin",
+      "bytes": 122234,
+      "mb": 0.117,
+      "content_type": "application/octet-stream",
+      "status": "downloaded"
+    },
+    {
+      "title": "Vue Pixel HD Skeleton: Pied G",
+      "description": "High-resolution voxel/cube region for Pied G.",
+      "filename": "squelette-hd-pied-g.json",
+      "folder": "08_Voxel_Models_Vue_Pixel/skeleton_hd_regions",
+      "source_url": "https://easyanat.com/data/cubes/squelette-hd-pied-g.json",
+      "bytes": 2629,
+      "mb": 0.003,
+      "content_type": "application/json",
+      "status": "downloaded"
+    },
+    {
+      "title": "Vue Pixel HD Skeleton: Tete",
+      "description": "High-resolution voxel/cube region for Tete.",
+      "filename": "squelette-hd-tete.bin",
+      "folder": "08_Voxel_Models_Vue_Pixel/skeleton_hd_regions",
+      "source_url": "https://easyanat.com/data/cubes/squelette-hd-tete.bin",
+      "bytes": 251208,
+      "mb": 0.24,
+      "content_type": "application/octet-stream",
+      "status": "downloaded"
+    },
+    {
+      "title": "Vue Pixel HD Skeleton: Tete",
+      "description": "High-resolution voxel/cube region for Tete.",
+      "filename": "squelette-hd-tete.json",
+      "folder": "08_Voxel_Models_Vue_Pixel/skeleton_hd_regions",
+      "source_url": "https://easyanat.com/data/cubes/squelette-hd-tete.json",
+      "bytes": 1274,
+      "mb": 0.001,
+      "content_type": "application/json",
+      "status": "downloaded"
+    },
+    {
+      "title": "Vue Pixel HD Skeleton: Thorax",
+      "description": "High-resolution voxel/cube region for Thorax.",
+      "filename": "squelette-hd-thorax.bin",
+      "folder": "08_Voxel_Models_Vue_Pixel/skeleton_hd_regions",
+      "source_url": "https://easyanat.com/data/cubes/squelette-hd-thorax.bin",
+      "bytes": 416320,
+      "mb": 0.397,
+      "content_type": "application/octet-stream",
+      "status": "downloaded"
+    },
+    {
+      "title": "Vue Pixel HD Skeleton: Thorax",
+      "description": "High-resolution voxel/cube region for Thorax.",
+      "filename": "squelette-hd-thorax.json",
+      "folder": "08_Voxel_Models_Vue_Pixel/skeleton_hd_regions",
+      "source_url": "https://easyanat.com/data/cubes/squelette-hd-thorax.json",
+      "bytes": 4841,
+      "mb": 0.005,
+      "content_type": "application/json",
+      "status": "downloaded"
+    }
+  ]
+}

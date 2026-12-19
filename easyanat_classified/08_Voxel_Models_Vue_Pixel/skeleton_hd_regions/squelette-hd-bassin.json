@@ -1,0 +1,78 @@
+{
+ "version": "squelette-hd-bassin",
+ "titre": "Rachis lombaire et bassin · 1 mm",
+ "pas_mm": 1.0,
+ "dims": [
+  305,
+  386,
+  179
+ ],
+ "codage": "rle-varint-u16",
+ "fichier": "squelette-hd-bassin.bin",
+ "structures": {
+  "75": {
+   "nom": "Os coxal gauche",
+   "g": "Membre inférieur",
+   "sg": "Membre inférieur",
+   "t": "os",
+   "n": 357389
+  },
+  "80": {
+   "nom": "Os coxal droit",
+   "g": "Membre inférieur",
+   "sg": "Membre inférieur",
+   "t": "os",
+   "n": 355860
+  },
+  "102": {
+   "nom": "Vertèbre L1",
+   "g": "Rachis",
+   "sg": "Rachis",
+   "t": "os",
+   "n": 48770
+  },
+  "103": {
+   "nom": "Vertèbre L2",
+   "g": "Rachis",
+   "sg": "Rachis",
+   "t": "os",
+   "n": 55192
+  },
+  "104": {
+   "nom": "Vertèbre L3",
+   "g": "Rachis",
+   "sg": "Rachis",
+   "t": "os",
+   "n": 63271
+  },
+  "105": {
+   "nom": "Vertèbre L4",
+   "g": "Rachis",
+   "sg": "Rachis",
+   "t": "os",
+   "n": 67153
+  },
+  "106": {
+   "nom": "Vertèbre L5",
+   "g": "Rachis",
+   "sg": "Rachis",
+   "t": "os",
+   "n": 63572
+  },
+  "107": {
+   "nom": "Vertèbre L6 (surnuméraire)",
+   "g": "Rachis",
+   "sg": "Rachis",
+   "t": "os",
+   "n": 63756
+  },
+  "108": {
+   "nom": "Sacrum et coccyx",
+   "g": "Rachis",
+   "sg": "Rachis",
+   "t": "os",
+   "n": 231222
+  }
+ },
+ "source": "Visible Human (femme), U.S. National Library of Medicine ; segmentation des os BoneHub, CC BY 4.0"
+}

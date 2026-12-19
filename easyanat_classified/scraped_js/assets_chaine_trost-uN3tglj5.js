@@ -1,0 +1,1 @@
+var e=`https://www.youtube.com/@oliviertrostanatomie-freea4376`;export{e as t};

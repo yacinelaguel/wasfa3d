@@ -1,0 +1,300 @@
+{
+ "version": "squelette-zones-v1",
+ "pas_mm": 1.0,
+ "zones": [
+  {
+   "id": "tete",
+   "nom": "Tête et cou",
+   "fichier": "squelette-hd-tete",
+   "dims": [
+    149,
+    274,
+    199
+   ],
+   "blocs": 747823,
+   "os": [
+    "Atlas (C1)",
+    "Axis (C2)",
+    "Crâne et massif facial",
+    "Mandibule",
+    "Vertèbre C3",
+    "Vertèbre C4",
+    "Vertèbre C5",
+    "Vertèbre C6",
+    "Vertèbre C7"
+   ]
+  },
+  {
+   "id": "thorax",
+   "nom": "Thorax",
+   "fichier": "squelette-hd-thorax",
+   "dims": [
+    339,
+    400,
+    183
+   ],
+   "blocs": 942257,
+   "os": [
+    "Clavicule droite",
+    "Clavicule gauche",
+    "Côte 1 droite",
+    "Côte 1 gauche",
+    "Côte 10 droite",
+    "Côte 10 gauche",
+    "Côte 11 droite",
+    "Côte 11 gauche",
+    "Côte 12 droite",
+    "Côte 12 gauche",
+    "Côte 2 droite",
+    "Côte 2 gauche",
+    "Côte 3 droite",
+    "Côte 3 gauche",
+    "Côte 4 droite",
+    "Côte 4 gauche",
+    "Côte 5 droite",
+    "Côte 5 gauche",
+    "Côte 6 droite",
+    "Côte 6 gauche",
+    "Côte 7 droite",
+    "Côte 7 gauche",
+    "Côte 8 droite",
+    "Côte 8 gauche",
+    "Côte 9 droite",
+    "Côte 9 gauche",
+    "Scapula droite",
+    "Scapula gauche",
+    "Sternum",
+    "Vertèbre T1",
+    "Vertèbre T10",
+    "Vertèbre T11",
+    "Vertèbre T12",
+    "Vertèbre T2",
+    "Vertèbre T3",
+    "Vertèbre T4",
+    "Vertèbre T5",
+    "Vertèbre T6",
+    "Vertèbre T7",
+    "Vertèbre T8",
+    "Vertèbre T9"
+   ]
+  },
+  {
+   "id": "bassin",
+   "nom": "Rachis lombaire et bassin",
+   "fichier": "squelette-hd-bassin",
+   "dims": [
+    305,
+    386,
+    179
+   ],
+   "blocs": 1306185,
+   "os": [
+    "Os coxal droit",
+    "Os coxal gauche",
+    "Sacrum et coccyx",
+    "Vertèbre L1",
+    "Vertèbre L2",
+    "Vertèbre L3",
+    "Vertèbre L4",
+    "Vertèbre L5",
+    "Vertèbre L6 (surnuméraire)"
+   ]
+  },
+  {
+   "id": "epaule-g",
+   "nom": "Épaule et bras gauches",
+   "fichier": "squelette-hd-epaule-g",
+   "dims": [
+    233,
+    300,
+    152
+   ],
+   "blocs": 257896,
+   "os": [
+    "Clavicule gauche",
+    "Humérus gauche",
+    "Scapula gauche"
+   ]
+  },
+  {
+   "id": "main-g",
+   "nom": "Avant-bras et main gauches",
+   "fichier": "squelette-hd-main-g",
+   "dims": [
+    167,
+    318,
+    245
+   ],
+   "blocs": 148132,
+   "os": [
+    "Capitatum gauche",
+    "Hamatum gauche",
+    "Lunatum gauche",
+    "Métacarpien 1 gauche",
+    "Métacarpien 2 gauche",
+    "Métacarpien 3 gauche",
+    "Métacarpien 4 gauche",
+    "Métacarpien 5 gauche",
+    "Phalanges du 1er doigt gauche",
+    "Phalanges du 2e doigt gauche",
+    "Phalanges du 3e doigt gauche",
+    "Phalanges du 4e doigt gauche",
+    "Phalanges du 5e doigt gauche",
+    "Pisiforme gauche",
+    "Radius gauche",
+    "Scaphoïde gauche",
+    "Trapèze gauche",
+    "Trapézoïde gauche",
+    "Triquétrum gauche",
+    "Ulna gauche"
+   ]
+  },
+  {
+   "id": "cuisse-g",
+   "nom": "Hanche et cuisse gauches",
+   "fichier": "squelette-hd-cuisse-g",
+   "dims": [
+    173,
+    544,
+    163
+   ],
+   "blocs": 861415,
+   "os": [
+    "Fémur gauche",
+    "Os coxal gauche",
+    "Patella gauche"
+   ]
+  },
+  {
+   "id": "pied-g",
+   "nom": "Jambe et pied gauches",
+   "fichier": "squelette-hd-pied-g",
+   "dims": [
+    133,
+    534,
+    207
+   ],
+   "blocs": 549432,
+   "os": [
+    "Calcanéus gauche",
+    "Cuboïde gauche",
+    "Cunéiforme intermédiaire gauche",
+    "Cunéiforme latéral gauche",
+    "Cunéiforme médial gauche",
+    "Fibula gauche",
+    "Métatarsien 1 gauche",
+    "Métatarsien 2 gauche",
+    "Métatarsien 3 gauche",
+    "Métatarsien 4 gauche",
+    "Métatarsien 5 gauche",
+    "Os naviculaire gauche",
+    "Patella gauche",
+    "Phalanges du 1er orteil gauche",
+    "Phalanges du 2e orteil gauche",
+    "Phalanges du 3e orteil gauche",
+    "Phalanges du 4e orteil gauche",
+    "Phalanges du 5e orteil gauche",
+    "Talus gauche",
+    "Tibia gauche"
+   ]
+  },
+  {
+   "id": "epaule-d",
+   "nom": "Épaule et bras droits",
+   "fichier": "squelette-hd-epaule-d",
+   "dims": [
+    239,
+    302,
+    149
+   ],
+   "blocs": 272812,
+   "os": [
+    "Clavicule droite",
+    "Humérus droit",
+    "Scapula droite"
+   ]
+  },
+  {
+   "id": "main-d",
+   "nom": "Avant-bras et main droits",
+   "fichier": "squelette-hd-main-d",
+   "dims": [
+    149,
+    326,
+    225
+   ],
+   "blocs": 158393,
+   "os": [
+    "Capitatum droit",
+    "Hamatum droit",
+    "Lunatum droit",
+    "Métacarpien 1 droit",
+    "Métacarpien 2 droit",
+    "Métacarpien 3 droit",
+    "Métacarpien 4 droit",
+    "Métacarpien 5 droit",
+    "Phalanges du 1er doigt droit",
+    "Phalanges du 2e doigt droit",
+    "Phalanges du 3e doigt droit",
+    "Phalanges du 4e doigt droit",
+    "Phalanges du 5e doigt droit",
+    "Pisiforme droit",
+    "Radius droit",
+    "Scaphoïde droit",
+    "Trapèze droit",
+    "Trapézoïde droit",
+    "Triquétrum droit",
+    "Ulna droite"
+   ]
+  },
+  {
+   "id": "cuisse-d",
+   "nom": "Hanche et cuisse droits",
+   "fichier": "squelette-hd-cuisse-d",
+   "dims": [
+    171,
+    548,
+    162
+   ],
+   "blocs": 867924,
+   "os": [
+    "Fémur droit",
+    "Os coxal droit",
+    "Patella droite"
+   ]
+  },
+  {
+   "id": "pied-d",
+   "nom": "Jambe et pied droits",
+   "fichier": "squelette-hd-pied-d",
+   "dims": [
+    121,
+    538,
+    203
+   ],
+   "blocs": 553752,
+   "os": [
+    "Calcanéus droit",
+    "Cuboïde droit",
+    "Cunéiforme intermédiaire droit",
+    "Cunéiforme latéral droit",
+    "Cunéiforme médial droit",
+    "Fibula droite",
+    "Métatarsien 1 droit",
+    "Métatarsien 2 droit",
+    "Métatarsien 3 droit",
+    "Métatarsien 4 droit",
+    "Métatarsien 5 droit",
+    "Os naviculaire droit",
+    "Patella droite",
+    "Phalanges du 1er orteil droit",
+    "Phalanges du 2e orteil droit",
+    "Phalanges du 3e orteil droit",
+    "Phalanges du 4e orteil droit",
+    "Phalanges du 5e orteil droit",
+    "Talus droit",
+    "Tibia droit"
+   ]
+  }
+ ]
+}

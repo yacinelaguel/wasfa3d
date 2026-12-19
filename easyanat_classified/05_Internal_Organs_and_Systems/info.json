@@ -1,0 +1,128 @@
+{
+  "folder": "05_Internal_Organs_and_Systems",
+  "file_count": 11,
+  "total_mb": 16.418,
+  "items": [
+    {
+      "title": "Tooth Structure",
+      "description": "Detailed tooth anatomy (enamel, dentin, pulp, periodontium).",
+      "filename": "sys_dent.glb",
+      "folder": "05_Internal_Organs_and_Systems",
+      "source_url": "https://easyanat.com/assets/systemes/sys_dent.glb",
+      "bytes": 1462312,
+      "mb": 1.395,
+      "content_type": "model/gltf-binary",
+      "status": "downloaded"
+    },
+    {
+      "title": "Digestive System",
+      "description": "GI tract, liver, pancreas, gallbladder, and spleen.",
+      "filename": "sys_digestif.glb",
+      "folder": "05_Internal_Organs_and_Systems",
+      "source_url": "https://easyanat.com/assets/systemes/sys_digestif.glb",
+      "bytes": 3598256,
+      "mb": 3.432,
+      "content_type": "model/gltf-binary",
+      "status": "downloaded"
+    },
+    {
+      "title": "Endocrine System",
+      "description": "Thyroid, parathyroid, adrenal, pituitary, and related glands.",
+      "filename": "sys_endocrine.glb",
+      "folder": "05_Internal_Organs_and_Systems",
+      "source_url": "https://easyanat.com/assets/systemes/sys_endocrine.glb",
+      "bytes": 65952,
+      "mb": 0.063,
+      "content_type": "model/gltf-binary",
+      "status": "downloaded"
+    },
+    {
+      "title": "Male Genital System",
+      "description": "Male reproductive anatomy.",
+      "filename": "sys_genital.glb",
+      "folder": "05_Internal_Organs_and_Systems",
+      "source_url": "https://easyanat.com/assets/systemes/sys_genital.glb",
+      "bytes": 117552,
+      "mb": 0.112,
+      "content_type": "model/gltf-binary",
+      "status": "downloaded"
+    },
+    {
+      "title": "Female Genital System",
+      "description": "Female reproductive anatomy.",
+      "filename": "sys_genital_f.glb",
+      "folder": "05_Internal_Organs_and_Systems",
+      "source_url": "https://easyanat.com/assets/systemes/sys_genital_f.glb",
+      "bytes": 939996,
+      "mb": 0.896,
+      "content_type": "model/gltf-binary",
+      "status": "downloaded"
+    },
+    {
+      "title": "Hepatic Lobule",
+      "description": "Micro-anatomical hepatic lobule model.",
+      "filename": "sys_lobule.glb",
+      "folder": "05_Internal_Organs_and_Systems",
+      "source_url": "https://easyanat.com/assets/systemes/sys_lobule.glb",
+      "bytes": 1805752,
+      "mb": 1.722,
+      "content_type": "model/gltf-binary",
+      "status": "downloaded"
+    },
+    {
+      "title": "Pulmonary Lobule",
+      "description": "Micro-anatomical pulmonary lobule diagram in 3D.",
+      "filename": "sys_lobule_pulm.glb",
+      "folder": "05_Internal_Organs_and_Systems",
+      "source_url": "https://easyanat.com/assets/systemes/sys_lobule_pulm.glb",
+      "bytes": 2008032,
+      "mb": 1.915,
+      "content_type": "model/gltf-binary",
+      "status": "downloaded"
+    },
+    {
+      "title": "Kidney (Detail)",
+      "description": "Detailed kidney internal anatomy.",
+      "filename": "sys_rein.glb",
+      "folder": "05_Internal_Organs_and_Systems",
+      "source_url": "https://easyanat.com/assets/systemes/sys_rein.glb",
+      "bytes": 2935392,
+      "mb": 2.799,
+      "content_type": "model/gltf-binary",
+      "status": "downloaded"
+    },
+    {
+      "title": "Respiratory System",
+      "description": "Trachea, bronchi, lungs, and pleural structures.",
+      "filename": "sys_respiratoire.glb",
+      "folder": "05_Internal_Organs_and_Systems",
+      "source_url": "https://easyanat.com/assets/systemes/sys_respiratoire.glb",
+      "bytes": 2263356,
+      "mb": 2.159,
+      "content_type": "model/gltf-binary",
+      "status": "downloaded"
+    },
+    {
+      "title": "Intestinal Wall",
+      "description": "Layered histology model of the intestinal wall.",
+      "filename": "sys_tuniques.glb",
+      "folder": "05_Internal_Organs_and_Systems",
+      "source_url": "https://easyanat.com/assets/systemes/sys_tuniques.glb",
+      "bytes": 1797704,
+      "mb": 1.714,
+      "content_type": "model/gltf-binary",
+      "status": "downloaded"
+    },
+    {
+      "title": "Urinary System",
+      "description": "Kidneys, ureters, bladder, and urethra.",
+      "filename": "sys_urinaire.glb",
+      "folder": "05_Internal_Organs_and_Systems",
+      "source_url": "https://easyanat.com/assets/systemes/sys_urinaire.glb",
+      "bytes": 221248,
+      "mb": 0.211,
+      "content_type": "model/gltf-binary",
+      "status": "downloaded"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "folder": "09_LOD_Low_Detail_Models",
+  "file_count": 3,
+  "total_mb": 20.099,
+  "items": [
+    {
+      "title": "LOD: insertions_corps",
+      "description": "Low-detail Level-of-Detail mesh corresponding to assets/insertions_corps.glb.",
+      "filename": "insertions_corps.glb",
+      "folder": "09_LOD_Low_Detail_Models",
+      "source_url": "https://easyanat.com/assets/lod/insertions_corps.glb",
+      "bytes": 2985952,
+      "mb": 2.848,
+      "content_type": "model/gltf-binary",
+      "status": "downloaded"
+    },
+    {
+      "title": "LOD: muscles_corps",
+      "description": "Low-detail Level-of-Detail mesh corresponding to assets/muscles_corps.glb.",
+      "filename": "muscles_corps.glb",
+      "folder": "09_LOD_Low_Detail_Models",
+      "source_url": "https://easyanat.com/assets/lod/muscles_corps.glb",
+      "bytes": 10024128,
+      "mb": 9.56,
+      "content_type": "model/gltf-binary",
+      "status": "downloaded"
+    },
+    {
+      "title": "LOD: squelette_v2",
+      "description": "Low-detail Level-of-Detail mesh corresponding to assets/squelette_v2.glb.",
+      "filename": "squelette_v2.glb",
+      "folder": "09_LOD_Low_Detail_Models",
+      "source_url": "https://easyanat.com/assets/lod/squelette_v2.glb",
+      "bytes": 8064660,
+      "mb": 7.691,
+      "content_type": "model/gltf-binary",
+      "status": "downloaded"
+    }
+  ]
+}

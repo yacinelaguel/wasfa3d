@@ -1,0 +1,73 @@
+{
+  "folder": "02_Muscles_and_Attachments",
+  "file_count": 6,
+  "total_mb": 17.78,
+  "items": [
+    {
+      "title": "Bassett Soft Tissue Complements",
+      "description": "Supplemental soft tissues aligned with Bassett plates.",
+      "filename": "complements_mous_bassett.glb",
+      "folder": "02_Muscles_and_Attachments",
+      "source_url": "https://easyanat.com/assets/complements_mous_bassett.glb",
+      "bytes": 148032,
+      "mb": 0.141,
+      "content_type": "model/gltf-binary",
+      "status": "downloaded"
+    },
+    {
+      "title": "Muscle Attachments (Body)",
+      "description": "Origin and insertion attachment surfaces mapped across the skeleton.",
+      "filename": "insertions_corps.glb",
+      "folder": "02_Muscles_and_Attachments",
+      "source_url": "https://easyanat.com/assets/insertions_corps.glb",
+      "bytes": 3742948,
+      "mb": 3.57,
+      "content_type": "model/gltf-binary",
+      "status": "downloaded"
+    },
+    {
+      "title": "Muscle Attachments (Lower Limb)",
+      "description": "Origin and insertion areas for lower limb muscles.",
+      "filename": "insertions_mi.glb",
+      "folder": "02_Muscles_and_Attachments",
+      "source_url": "https://easyanat.com/assets/insertions_mi.glb",
+      "bytes": 1461544,
+      "mb": 1.394,
+      "content_type": "model/gltf-binary",
+      "status": "downloaded"
+    },
+    {
+      "title": "Body Muscles",
+      "description": "Full-body skeletal musculature mesh.",
+      "filename": "muscles_corps.glb",
+      "folder": "02_Muscles_and_Attachments",
+      "source_url": "https://easyanat.com/assets/muscles_corps.glb",
+      "bytes": 10482876,
+      "mb": 9.997,
+      "content_type": "model/gltf-binary",
+      "status": "downloaded"
+    },
+    {
+      "title": "Lower Limb Muscles",
+      "description": "Detailed lower limb muscle group mesh.",
+      "filename": "muscles_mi.glb",
+      "folder": "02_Muscles_and_Attachments",
+      "source_url": "https://easyanat.com/assets/muscles_mi.glb",
+      "bytes": 753992,
+      "mb": 0.719,
+      "content_type": "model/gltf-binary",
+      "status": "downloaded"
+    },
+    {
+      "title": "Visible Human Female Lower Limb",
+      "description": "Real segmented lower limb muscles from the Visible Human Female dataset (Univ. of Denver CC BY 4.0).",
+      "filename": "vhf_membre_inf.glb",
+      "folder": "02_Muscles_and_Attachments",
+      "source_url": "https://easyanat.com/assets/vhf_membre_inf.glb",
+      "bytes": 2053960,
+      "mb": 1.959,
+      "content_type": "model/gltf-binary",
+      "status": "downloaded"
+    }
+  ]
+}

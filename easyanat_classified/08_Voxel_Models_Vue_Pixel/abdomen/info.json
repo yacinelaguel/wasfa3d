@@ -1,0 +1,29 @@
+{
+  "folder": "08_Voxel_Models_Vue_Pixel/abdomen",
+  "file_count": 2,
+  "total_mb": 4.377,
+  "items": [
+    {
+      "title": "Vue Pixel: Abdomen",
+      "description": "Interactive voxel/cube abdomen model and metadata.",
+      "filename": "abdomen-v1.bin",
+      "folder": "08_Voxel_Models_Vue_Pixel/abdomen",
+      "source_url": "https://easyanat.com/data/cubes/abdomen-v1.bin?v=8b4d4c5cae",
+      "bytes": 4567579,
+      "mb": 4.356,
+      "content_type": "local",
+      "status": "copied_from_previous_run"
+    },
+    {
+      "title": "Vue Pixel: Abdomen",
+      "description": "Interactive voxel/cube abdomen model and metadata.",
+      "filename": "abdomen-v1.json",
+      "folder": "08_Voxel_Models_Vue_Pixel/abdomen",
+      "source_url": "https://easyanat.com/data/cubes/abdomen-v1.json?v=b9276c2a1b",
+      "bytes": 22110,
+      "mb": 0.021,
+      "content_type": "local",
+      "status": "copied_from_previous_run"
+    }
+  ]
+}

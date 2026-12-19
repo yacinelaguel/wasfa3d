@@ -1,0 +1,260 @@
+{
+  "folder": "09_LOD_Low_Detail_Models/systemes",
+  "file_count": 23,
+  "total_mb": 28.551,
+  "items": [
+    {
+      "title": "LOD: sys_arteres",
+      "description": "Low-detail Level-of-Detail mesh corresponding to assets/systemes/sys_arteres.glb.",
+      "filename": "sys_arteres.glb",
+      "folder": "09_LOD_Low_Detail_Models/systemes",
+      "source_url": "https://easyanat.com/assets/lod/systemes/sys_arteres.glb",
+      "bytes": 4133208,
+      "mb": 3.942,
+      "content_type": "model/gltf-binary",
+      "status": "downloaded"
+    },
+    {
+      "title": "LOD: sys_articulations",
+      "description": "Low-detail Level-of-Detail mesh corresponding to assets/systemes/sys_articulations.glb.",
+      "filename": "sys_articulations.glb",
+      "folder": "09_LOD_Low_Detail_Models/systemes",
+      "source_url": "https://easyanat.com/assets/lod/systemes/sys_articulations.glb",
+      "bytes": 2653776,
+      "mb": 2.531,
+      "content_type": "model/gltf-binary",
+      "status": "downloaded"
+    },
+    {
+      "title": "LOD: sys_audition",
+      "description": "Low-detail Level-of-Detail mesh corresponding to assets/systemes/sys_audition.glb.",
+      "filename": "sys_audition.glb",
+      "folder": "09_LOD_Low_Detail_Models/systemes",
+      "source_url": "https://easyanat.com/assets/lod/systemes/sys_audition.glb",
+      "bytes": 1031304,
+      "mb": 0.984,
+      "content_type": "model/gltf-binary",
+      "status": "downloaded"
+    },
+    {
+      "title": "LOD: sys_caverneux",
+      "description": "Low-detail Level-of-Detail mesh corresponding to assets/systemes/sys_caverneux.glb.",
+      "filename": "sys_caverneux.glb",
+      "folder": "09_LOD_Low_Detail_Models/systemes",
+      "source_url": "https://easyanat.com/assets/lod/systemes/sys_caverneux.glb",
+      "bytes": 1561176,
+      "mb": 1.489,
+      "content_type": "model/gltf-binary",
+      "status": "downloaded"
+    },
+    {
+      "title": "LOD: sys_coeur",
+      "description": "Low-detail Level-of-Detail mesh corresponding to assets/systemes/sys_coeur.glb.",
+      "filename": "sys_coeur.glb",
+      "folder": "09_LOD_Low_Detail_Models/systemes",
+      "source_url": "https://easyanat.com/assets/lod/systemes/sys_coeur.glb",
+      "bytes": 498108,
+      "mb": 0.475,
+      "content_type": "model/gltf-binary",
+      "status": "downloaded"
+    },
+    {
+      "title": "LOD: sys_dent",
+      "description": "Low-detail Level-of-Detail mesh corresponding to assets/systemes/sys_dent.glb.",
+      "filename": "sys_dent.glb",
+      "folder": "09_LOD_Low_Detail_Models/systemes",
+      "source_url": "https://easyanat.com/assets/lod/systemes/sys_dent.glb",
+      "bytes": 607096,
+      "mb": 0.579,
+      "content_type": "model/gltf-binary",
+      "status": "downloaded"
+    },
+    {
+      "title": "LOD: sys_dermatomes",
+      "description": "Low-detail Level-of-Detail mesh corresponding to assets/systemes/sys_dermatomes.glb.",
+      "filename": "sys_dermatomes.glb",
+      "folder": "09_LOD_Low_Detail_Models/systemes",
+      "source_url": "https://easyanat.com/assets/lod/systemes/sys_dermatomes.glb",
+      "bytes": 569948,
+      "mb": 0.544,
+      "content_type": "model/gltf-binary",
+      "status": "downloaded"
+    },
+    {
+      "title": "LOD: sys_digestif",
+      "description": "Low-detail Level-of-Detail mesh corresponding to assets/systemes/sys_digestif.glb.",
+      "filename": "sys_digestif.glb",
+      "folder": "09_LOD_Low_Detail_Models/systemes",
+      "source_url": "https://easyanat.com/assets/lod/systemes/sys_digestif.glb",
+      "bytes": 2136520,
+      "mb": 2.038,
+      "content_type": "model/gltf-binary",
+      "status": "downloaded"
+    },
+    {
+      "title": "LOD: sys_encephale",
+      "description": "Low-detail Level-of-Detail mesh corresponding to assets/systemes/sys_encephale.glb.",
+      "filename": "sys_encephale.glb",
+      "folder": "09_LOD_Low_Detail_Models/systemes",
+      "source_url": "https://easyanat.com/assets/lod/systemes/sys_encephale.glb",
+      "bytes": 2057880,
+      "mb": 1.963,
+      "content_type": "model/gltf-binary",
+      "status": "downloaded"
+    },
+    {
+      "title": "LOD: sys_endocrine",
+      "description": "Low-detail Level-of-Detail mesh corresponding to assets/systemes/sys_endocrine.glb.",
+      "filename": "sys_endocrine.glb",
+      "folder": "09_LOD_Low_Detail_Models/systemes",
+      "source_url": "https://easyanat.com/assets/lod/systemes/sys_endocrine.glb",
+      "bytes": 67840,
+      "mb": 0.065,
+      "content_type": "model/gltf-binary",
+      "status": "downloaded"
+    },
+    {
+      "title": "LOD: sys_genital",
+      "description": "Low-detail Level-of-Detail mesh corresponding to assets/systemes/sys_genital.glb.",
+      "filename": "sys_genital.glb",
+      "folder": "09_LOD_Low_Detail_Models/systemes",
+      "source_url": "https://easyanat.com/assets/lod/systemes/sys_genital.glb",
+      "bytes": 108348,
+      "mb": 0.103,
+      "content_type": "model/gltf-binary",
+      "status": "downloaded"
+    },
+    {
+      "title": "LOD: sys_genital_f",
+      "description": "Low-detail Level-of-Detail mesh corresponding to assets/systemes/sys_genital_f.glb.",
+      "filename": "sys_genital_f.glb",
+      "folder": "09_LOD_Low_Detail_Models/systemes",
+      "source_url": "https://easyanat.com/assets/lod/systemes/sys_genital_f.glb",
+      "bytes": 939996,
+      "mb": 0.896,
+      "content_type": "model/gltf-binary",
+      "status": "downloaded"
+    },
+    {
+      "title": "LOD: sys_lobule",
+      "description": "Low-detail Level-of-Detail mesh corresponding to assets/systemes/sys_lobule.glb.",
+      "filename": "sys_lobule.glb",
+      "folder": "09_LOD_Low_Detail_Models/systemes",
+      "source_url": "https://easyanat.com/assets/lod/systemes/sys_lobule.glb",
+      "bytes": 1207200,
+      "mb": 1.151,
+      "content_type": "model/gltf-binary",
+      "status": "downloaded"
+    },
+    {
+      "title": "LOD: sys_lobule_pulm",
+      "description": "Low-detail Level-of-Detail mesh corresponding to assets/systemes/sys_lobule_pulm.glb.",
+      "filename": "sys_lobule_pulm.glb",
+      "folder": "09_LOD_Low_Detail_Models/systemes",
+      "source_url": "https://easyanat.com/assets/lod/systemes/sys_lobule_pulm.glb",
+      "bytes": 846656,
+      "mb": 0.807,
+      "content_type": "model/gltf-binary",
+      "status": "downloaded"
+    },
+    {
+      "title": "LOD: sys_lymphatique",
+      "description": "Low-detail Level-of-Detail mesh corresponding to assets/systemes/sys_lymphatique.glb.",
+      "filename": "sys_lymphatique.glb",
+      "folder": "09_LOD_Low_Detail_Models/systemes",
+      "source_url": "https://easyanat.com/assets/lod/systemes/sys_lymphatique.glb",
+      "bytes": 559952,
+      "mb": 0.534,
+      "content_type": "model/gltf-binary",
+      "status": "downloaded"
+    },
+    {
+      "title": "LOD: sys_nerfs",
+      "description": "Low-detail Level-of-Detail mesh corresponding to assets/systemes/sys_nerfs.glb.",
+      "filename": "sys_nerfs.glb",
+      "folder": "09_LOD_Low_Detail_Models/systemes",
+      "source_url": "https://easyanat.com/assets/lod/systemes/sys_nerfs.glb",
+      "bytes": 2416420,
+      "mb": 2.304,
+      "content_type": "model/gltf-binary",
+      "status": "downloaded"
+    },
+    {
+      "title": "LOD: sys_rein",
+      "description": "Low-detail Level-of-Detail mesh corresponding to assets/systemes/sys_rein.glb.",
+      "filename": "sys_rein.glb",
+      "folder": "09_LOD_Low_Detail_Models/systemes",
+      "source_url": "https://easyanat.com/assets/lod/systemes/sys_rein.glb",
+      "bytes": 1284012,
+      "mb": 1.225,
+      "content_type": "model/gltf-binary",
+      "status": "downloaded"
+    },
+    {
+      "title": "LOD: sys_respiratoire",
+      "description": "Low-detail Level-of-Detail mesh corresponding to assets/systemes/sys_respiratoire.glb.",
+      "filename": "sys_respiratoire.glb",
+      "folder": "09_LOD_Low_Detail_Models/systemes",
+      "source_url": "https://easyanat.com/assets/lod/systemes/sys_respiratoire.glb",
+      "bytes": 1966228,
+      "mb": 1.875,
+      "content_type": "model/gltf-binary",
+      "status": "downloaded"
+    },
+    {
+      "title": "LOD: sys_sens",
+      "description": "Low-detail Level-of-Detail mesh corresponding to assets/systemes/sys_sens.glb.",
+      "filename": "sys_sens.glb",
+      "folder": "09_LOD_Low_Detail_Models/systemes",
+      "source_url": "https://easyanat.com/assets/lod/systemes/sys_sens.glb",
+      "bytes": 574768,
+      "mb": 0.548,
+      "content_type": "model/gltf-binary",
+      "status": "downloaded"
+    },
+    {
+      "title": "LOD: sys_territoires",
+      "description": "Low-detail Level-of-Detail mesh corresponding to assets/systemes/sys_territoires.glb.",
+      "filename": "sys_territoires.glb",
+      "folder": "09_LOD_Low_Detail_Models/systemes",
+      "source_url": "https://easyanat.com/assets/lod/systemes/sys_territoires.glb",
+      "bytes": 600196,
+      "mb": 0.572,
+      "content_type": "model/gltf-binary",
+      "status": "downloaded"
+    },
+    {
+      "title": "LOD: sys_tuniques",
+      "description": "Low-detail Level-of-Detail mesh corresponding to assets/systemes/sys_tuniques.glb.",
+      "filename": "sys_tuniques.glb",
+      "folder": "09_LOD_Low_Detail_Models/systemes",
+      "source_url": "https://easyanat.com/assets/lod/systemes/sys_tuniques.glb",
+      "bytes": 999860,
+      "mb": 0.954,
+      "content_type": "model/gltf-binary",
+      "status": "downloaded"
+    },
+    {
+      "title": "LOD: sys_urinaire",
+      "description": "Low-detail Level-of-Detail mesh corresponding to assets/systemes/sys_urinaire.glb.",
+      "filename": "sys_urinaire.glb",
+      "folder": "09_LOD_Low_Detail_Models/systemes",
+      "source_url": "https://easyanat.com/assets/lod/systemes/sys_urinaire.glb",
+      "bytes": 219880,
+      "mb": 0.21,
+      "content_type": "model/gltf-binary",
+      "status": "downloaded"
+    },
+    {
+      "title": "LOD: sys_veines",
+      "description": "Low-detail Level-of-Detail mesh corresponding to assets/systemes/sys_veines.glb.",
+      "filename": "sys_veines.glb",
+      "folder": "09_LOD_Low_Detail_Models/systemes",
+      "source_url": "https://easyanat.com/assets/lod/systemes/sys_veines.glb",
+      "bytes": 2896080,
+      "mb": 2.762,
+      "content_type": "model/gltf-binary",
+      "status": "downloaded"
+    }
+  ]
+}

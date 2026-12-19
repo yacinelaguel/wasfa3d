@@ -1,0 +1,3120 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wasfa 3D · Atlas d'anatomie 3D</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #f3f7fc;
+      --bg-grad: radial-gradient(circle at 52% 44%, #ffffff 0%, #edf4fc 54%, #d9e7f6 100%);
+      --panel: rgba(255, 255, 255, 0.78);
+      --panel-strong: rgba(255, 255, 255, 0.90);
+      --panel-solid: #ffffff;
+      --panel-hover: rgba(34, 78, 138, 0.07);
+      --border: rgba(34, 78, 138, 0.13);
+      --border-strong: rgba(37, 99, 179, 0.42);
+      --border-spec: rgba(255, 255, 255, 0.85);
+      --text: #152233;
+      --muted: #5c6f86;
+      --cream: #1c4e89;
+      --cream-text: #ffffff;
+      --gold: #2563b3;
+      --gold-soft: rgba(37, 99, 179, 0.12);
+      --muscle-dot: #d6362e;
+      --bone-dot: #d9c08a;
+      --nerve-dot: #d9a716;
+      --artery-dot: #d92626;
+      --vein-dot: #2563b3;
+      --lig-dot: #5da6d6;
+      --blur: blur(22px) saturate(155%);
+      --shadow: 0 14px 36px rgba(24, 54, 96, 0.12), inset 0 1px 0 rgba(255, 255, 255, 0.85);
+      --ease-spring: cubic-bezier(0.22, 1, 0.36, 1);
+      --font: 'Montserrat', 'Segoe UI', system-ui, -apple-system, sans-serif;
+    }
+    body.dark {
+      --bg: #121417;
+      --bg-grad: radial-gradient(circle at 52% 46%, #24282e 0%, #16181c 56%, #0d0f12 100%);
+      --panel: rgba(24, 26, 30, 0.72);
+      --panel-strong: rgba(22, 24, 28, 0.86);
+      --panel-solid: #1b1e22;
+      --panel-hover: rgba(255, 255, 255, 0.08);
+      --border: rgba(255, 255, 255, 0.10);
+      --border-strong: rgba(232, 220, 192, 0.44);
+      --border-spec: rgba(255, 255, 255, 0.15);
+      --text: #f5f3ee;
+      --muted: #9e9b93;
+      --cream: #ebe3d2;
+      --cream-text: #15171a;
+      --gold: #e8cd72;
+      --gold-soft: rgba(232, 205, 114, 0.16);
+      --shadow: 0 18px 44px rgba(0, 0, 0, 0.52), inset 0 1px 0 rgba(255, 255, 255, 0.07);
+    }
+    * { box-sizing: border-box; font-family: var(--font); }
+    html, body { margin: 0; height: 100%; overflow: hidden; background: var(--bg); color: var(--text); }
+    #app { position: relative; width: 100vw; height: 100vh; background: var(--bg-grad); transition: background 0.4s var(--ease-spring); }
+    #canvasHost { position: absolute; inset: 0; }
+
+    /* Callout Leader-Line Layer */
+    #calloutSvg { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 11; }
+    #calloutLabels { position: absolute; inset: 0; pointer-events: none; z-index: 12; }
+    .callout-pill {
+      position: absolute; pointer-events: auto; cursor: pointer;
+      background: #1a1c1f; color: #ffffff;
+      border: 1px solid rgba(232, 205, 114, 0.65); border-radius: 9px;
+      padding: 6px 12px; font-size: 11.5px; font-weight: 600; white-space: nowrap;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.55);
+      transform: translateY(-50%); opacity: 1 !important; visibility: visible !important;
+      line-height: 1.2;
+    }
+    .callout-pill:hover, .callout-pill.selected { border-color: var(--gold); background: #2d3033; }
+    body.light .callout-pill { background: rgba(255,254,250,0.95); color: #1a1c1e; border-color: rgba(24,26,28,0.16); }
+
+    /* Top Header */
+    #topbar {
+      position: absolute; top: 12px; left: 16px; right: 16px;
+      display: flex; align-items: center; justify-content: space-between; gap: 10px;
+      z-index: 25; pointer-events: none;
+    }
+    .top-left, .top-right { display: flex; align-items: center; gap: 9px; pointer-events: auto; }
+    .brand { display: flex; align-items: center; gap: 7px; font-size: 14.5px; font-weight: 700; letter-spacing: -0.02em; }
+    #searchWrap { position: relative; }
+    #searchInput {
+      width: 240px; padding: 8px 40px 8px 13px;
+      background: var(--panel); border: 1px solid var(--border); border-radius: 12px;
+      color: var(--text); font-size: 12px; font-weight: 500; outline: none;
+      backdrop-filter: blur(12px); transition: border-color 0.2s, width 0.25s var(--ease-spring);
+    }
+    #searchInput:focus { border-color: var(--border-strong); width: 270px; }
+    .kbd-hint {
+      position: absolute; right: 8px; top: 50%; transform: translateY(-50%);
+      font-size: 9.5px; font-weight: 600; color: var(--muted);
+      border: 1px solid var(--border); border-radius: 5px; padding: 2px 5px; pointer-events: none;
+    }
+    #searchResults {
+      position: absolute; top: 42px; left: 0; width: 340px; max-height: 360px; overflow-y: auto;
+      background: var(--panel-solid); border: 1px solid var(--border); border-radius: 12px;
+      box-shadow: var(--shadow); display: none; z-index: 40; padding: 6px;
+      animation: slideDown 0.2s var(--ease-spring);
+    }
+    @keyframes slideDown {
+      from { opacity: 0; transform: translateY(-8px) scale(0.98); }
+      to   { opacity: 1; transform: translateY(0) scale(1); }
+    }
+    .sr-item { padding: 8px 10px; border-radius: 8px; cursor: pointer; transition: background 0.14s, transform 0.14s; }
+    .sr-item:hover { background: var(--panel-hover); transform: translateX(3px); }
+    .sr-name { font-size: 12px; font-weight: 600; }
+    .sr-sub { font-size: 10px; color: var(--muted); margin-top: 2px; }
+
+    .seg-group {
+      display: flex; align-items: center;
+      background: var(--panel); border: 1px solid var(--border);
+      border-radius: 12px; padding: 3px; backdrop-filter: blur(12px);
+    }
+    .seg-btn {
+      background: transparent; border: none; color: var(--muted);
+      padding: 6px 13px; border-radius: 9px; font-size: 11.5px; font-weight: 600;
+      cursor: pointer; transition: background 0.2s var(--ease-spring), color 0.2s, transform 0.14s;
+    }
+    .seg-btn:hover { color: var(--text); }
+    .seg-btn:active { transform: scale(0.96); }
+    .seg-btn.active { background: var(--cream); color: var(--cream-text); }
+
+    .icon-btn {
+      width: 34px; height: 34px; border-radius: 10px;
+      background: var(--panel); border: 1px solid var(--border);
+      color: var(--text); font-size: 14px; cursor: pointer;
+      display: inline-flex; align-items: center; justify-content: center;
+      backdrop-filter: blur(12px); transition: all 0.2s var(--ease-spring);
+    }
+    .icon-btn:hover { background: var(--panel-hover); border-color: var(--border-strong); transform: translateY(-1px); }
+
+    /* Contextual Top Layer Pill Strip */
+    #contextWrap {
+      position: absolute; top: 62px; left: 288px; right: 16px;
+      display: flex; flex-direction: column; align-items: center; gap: 8px;
+      pointer-events: none; z-index: 20;
+    }
+    #layerStrip {
+      pointer-events: auto;
+      display: flex; align-items: center; gap: 6px; flex-wrap: wrap; justify-content: center;
+      background: var(--panel); border: 1px solid var(--border);
+      border-radius: 16px; padding: 6px 10px;
+      backdrop-filter: blur(14px); box-shadow: var(--shadow);
+      max-width: 100%;
+    }
+    .strip-meta {
+      padding: 0 9px 0 4px; border-right: 1px solid var(--border); margin-right: 2px;
+      display: flex; flex-direction: column; line-height: 1.15;
+    }
+    .strip-meta .sm-top { font-size: 9px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }
+    .strip-meta .sm-name { font-size: 11.5px; font-weight: 700; color: var(--text); }
+
+    .chip {
+      display: inline-flex; align-items: center; gap: 6px;
+      background: rgba(255, 255, 255, 0.04); border: 1px solid var(--border);
+      color: var(--muted); border-radius: 99px; padding: 5px 11px;
+      font-size: 11.5px; font-weight: 600; cursor: pointer;
+      transition: all 0.22s var(--ease-spring);
+    }
+    .chip:hover { background: var(--panel-hover); color: var(--text); transform: translateY(-1px); }
+    .chip:active { transform: scale(0.95); }
+    .chip.active { background: rgba(232, 205, 114, 0.16); border-color: rgba(232, 205, 114, 0.48); color: var(--text); }
+    .chip.active.muscle { background: rgba(214, 54, 46, 0.30); border-color: rgba(230, 82, 74, 0.62); }
+    .chip.active.artery { background: rgba(224, 50, 50, 0.28); border-color: rgba(235, 84, 84, 0.58); }
+    .chip.active.vein { background: rgba(46, 118, 214, 0.28); border-color: rgba(74, 144, 232, 0.58); }
+    .chip.active.nerve { background: rgba(240, 196, 48, 0.22); border-color: rgba(240, 196, 48, 0.58); }
+    .chip-dot { width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0; }
+    .chip-count { font-size: 10px; opacity: 0.72; font-weight: 500; }
+
+    #subBar {
+      pointer-events: auto;
+      display: inline-flex; align-items: center; gap: 4px;
+      background: var(--panel); border: 1px solid var(--border);
+      border-radius: 12px; padding: 4px; backdrop-filter: blur(12px); box-shadow: var(--shadow);
+    }
+    .sub-btn {
+      background: transparent; border: none; color: var(--text);
+      padding: 5px 11px; border-radius: 8px; font-size: 11px; font-weight: 600;
+      cursor: pointer; transition: all 0.2s var(--ease-spring);
+    }
+    .sub-btn:hover { background: var(--panel-hover); }
+    .sub-btn:active { transform: scale(0.95); }
+    .sub-btn.active { background: var(--cream); color: var(--cream-text); }
+    .sub-btn.gold-active { background: var(--gold-soft); color: var(--gold); border: 1px solid rgba(232,205,114,0.42); }
+
+    /* LEFT PANEL — EXACT TWO-LEVEL PILL CHIP TREE FROM USER SCREENSHOT! */
+    #sidebar {
+      position: absolute; top: 62px; left: 16px; width: 256px; max-height: calc(100vh - 96px);
+      background: var(--panel); border: 1px solid var(--border); border-radius: 18px;
+      backdrop-filter: blur(16px); box-shadow: var(--shadow);
+      display: flex; flex-direction: column; overflow: hidden; z-index: 22;
+      transition: transform 0.32s var(--ease-spring), opacity 0.25s ease;
+    }
+    #sidebar.closed { transform: translateX(-280px); opacity: 0; pointer-events: none; }
+    .sb-head {
+      padding: 13px 14px 8px;
+      display: flex; align-items: center; justify-content: space-between;
+    }
+    .sb-step-label {
+      font-size: 9.5px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.09em; color: var(--muted);
+    }
+    .sb-collapse-btn {
+      width: 24px; height: 24px; border-radius: 7px; background: rgba(255,255,255,0.05);
+      border: 1px solid var(--border); color: var(--muted); cursor: pointer;
+      display: inline-flex; align-items: center; justify-content: center; font-size: 11px;
+      transition: all 0.2s var(--ease-spring);
+    }
+    .sb-collapse-btn:hover { background: var(--panel-hover); color: var(--text); }
+
+    /* Step 1: Compact wrapped system pills */
+    .sys-grid {
+      display: flex; flex-wrap: wrap; gap: 6px; padding: 0 12px 12px;
+    }
+    .sys-pill {
+      display: inline-flex; align-items: center; gap: 5px;
+      padding: 6px 11px; border-radius: 10px;
+      background: rgba(255,255,255,0.04); border: 1px solid var(--border);
+      color: var(--text); font-size: 11.5px; font-weight: 600;
+      cursor: pointer; transition: all 0.22s var(--ease-spring);
+    }
+    body.light .sys-pill { background: rgba(0,0,0,0.035); }
+    .sys-pill:hover { background: var(--panel-hover); transform: translateY(-1px); border-color: var(--border-strong); }
+    .sys-pill:active { transform: scale(0.95); }
+    .sys-pill.active {
+      background: var(--cream); color: var(--cream-text); border-color: var(--cream);
+      box-shadow: 0 4px 12px rgba(0,0,0,0.22);
+    }
+    .sys-pill .chev {
+      font-size: 9px; opacity: 0.7; display: inline-block;
+      transition: transform 0.26s var(--ease-spring);
+    }
+    .sys-pill.active .chev { transform: rotate(180deg); opacity: 0.9; }
+
+    /* Step 2: Animated vertical gold tree branch! */
+    .tree-wrap {
+      overflow: hidden;
+      max-height: 0; opacity: 0; transform: translateY(-6px);
+      transition: max-height 0.38s var(--ease-spring), opacity 0.28s ease, transform 0.32s var(--ease-spring);
+    }
+    .tree-wrap.open { max-height: 360px; opacity: 1; transform: translateY(0); }
+    .tree-inner {
+      margin: 0 12px 12px 18px;
+      padding-left: 12px;
+      border-left: 1.5px solid rgba(232, 205, 114, 0.38);
+      display: flex; flex-direction: column; gap: 6px;
+      overflow-y: auto; max-height: 320px;
+    }
+    .tree-head {
+      font-size: 9.5px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em;
+      color: var(--gold); margin-bottom: 2px;
+    }
+    @keyframes itemSlide {
+      from { opacity: 0; transform: translateX(-8px); }
+      to   { opacity: 1; transform: translateX(0); }
+    }
+    .tree-btn {
+      display: flex; align-items: center; justify-content: space-between; gap: 6px;
+      width: 100%; text-align: left; padding: 7px 10px; border-radius: 9px;
+      background: rgba(255,255,255,0.04); border: 1px solid var(--border);
+      color: var(--text); font-size: 11.5px; font-weight: 500; cursor: pointer;
+      animation: itemSlide 0.28s var(--ease-spring) both;
+      transition: all 0.2s var(--ease-spring);
+    }
+    body.light .tree-btn { background: rgba(0,0,0,0.035); }
+    .tree-btn:hover { background: var(--panel-hover); transform: translateX(2px); }
+    .tree-btn.active {
+      background: rgba(232, 205, 114, 0.16); border-color: rgba(232, 205, 114, 0.52);
+      color: var(--text); font-weight: 600;
+    }
+    .tree-btn .tb-left { display: flex; align-items: center; gap: 7px; }
+    .tree-btn .dot { width: 7px; height: 7px; border-radius: 50%; flex-shrink: 0; }
+    .tree-btn .tag {
+      font-size: 8.5px; font-weight: 700; text-transform: uppercase;
+      padding: 2px 5px; border-radius: 4px; background: var(--gold-soft); color: var(--gold);
+    }
+
+    /* Male / Female mutually exclusive toggle */
+    .sex-toggle {
+      display: flex; gap: 5px; padding: 3px; background: rgba(0,0,0,0.2);
+      border: 1px solid var(--border); border-radius: 9px; margin-bottom: 4px;
+    }
+    .sex-btn {
+      flex: 1; border: none; background: transparent; color: var(--muted);
+      padding: 5px 8px; border-radius: 7px; font-size: 11px; font-weight: 600;
+      cursor: pointer; transition: all 0.22s var(--ease-spring);
+    }
+    .sex-btn.active { background: var(--cream); color: var(--cream-text); }
+
+    /* Bottom slider inside left panel (Exact screenshot gold slider!) */
+    .sb-slider-row {
+      padding: 10px 14px; border-top: 1px solid var(--border);
+      display: flex; align-items: center; gap: 9px; font-size: 11px; font-weight: 600;
+    }
+    .sb-slider-row .sl-name { color: var(--muted); width: 46px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .sb-slider-row input { flex: 1; accent-color: var(--gold); cursor: pointer; }
+    .sb-slider-row .sl-pct { width: 38px; text-align: right; color: var(--text); font-size: 11px; }
+
+    /* Collapsible Active Layers footer */
+    .sb-layers-head {
+      padding: 10px 14px; border-top: 1px solid var(--border);
+      display: flex; align-items: center; justify-content: space-between;
+      font-size: 9.5px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em;
+      color: var(--muted); cursor: pointer; transition: color 0.15s;
+    }
+    .sb-layers-head:hover { color: var(--text); }
+    .sb-layers-body {
+      max-height: 0; overflow: hidden; padding: 0 12px;
+      transition: max-height 0.34s var(--ease-spring), padding 0.25s ease;
+    }
+    .sb-layers-body.open { max-height: 220px; overflow-y: auto; padding: 4px 12px 12px; }
+    .act-row {
+      display: flex; align-items: center; gap: 7px; font-size: 11px; padding: 4px 0;
+    }
+    .act-row .dot { width: 7px; height: 7px; border-radius: 50%; flex-shrink: 0; }
+    .act-row label { flex: 1; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .act-row input { width: 74px; accent-color: var(--gold); }
+    .act-row .rm { background: none; border: none; color: var(--muted); cursor: pointer; font-size: 13px; padding: 0 3px; }
+    .act-row .rm:hover { color: #e05050; }
+
+    /* Structure Info Card — Frosted Glass Medical Accordion Study Card */
+    #infoCard {
+      position: absolute; top: 118px; right: 16px; width: 320px; max-height: calc(100vh - 172px); overflow-y: auto;
+      background: var(--panel-strong); border: 1px solid var(--border-spec); border-radius: 20px;
+      backdrop-filter: var(--blur); -webkit-backdrop-filter: var(--blur);
+      box-shadow: var(--shadow); padding: 16px 16px 14px;
+      z-index: 24; display: none; animation: slideLeft 0.3s var(--ease-spring);
+      scrollbar-width: thin; scrollbar-color: rgba(255,255,255,0.16) transparent;
+    }
+    @keyframes slideLeft {
+      from { opacity: 0; transform: translateX(18px) scale(0.97); }
+      to   { opacity: 1; transform: translateX(0) scale(1); }
+    }
+    .ic-close {
+      position: absolute; top: 10px; right: 11px; width: 26px; height: 26px; border-radius: 8px;
+      background: rgba(255,255,255,0.05); border: 1px solid var(--border); color: var(--muted);
+      font-size: 16px; cursor: pointer; display: inline-flex; align-items: center; justify-content: center;
+      transition: all 0.18s var(--ease-spring);
+    }
+    .ic-close:hover { background: var(--panel-hover); color: var(--text); }
+    .ic-tag { font-size: 9.5px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--gold); margin-bottom: 4px; padding-right: 30px; }
+    #infoCard h2 { font-size: 15px; font-weight: 700; margin: 0 0 3px; line-height: 1.28; padding-right: 28px; }
+    .ic-sub { font-size: 11px; color: var(--muted); margin-bottom: 10px; }
+    .ic-summary { font-size: 11.5px; line-height: 1.48; color: var(--text); opacity: 0.92; margin: 0 0 11px; }
+    .ic-btns { display: flex; gap: 6px; margin-bottom: 11px; }
+    .ic-btn {
+      flex: 1; padding: 6px 8px; border-radius: 9px; border: 1px solid var(--border);
+      background: rgba(255,255,255,0.05); color: var(--text); font-size: 11px; font-weight: 600; cursor: pointer;
+      transition: all 0.2s var(--ease-spring);
+    }
+    .ic-btn:hover { background: var(--panel-hover); transform: translateY(-1px); }
+    .ic-btn.primary { background: var(--cream); color: var(--cream-text); border-color: transparent; }
+
+    .ic-video-pill {
+      display: flex; align-items: center; justify-content: space-between; gap: 8px;
+      width: 100%; padding: 8px 11px; border-radius: 11px; margin-bottom: 9px;
+      background: rgba(255,255,255,0.045); border: 1px solid var(--border);
+      color: var(--text); font-size: 11px; font-weight: 600; cursor: pointer; text-decoration: none;
+      transition: all 0.2s var(--ease-spring);
+    }
+    .ic-video-pill:hover { background: var(--panel-hover); border-color: var(--border-strong); }
+    .ic-vp-left { display: flex; align-items: center; gap: 7px; }
+    .ic-play { color: var(--gold); font-size: 10px; }
+    .ic-badge {
+      font-size: 9.5px; font-weight: 700; padding: 2px 6px; border-radius: 99px;
+      background: rgba(255,255,255,0.08); color: var(--muted);
+    }
+    .ic-pearl-banner {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 8px 11px; border-radius: 11px; margin-bottom: 9px;
+      background: linear-gradient(135deg, rgba(232,205,114,0.16), rgba(232,205,114,0.05));
+      border: 1px solid rgba(232,205,114,0.34); color: var(--gold);
+      font-size: 10px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase;
+    }
+
+    .ic-acc {
+      border: 1px solid var(--border); border-radius: 12px; margin-bottom: 7px;
+      background: rgba(255,255,255,0.025); overflow: hidden;
+      transition: border-color 0.2s var(--ease-spring), background 0.2s ease;
+    }
+    .ic-acc.open { border-color: rgba(232,205,114,0.32); background: rgba(255,255,255,0.045); }
+    .ic-acc-head {
+      width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 8px;
+      padding: 9px 11px; background: transparent; border: none; color: var(--text);
+      font-size: 11.5px; font-weight: 600; cursor: pointer; text-align: left;
+    }
+    .ic-acc-head:hover { background: rgba(255,255,255,0.03); }
+    .ic-acc-left { display: flex; align-items: center; gap: 7px; }
+    .ic-chev { font-size: 10px; color: var(--muted); transition: transform 0.24s var(--ease-spring); display: inline-block; }
+    .ic-acc.open .ic-chev { transform: rotate(90deg); color: var(--gold); }
+    .ic-acc-meta { font-size: 9.5px; font-weight: 600; color: var(--gold); opacity: 0.9; white-space: nowrap; }
+    .ic-acc-body {
+      max-height: 0; overflow: hidden; padding: 0 12px;
+      font-size: 11.2px; line-height: 1.5; color: var(--text); opacity: 0.9;
+      transition: max-height 0.34s var(--ease-spring), padding 0.24s ease;
+    }
+    .ic-acc.open .ic-acc-body { max-height: 460px; overflow-y: auto; padding: 0 12px 11px; }
+    .ic-acc-body ul { margin: 2px 0 0; padding-left: 16px; }
+    .ic-acc-body li { margin-bottom: 4px; }
+    .ic-yt-item {
+      display: flex; align-items: center; justify-content: space-between; gap: 8px;
+      padding: 7px 9px; border-radius: 9px; margin-top: 6px;
+      background: rgba(0,0,0,0.22); border: 1px solid var(--border);
+      color: var(--text); text-decoration: none; font-size: 10.5px; font-weight: 500;
+      transition: all 0.18s var(--ease-spring);
+    }
+    .ic-yt-item:hover { border-color: var(--gold); background: rgba(232,205,114,0.09); }
+    .ic-row { border-top: 1px solid var(--border); padding-top: 7px; margin-top: 7px; font-size: 11.5px; line-height: 1.45; }
+    .ic-row b { display: block; font-size: 9.5px; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); margin-bottom: 2px; }
+
+    /* Shortcut (Raccourcis) Grid inside Left Panel */
+    .sc-head {
+      font-size: 9px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.09em;
+      color: var(--muted); margin: 8px 0 3px;
+    }
+    .sc-grid { display: flex; flex-wrap: wrap; gap: 5px; margin-bottom: 6px; }
+    .sc-pill {
+      padding: 4px 9px; border-radius: 8px;
+      background: rgba(232,205,114,0.08); border: 1px solid rgba(232,205,114,0.26);
+      color: var(--cream); font-size: 10.2px; font-weight: 600; cursor: pointer;
+      transition: all 0.2s var(--ease-spring);
+    }
+    body.light .sc-pill { color: #5c460c; }
+    .sc-pill:hover { background: rgba(232,205,114,0.20); transform: translateY(-1px); }
+    .sc-pill.active { background: var(--cream); color: var(--cream-text); border-color: var(--cream); }
+
+    /* Right-docked Structure List / Filter Drawer (matches Easy Anat screenshot!) */
+    .list-toggle-btn {
+      display: inline-flex; align-items: center; gap: 6px;
+      background: rgba(255,255,255,0.06); border: 1px solid var(--border);
+      color: var(--text); border-radius: 99px; padding: 5px 11px;
+      font-size: 11.5px; font-weight: 700; cursor: pointer;
+      transition: all 0.2s var(--ease-spring);
+    }
+    .list-toggle-btn:hover, .list-toggle-btn.active {
+      background: var(--gold-soft); border-color: rgba(232,205,114,0.52); color: var(--gold);
+    }
+    #listModal {
+      position: absolute; top: 118px; right: 16px; left: auto;
+      width: min(328px, calc(100vw - 32px)); max-height: calc(100vh - 172px);
+      background: var(--panel-strong); border: 1px solid var(--border-spec); border-radius: 20px;
+      backdrop-filter: var(--blur); -webkit-backdrop-filter: var(--blur);
+      box-shadow: var(--shadow);
+      display: none; flex-direction: column; overflow: hidden; z-index: 32;
+      animation: slideLeft 0.26s var(--ease-spring) forwards;
+    }
+    #listModal.open { display: flex; }
+
+    /* Level 3 Sub-branch (3 · NERFS CRÂNIENS I–XII grid) */
+    .tree-l3 {
+      margin: 2px 0 6px 4px; padding-left: 10px;
+      border-left: 1.5px solid rgba(232, 205, 114, 0.38);
+      display: flex; flex-direction: column; gap: 6px;
+      animation: itemSlide 0.26s var(--ease-spring) both;
+    }
+    .tree-l3-head {
+      font-size: 9px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em;
+      color: var(--gold); margin-top: 2px;
+    }
+    .cn-overview {
+      width: 100%; padding: 6px 8px; border-radius: 8px;
+      background: rgba(255,255,255,0.05); border: 1px solid var(--border);
+      color: var(--text); font-size: 11px; font-weight: 600; cursor: pointer;
+      transition: all 0.2s var(--ease-spring);
+    }
+    .cn-overview:hover { background: var(--panel-hover); border-color: var(--border-strong); }
+    .cn-overview.active { background: var(--gold-soft); border-color: rgba(232,205,114,0.55); color: var(--gold); }
+    .cn-grid {
+      display: grid; grid-template-columns: repeat(6, 1fr); gap: 4px;
+    }
+    .cn-btn {
+      padding: 6px 2px; border-radius: 7px;
+      background: rgba(255,255,255,0.045); border: 1px solid var(--border);
+      color: var(--text); font-size: 10.5px; font-weight: 700; cursor: pointer;
+      transition: all 0.2s var(--ease-spring); text-align: center;
+    }
+    .cn-btn:hover { background: var(--panel-hover); border-color: var(--border-strong); transform: translateY(-1px); }
+    .cn-btn.active { background: var(--cream); color: var(--cream-text); border-color: var(--cream); box-shadow: 0 3px 10px rgba(0,0,0,0.28); }
+    .cn-hint {
+      font-size: 9.8px; line-height: 1.38; color: var(--muted); text-align: center; padding: 2px 2px 4px;
+    }
+    .snp-chips { display: flex; flex-wrap: wrap; gap: 5px; margin-bottom: 4px; }
+    .snp-chip {
+      padding: 6px 10px; border-radius: 9px;
+      background: rgba(255,255,255,0.045); border: 1px solid var(--border);
+      color: var(--text); font-size: 11px; font-weight: 500; cursor: pointer;
+      transition: all 0.2s var(--ease-spring);
+    }
+    .snp-chip:hover { background: var(--panel-hover); border-color: var(--border-strong); }
+    .snp-chip.active { background: rgba(232,205,114,0.18); border-color: rgba(232,205,114,0.55); color: var(--gold); font-weight: 600; }
+    .lm-search-row { padding: 12px 12px 8px; display: flex; align-items: center; gap: 8px; }
+    #lmSearch {
+      flex: 1; padding: 9px 12px; border-radius: 12px;
+      background: rgba(255,255,255,0.06); border: 1px solid var(--border);
+      color: var(--text); font-size: 12px; font-weight: 500; outline: none;
+      transition: border-color 0.2s;
+    }
+    #lmSearch:focus { border-color: var(--border-strong); }
+    .lm-close {
+      width: 30px; height: 30px; border-radius: 9px; border: 1px solid var(--border);
+      background: rgba(255,255,255,0.04); color: var(--muted); cursor: pointer; font-size: 16px;
+      transition: all 0.18s;
+    }
+    .lm-close:hover { background: var(--panel-hover); color: var(--text); }
+    .lm-cats {
+      display: flex; align-items: center; gap: 6px; padding: 0 12px 9px;
+      overflow-x: auto; scrollbar-width: none;
+    }
+    .lm-cats::-webkit-scrollbar { display: none; }
+    .lm-cat {
+      display: inline-flex; align-items: center; gap: 5px; white-space: nowrap;
+      padding: 5px 10px; border-radius: 99px; font-size: 10.8px; font-weight: 600;
+      background: rgba(255,255,255,0.05); border: 1px solid var(--border); color: var(--muted);
+      cursor: pointer; transition: all 0.2s var(--ease-spring);
+    }
+    .lm-cat:hover { color: var(--text); background: var(--panel-hover); }
+    .lm-cat.active { background: var(--cream); color: var(--cream-text); border-color: var(--cream); }
+    .lm-scope {
+      display: flex; gap: 4px; margin: 0 12px 8px; padding: 3px;
+      background: rgba(0,0,0,0.24); border: 1px solid var(--border); border-radius: 10px;
+    }
+    .lm-scope-btn {
+      flex: 1; padding: 5px 8px; border: none; border-radius: 8px;
+      background: transparent; color: var(--muted); font-size: 10.8px; font-weight: 600;
+      cursor: pointer; transition: all 0.2s var(--ease-spring);
+    }
+    .lm-scope-btn.active { background: rgba(232,205,114,0.22); color: var(--gold); }
+    .lm-list {
+      flex: 1; overflow-y: auto; padding: 2px 8px 8px;
+      scrollbar-width: thin; scrollbar-color: rgba(255,255,255,0.16) transparent;
+    }
+    .lm-row {
+      display: flex; align-items: center; justify-content: space-between; gap: 8px;
+      padding: 8px 10px; border-radius: 10px; cursor: pointer;
+      transition: background 0.14s, transform 0.14s;
+    }
+    .lm-row:hover { background: var(--panel-hover); transform: translateX(2px); }
+    .lm-row.hidden-mesh { opacity: 0.42; }
+    .lm-row-main { min-width: 0; flex: 1; }
+    .lm-row-name { font-size: 12px; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .lm-row-sub { font-size: 9.8px; color: var(--muted); margin-top: 1px; }
+    .lm-eye {
+      background: none; border: none; color: var(--muted); cursor: pointer;
+      font-size: 13px; padding: 4px 6px; border-radius: 7px; transition: all 0.15s;
+    }
+    .lm-eye:hover { background: rgba(255,255,255,0.08); color: var(--text); }
+    .lm-foot {
+      padding: 8px 12px; border-top: 1px solid var(--border);
+      font-size: 9.6px; color: var(--muted); text-align: center;
+    }
+
+    /* Bottom tiny interaction hint */
+    #hint {
+      position: absolute; bottom: 14px; left: 50%; transform: translateX(-50%);
+      display: flex; align-items: center; gap: 14px;
+      font-size: 10.5px; color: var(--muted); z-index: 10; pointer-events: none;
+    }
+    #hint span b {
+      display: inline-block; background: var(--panel); border: 1px solid var(--border);
+      backdrop-filter: var(--blur); color: var(--text); padding: 2px 7px; border-radius: 6px; margin-right: 4px; font-weight: 600;
+    }
+    #hiddenBanner {
+      position: absolute; bottom: 14px; right: 16px; display: none; z-index: 25;
+      background: var(--panel); border: 1px solid var(--border); border-radius: 10px;
+      padding: 5px 10px; font-size: 11px; font-weight: 600; align-items: center; gap: 8px; box-shadow: var(--shadow);
+      backdrop-filter: var(--blur);
+    }
+    #status { position: absolute; bottom: 14px; left: 16px; font-size: 10.5px; color: var(--muted); font-weight: 500; z-index: 10; pointer-events: none; }
+
+    /* Hover tooltip (#survol) */
+    #survol {
+      position: fixed; pointer-events: none; z-index: 50; display: none;
+      background: var(--panel-strong); color: var(--text);
+      border: 1px solid var(--border-strong); border-radius: 10px;
+      padding: 5px 10px; font-size: 11px; font-weight: 600;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.48); backdrop-filter: var(--blur);
+      transform: translate(14px, 14px); max-width: 280px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+    }
+    #survol .sv-sub { display: block; font-size: 9.5px; font-weight: 500; color: var(--muted); margin-top: 1px; }
+
+    /* Mode Disséquer bar */
+    #dissectBar {
+      position: absolute; bottom: 48px; left: 50%; transform: translateX(-50%);
+      display: none; align-items: center; gap: 8px; z-index: 26;
+      background: var(--panel-strong); border: 1px solid rgba(232,205,114,0.45);
+      border-radius: 12px; padding: 6px 12px; backdrop-filter: var(--blur); box-shadow: var(--shadow);
+      font-size: 11px; font-weight: 600;
+    }
+    #dissectBar.open { display: inline-flex; }
+    #dissectBar .db-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--gold); }
+    body.dissecting #canvasHost canvas { cursor: crosshair; }
+
+    /* Mode Vue coupe (3D Slicing Planes) panel */
+    #clipPanel {
+      position: absolute; bottom: 52px; right: 16px; width: 268px;
+      display: none; flex-direction: column; gap: 9px; z-index: 26;
+      background: var(--panel-strong); border: 1px solid var(--border-spec);
+      border-radius: 16px; padding: 12px 13px; backdrop-filter: var(--blur); box-shadow: var(--shadow);
+      animation: slideLeft 0.25s var(--ease-spring);
+    }
+    #clipPanel.open { display: flex; }
+    .cp-head { display: flex; align-items: center; justify-content: space-between; font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--gold); }
+    .cp-axes { display: flex; gap: 4px; background: rgba(0,0,0,0.22); padding: 3px; border-radius: 9px; border: 1px solid var(--border); }
+    .cp-axis { flex: 1; background: transparent; border: none; color: var(--muted); font-size: 10.5px; font-weight: 600; padding: 5px 6px; border-radius: 7px; cursor: pointer; transition: all 0.2s var(--ease-spring); }
+    .cp-axis:hover { color: var(--text); }
+    .cp-axis.active { background: var(--cream); color: var(--cream-text); }
+    .cp-slider-row { display: flex; align-items: center; gap: 8px; font-size: 10.5px; color: var(--muted); }
+    .cp-slider-row input { flex: 1; accent-color: var(--gold); cursor: pointer; }
+    .cp-actions { display: flex; gap: 6px; }
+    .cp-hint { font-size: 9.5px; color: var(--muted); text-align: center; }
+    .ic-memo {
+      padding: 8px 11px; border-radius: 11px; margin-bottom: 8px; margin-top: 4px;
+      background: rgba(232,205,114,0.10); border: 1px solid rgba(232,205,114,0.30);
+      font-size: 11px; line-height: 1.48; color: var(--text);
+    }
+    .ic-memo b { color: var(--gold); }
+    .sub-btn.tool-active { background: rgba(232,205,114,0.22); color: var(--gold); border: 1px solid rgba(232,205,114,0.52); }
+
+    /* Readability scale boost (Wasfa 3D · Montserrat) */
+    .brand { font-size: 16.5px; }
+    #searchInput { font-size: 13.5px; }
+    .kbd-hint { font-size: 10.5px; }
+    .sr-name { font-size: 13.5px; }
+    .sr-sub { font-size: 11.5px; }
+    .seg-btn { font-size: 13px; padding: 6.5px 14px; }
+    .strip-meta .sm-top { font-size: 10.5px; }
+    .strip-meta .sm-name { font-size: 13px; }
+    .chip { font-size: 13px; }
+    .chip-count { font-size: 11.5px; }
+    .sub-btn { font-size: 12.5px; padding: 6px 12px; }
+    .callout-pill { font-size: 13px; padding: 7px 13px; }
+
+    .sb-head, .tree-label, .sb-active-head { font-size: 11px; }
+    .sys-pill { font-size: 13px; }
+    .tree-item { font-size: 13px; }
+    .tree-badge { font-size: 10px; }
+    .sc-chip { font-size: 12.5px; }
+    .sb-slider-row, .sb-slider-row .sl-pct, .act-row { font-size: 12.5px; }
+
+    #infoCard { width: 326px; }
+    .ic-tag { font-size: 11px; }
+    #infoCard h2 { font-size: 17px; }
+    .ic-sub { font-size: 12.5px; }
+    .ic-summary { font-size: 13.5px; line-height: 1.56; }
+    .ic-btn, .ic-video-pill { font-size: 12.5px; }
+    .ic-pearl-banner { font-size: 11.5px; }
+    .ic-acc-head { font-size: 13px; }
+    .ic-acc-body { font-size: 13px; line-height: 1.56; }
+    .ic-acc-meta { font-size: 11px; }
+    .ic-row { font-size: 13px; line-height: 1.52; }
+    .ic-row b { font-size: 11px; }
+    .ic-memo { font-size: 12.5px; line-height: 1.55; }
+    .ic-extrait { font-size: 12px; }
+    .lm-head, .lm-cat, .lm-item { font-size: 12.5px; }
+    #survol { font-size: 13px; }
+    #survol .sv-sub { font-size: 11.5px; }
+    .hint-bar, #hiddenBanner, #dissectBar { font-size: 12.5px; }
+    .cp-axis { font-size: 12px; }
+    #btnKbdHelp { cursor: pointer; }
+    #btnKbdHelp:hover b { background: var(--gold); color: #fff; }
+    #kbdModal {
+      position: fixed; inset: 0; z-index: 60;
+      display: none; align-items: center; justify-content: center;
+      background: rgba(15, 23, 42, 0.28);
+      backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+    }
+    #kbdModal.open { display: flex; }
+    .kbd-card {
+      width: min(680px, 92vw); max-height: 84vh; overflow-y: auto;
+      background: var(--glass); border: 1px solid var(--border);
+      border-radius: 18px; padding: 20px 22px;
+      box-shadow: 0 24px 60px rgba(15, 35, 65, 0.22);
+      color: var(--text); font-family: 'Montserrat', sans-serif;
+    }
+    .kbd-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 14px; }
+    .kbd-title { font-size: 16px; font-weight: 700; letter-spacing: 0.01em; }
+    .kbd-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px 22px; }
+    .kbd-sec h4 { margin: 0 0 8px; font-size: 11px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--gold); }
+    .kbd-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 5px 0; border-bottom: 1px solid var(--border); font-size: 12.5px; }
+    .kbd-row:last-child { border-bottom: 0; }
+    .kbd-keys { display: flex; gap: 4px; flex-shrink: 0; }
+    .kbd-keys kbd {
+      display: inline-block; min-width: 24px; text-align: center;
+      padding: 2px 7px; border-radius: 6px;
+      font-family: 'Montserrat', sans-serif; font-size: 11px; font-weight: 600;
+      background: rgba(37, 99, 179, 0.1); border: 1px solid var(--border); color: var(--text);
+    }
+    body.dark .kbd-keys kbd { background: rgba(255, 255, 255, 0.08); }
+    #kbdToast {
+      position: fixed; bottom: 56px; left: 50%; transform: translateX(-50%) translateY(8px);
+      z-index: 55; pointer-events: none; opacity: 0; transition: opacity 0.18s ease, transform 0.18s ease;
+      padding: 7px 14px; border-radius: 999px;
+      background: var(--glass); border: 1px solid var(--border); color: var(--text);
+      font-family: 'Montserrat', sans-serif; font-size: 12px; font-weight: 600;
+      box-shadow: 0 8px 24px rgba(15, 35, 65, 0.16);
+      backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+    }
+    #kbdToast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+    /* Language Switcher (FR / AR / EN) & Arabic RTL Support */
+    #langSwitch {
+      display: inline-flex; align-items: center; gap: 2px;
+      background: var(--panel-strong); border: 1px solid var(--border);
+      border-radius: 10px; padding: 2px; backdrop-filter: var(--blur);
+      box-shadow: 0 2px 8px rgba(24,54,96,0.06);
+    }
+    .lang-btn {
+      border: none; background: transparent; color: var(--muted);
+      font-family: 'Montserrat', sans-serif; font-size: 11px; font-weight: 700;
+      letter-spacing: 0.04em; padding: 5px 8px; border-radius: 7px; cursor: pointer;
+      transition: all 0.18s var(--ease-spring);
+    }
+    .lang-btn:hover { color: var(--text); background: var(--panel-hover); }
+    .lang-btn.active { background: var(--cream); color: var(--cream-text); }
+
+    body.lang-ar {
+      --font: 'Cairo', 'Noto Sans Arabic', 'Montserrat', 'Segoe UI', Tahoma, sans-serif;
+    }
+    body.lang-ar #canvasHost,
+    body.lang-ar #calloutSvg,
+    body.lang-ar #calloutLabels { direction: ltr; }
+    body.lang-ar #searchWrap,
+    body.lang-ar #searchResults,
+    body.lang-ar #sidebar,
+    body.lang-ar #infoCard,
+    body.lang-ar #survol,
+    body.lang-ar #listModal,
+    body.lang-ar #clipPanel,
+    body.lang-ar #dissectBar,
+    body.lang-ar #kbdModal { direction: rtl; text-align: right; }
+    body.lang-ar .ic-close { right: auto; left: 12px; }
+    body.lang-ar .ic-acc-head { text-align: right; }
+    body.lang-ar #searchInput { padding-left: 52px; padding-right: 14px; }
+    body.lang-ar .kbd-hint { right: auto; left: 10px; }
+    body.lang-ar .callout-pill { font-family: 'Cairo', 'Noto Sans Arabic', 'Montserrat', sans-serif; direction: rtl; }
+    body.lang-ar #topbar,
+    body.lang-ar #contextWrap { direction: ltr; }
+    body.lang-ar .seg-btn,
+    body.lang-ar .chip,
+    body.lang-ar .sub-btn,
+    body.lang-ar .strip-meta { font-family: 'Cairo', 'Noto Sans Arabic', 'Montserrat', sans-serif; }
+  </style>
+
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "./lib/three.module.js",
+        "three/addons/controls/": "./lib/",
+        "three/addons/loaders/": "./lib/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <div id="app">
+    <div id="canvasHost"></div>
+    <svg id="calloutSvg"></svg>
+    <div id="calloutLabels"></div>
+
+    <div id="topbar">
+      <div class="top-left">
+        <div class="brand" style="font-family:var(--font);font-weight:700;letter-spacing:-0.02em;">Wasfa 3D</div>
+        <div id="searchWrap">
+          <input id="searchInput" type="text" placeholder="Recherche anatomique…" autocomplete="off" />
+          <span class="kbd-hint">Ctrl K</span>
+          <div id="searchResults"></div>
+        </div>
+      </div>
+
+      <div class="seg-group">
+        <button class="seg-btn active" data-preset="skel_muscles">Vue 3D</button>
+        <button class="seg-btn" data-preset="skeleton">Os</button>
+        <button class="seg-btn" data-preset="vascular">Vasculaire</button>
+        <button class="seg-btn" data-preset="nervous">Nerveux</button>
+        <button class="seg-btn" data-preset="organs">Organes</button>
+        <button class="seg-btn" data-preset="full">Corps entier</button>
+      </div>
+
+      <div class="top-right">
+        <div id="langSwitch" role="group" aria-label="Language">
+          <button type="button" class="lang-btn active" data-lang="fr" title="Français">FR</button>
+          <button type="button" class="lang-btn" data-lang="ar" title="العربية (المصطلحات العلمية)">AR</button>
+          <button type="button" class="lang-btn" data-lang="en" title="English">EN</button>
+        </div>
+        <button class="icon-btn" id="btnDrawer" title="Afficher/masquer le panneau">☰</button>
+        <button class="icon-btn" id="btnWire" title="Filaire">#</button>
+        <button class="icon-btn" id="btnTheme" title="Clair / Sombre">☾</button>
+      </div>
+    </div>
+
+    <div id="contextWrap">
+      <div id="layerStrip">
+        <div class="strip-meta">
+          <span class="sm-top">SYSTÈMES</span>
+          <span class="sm-name" id="stripLabel">Squelette &amp; Muscles</span>
+        </div>
+        <button class="chip muscle active" data-chip="muscles_corps.glb"><span class="chip-dot" style="background:var(--muscle-dot)"></span>Muscles <span class="chip-count" id="cnt-muscles"></span></button>
+        <button class="chip active" data-chip="squelette.glb"><span class="chip-dot" style="background:var(--bone-dot)"></span>Os <span class="chip-count" id="cnt-bones"></span></button>
+        <button class="chip nerve" data-chip="sys_nerfs.glb"><span class="chip-dot" style="background:var(--nerve-dot)"></span>+ Nerfs <span class="chip-count" id="cnt-nerves"></span></button>
+        <button class="chip artery" data-chip="sys_arteres.glb"><span class="chip-dot" style="background:var(--artery-dot)"></span>+ Artères <span class="chip-count" id="cnt-arteries"></span></button>
+        <button class="chip vein" data-chip="sys_veines.glb"><span class="chip-dot" style="background:var(--vein-dot)"></span>+ Veines <span class="chip-count" id="cnt-veins"></span></button>
+        <button class="chip" data-chip="sys_articulations.glb"><span class="chip-dot" style="background:var(--lig-dot)"></span>+ Ligaments</button>
+        <button class="list-toggle-btn" id="btnListModal" title="Ouvrir la liste des structures">☰ <span id="listCount">0</span></button>
+      </div>
+      <div id="subBar">
+        <button class="sub-btn" data-view="back">Dos</button>
+        <button class="sub-btn active" data-view="front">Face</button>
+        <button class="sub-btn" data-view="left">Gauche</button>
+        <button class="sub-btn" data-view="right">Droite</button>
+        <button class="sub-btn gold-active" id="btnLabels">Étiquettes</button>
+        <button class="sub-btn" id="btnDissect" title="Mode Scalpel : cliquer pour retirer une structure">Disséquer</button>
+        <button class="sub-btn" id="btnClip" title="Plan de coupe 3D (Axiale / Coronale / Sagittale)">Vue coupe</button>
+      </div>
+    </div>
+
+    <!-- CENTRAL STRUCTURE LIST & FILTER POPOVER (Glassmorphism) -->
+    <div id="listModal" role="dialog" aria-label="Liste des structures">
+      <div class="lm-search-row">
+        <input id="lmSearch" type="text" placeholder="Chercher ou filtrer une structure…" autocomplete="off" />
+        <button class="lm-close" id="lmClose" title="Fermer">&times;</button>
+      </div>
+      <div class="lm-cats" id="lmCats"></div>
+      <div class="lm-scope">
+        <button class="lm-scope-btn active" data-scope="scene">Scène</button>
+        <button class="lm-scope-btn" data-scope="region">Région</button>
+        <button class="lm-scope-btn" data-scope="all">Corps entier</button>
+      </div>
+      <div class="lm-list" id="lmList"></div>
+      <div class="lm-foot">Clic : centrer &amp; fiche · Œil : masquer/afficher · Échap : fermer</div>
+    </div>
+
+    <!-- EXACT TWO-LEVEL PILL CHIP TREE SIDEBAR -->
+    <aside id="sidebar">
+      <div class="sb-head">
+        <span class="sb-step-label">1 · Système</span>
+        <button class="sb-collapse-btn" id="btnCollapseSide" title="Réduire">«</button>
+      </div>
+      <div class="sys-grid" id="sysGrid"></div>
+
+      <div class="tree-wrap" id="treeWrap">
+        <div class="tree-inner" id="treeInner"></div>
+      </div>
+
+      <div class="sb-slider-row">
+        <span class="sl-name" id="quickSliderName">Os</span>
+        <input id="quickSlider" type="range" min="0.05" max="1" step="0.05" value="1" />
+        <span class="sl-pct" id="quickSliderPct">100 %</span>
+      </div>
+
+      <div class="sb-layers-head" id="activeLayersHead">
+        <span>Calques actifs (<span id="activeLayersCount">0</span>)</span>
+        <span id="activeLayersArrow">›</span>
+      </div>
+      <div class="sb-layers-body" id="activeLayersBody"></div>
+    </aside>
+
+    <aside id="infoCard">
+      <button class="ic-close" id="icClose">&times;</button>
+      <div class="ic-tag" id="icTag">Anatomie</div>
+      <h2 id="icTitle">Structure</h2>
+      <div class="ic-sub" id="icSub"></div>
+      <div class="ic-btns">
+        <button class="ic-btn primary" id="icFocus">Centrer</button>
+        <button class="ic-btn" id="icIsolate">Isoler</button>
+        <button class="ic-btn" id="icHide">Masquer</button>
+      </div>
+      <div id="icBody"></div>
+    </aside>
+
+    <div id="survol"><span id="survolName"></span><span class="sv-sub" id="survolSub"></span></div>
+
+    <div id="dissectBar">
+      <span class="db-dot"></span>
+      <span>Mode Disséquer</span>
+      <span class="ic-badge" id="dissectCount">0 retirée</span>
+      <button class="sub-btn" id="btnUndoDissect">Annuler</button>
+      <button class="sub-btn active" id="btnRestoreDissect">Tout restaurer</button>
+    </div>
+
+    <div id="clipPanel">
+      <div class="cp-head">
+        <span>Vue coupe 3D</span>
+        <button class="ic-close" id="btnClipClose" style="position:static;width:22px;height:22px;font-size:13px;">&times;</button>
+      </div>
+      <div class="cp-axes">
+        <button class="cp-axis active" data-axis="axial">Axiale</button>
+        <button class="cp-axis" data-axis="coronal">Coronale</button>
+        <button class="cp-axis" data-axis="sagittal">Sagittale</button>
+      </div>
+      <div class="cp-slider-row">
+        <input id="clipSlider" type="range" min="0" max="1" step="0.005" value="0.5" />
+        <span id="clipPct" style="width:38px;text-align:right;color:var(--text);font-weight:600;">50 %</span>
+      </div>
+      <div class="cp-actions">
+        <button class="ic-btn" id="btnClipFlip">Inverser</button>
+        <button class="ic-btn" id="btnClipOff">Désactiver</button>
+      </div>
+      <div class="cp-hint">Touches ↑ / ↓ pour déplacer le plan</div>
+    </div>
+
+    <div id="status">Chargement…</div>
+    <div id="hint">
+      <span><b>glisser</b>tourner</span>
+      <span><b>flèches</b>pivoter</span>
+      <span><b>molette</b>zoomer</span>
+      <span><b>clic</b>identifier</span>
+      <span id="btnKbdHelp" title="Afficher tous les raccourcis clavier"><b>?</b>raccourcis</span>
+    </div>
+    <div id="kbdToast"></div>
+    <div id="kbdModal" aria-hidden="true">
+      <div class="kbd-card" role="dialog" aria-label="Raccourcis clavier">
+        <div class="kbd-head">
+          <div class="kbd-title">Raccourcis clavier · Wasfa 3D</div>
+          <button class="ic-close" id="btnKbdClose" style="position:static;width:28px;height:28px;font-size:16px;">&times;</button>
+        </div>
+        <div class="kbd-grid">
+          <div class="kbd-sec">
+            <h4>Caméra & navigation</h4>
+            <div class="kbd-row"><span>Pivoter (orbit)</span><span class="kbd-keys"><kbd>←</kbd><kbd>↑</kbd><kbd>↓</kbd><kbd>→</kbd></span></div>
+            <div class="kbd-row"><span>Zoom avant / arrière</span><span class="kbd-keys"><kbd>Shift</kbd><kbd>↑</kbd>/<kbd>↓</kbd></span></div>
+            <div class="kbd-row"><span>Déplacer (pan)</span><span class="kbd-keys"><kbd>Alt</kbd><kbd>Flèches</kbd></span></div>
+            <div class="kbd-row"><span>Zoom (alternatif)</span><span class="kbd-keys"><kbd>+</kbd><kbd>-</kbd></span></div>
+            <div class="kbd-row"><span>Rotation automatique</span><span class="kbd-keys"><kbd>Espace</kbd></span></div>
+            <div class="kbd-row"><span>Recentrer la sélection</span><span class="kbd-keys"><kbd>F</kbd></span></div>
+            <div class="kbd-row"><span>Réinitialiser la vue</span><span class="kbd-keys"><kbd>R</kbd></span></div>
+          </div>
+          <div class="kbd-sec">
+            <h4>Vues rapides</h4>
+            <div class="kbd-row"><span>Face</span><span class="kbd-keys"><kbd>1</kbd></span></div>
+            <div class="kbd-row"><span>Dos</span><span class="kbd-keys"><kbd>2</kbd></span></div>
+            <div class="kbd-row"><span>Gauche</span><span class="kbd-keys"><kbd>3</kbd></span></div>
+            <div class="kbd-row"><span>Droite</span><span class="kbd-keys"><kbd>4</kbd></span></div>
+            <div class="kbd-row"><span>Recherche anatomique</span><span class="kbd-keys"><kbd>Ctrl</kbd><kbd>K</kbd></span></div>
+            <div class="kbd-row"><span>Fermer / Désélectionner</span><span class="kbd-keys"><kbd>Échap</kbd></span></div>
+          </div>
+          <div class="kbd-sec">
+            <h4>Anatomie & dissection</h4>
+            <div class="kbd-row"><span>Isoler / Afficher</span><span class="kbd-keys"><kbd>I</kbd></span></div>
+            <div class="kbd-row"><span>Masquer la sélection</span><span class="kbd-keys"><kbd>H</kbd></span></div>
+            <div class="kbd-row"><span>Tout afficher</span><span class="kbd-keys"><kbd>A</kbd></span></div>
+            <div class="kbd-row"><span>Annuler masquage</span><span class="kbd-keys"><kbd>Ctrl</kbd><kbd>Z</kbd></span></div>
+            <div class="kbd-row"><span>Mode Disséquer</span><span class="kbd-keys"><kbd>D</kbd></span></div>
+          </div>
+          <div class="kbd-sec">
+            <h4>Affichage & outils</h4>
+            <div class="kbd-row"><span>Plan de coupe (↑/↓ déplace)</span><span class="kbd-keys"><kbd>C</kbd></span></div>
+            <div class="kbd-row"><span>Étiquettes</span><span class="kbd-keys"><kbd>L</kbd></span></div>
+            <div class="kbd-row"><span>Mode Filaire</span><span class="kbd-keys"><kbd>W</kbd></span></div>
+            <div class="kbd-row"><span>Thème clair / sombre</span><span class="kbd-keys"><kbd>T</kbd></span></div>
+            <div class="kbd-row"><span>Panneau latéral</span><span class="kbd-keys"><kbd>B</kbd></span></div>
+            <div class="kbd-row"><span>Aide raccourcis</span><span class="kbd-keys"><kbd>?</kbd></span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div id="hiddenBanner">
+      <span id="hiddenCount">0 masquée</span>
+      <button class="sub-btn active" id="btnRestoreAll">Tout afficher</button>
+    </div>
+  </div>
+
+  <script type="module">
+    import * as THREE from 'three';
+    import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+    import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+    import { DRACOLoader } from 'three/addons/loaders/DRACOLoader.js';
+
+    const host = document.getElementById('canvasHost');
+    const calloutSvg = document.getElementById('calloutSvg');
+    const calloutLabels = document.getElementById('calloutLabels');
+    const statusEl = document.getElementById('status');
+    const sysGrid = document.getElementById('sysGrid');
+    const treeWrap = document.getElementById('treeWrap');
+    const treeInner = document.getElementById('treeInner');
+    const quickSlider = document.getElementById('quickSlider');
+    const quickSliderName = document.getElementById('quickSliderName');
+    const quickSliderPct = document.getElementById('quickSliderPct');
+    const activeLayersBody = document.getElementById('activeLayersBody');
+    const activeLayersCount = document.getElementById('activeLayersCount');
+    const activeLayersArrow = document.getElementById('activeLayersArrow');
+    const searchInput = document.getElementById('searchInput');
+    const searchResults = document.getElementById('searchResults');
+    const infoCard = document.getElementById('infoCard');
+    const hiddenBanner = document.getElementById('hiddenBanner');
+    const hiddenCount = document.getElementById('hiddenCount');
+    const stripLabel = document.getElementById('stripLabel');
+
+    // Enlarged standalone schematics (never overlay on the human body)
+    const STANDALONE = new Set([
+      'sys_dent.glb','sys_lobule.glb','sys_lobule_pulm.glb','sys_tuniques.glb',
+      'sys_rein.glb','sys_audition.glb','sys_caverneux.glb','genou407_irm3d.glb',
+      'base.glb','orbite.glb','plexus.glb',
+    ]);
+
+    // Mutually exclusive Male / Female reproductive layers!
+    const SEX_GROUP = new Set(['sys_genital.glb', 'sys_genital_f.glb']);
+
+    const SYSTEMS = [
+      { id: 'skeleton', label: 'Squelette', match: (e) => e.folder.startsWith('01_') || e.filename === 'sys_articulations.glb' },
+      { id: 'muscles', label: 'Muscles', match: (e) => e.folder.startsWith('02_') },
+      { id: 'cardio', label: 'Cœur et vaisseaux', match: (e) => e.folder.startsWith('03_') && !e.isStandalone },
+      { id: 'cns', label: 'SNC', match: (e) => e.filename === 'sys_encephale.glb' },
+      { id: 'pns', label: 'SNP', match: (e) => ['sys_nerfs.glb','sys_dermatomes.glb','sys_sens.glb','sys_territoires.glb'].includes(e.filename) },
+      { id: 'respiratory', label: 'Respiratoire', match: (e) => e.filename === 'sys_respiratoire.glb' },
+      { id: 'digestive', label: 'Digestif', match: (e) => e.filename === 'sys_digestif.glb' },
+      { id: 'urogenital', label: 'Uro-génital', match: (e) => ['sys_urinaire.glb','sys_genital.glb','sys_genital_f.glb'].includes(e.filename) },
+      { id: 'endocrine', label: 'Endocrine', match: (e) => e.filename === 'sys_endocrine.glb' },
+      { id: 'micro', label: 'Coupes (Solo)', match: (e) => e.isStandalone },
+    ];
+
+    const scene = new THREE.Scene();
+    const camera = new THREE.PerspectiveCamera(28, window.innerWidth / window.innerHeight, 0.01, 50);
+    camera.position.set(1.6, 1.3, 6.2);
+
+    const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true, stencil: true, powerPreference: 'high-performance' });
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+    renderer.setSize(window.innerWidth, window.innerHeight);
+    renderer.outputColorSpace = THREE.SRGBColorSpace;
+    renderer.toneMapping = THREE.ACESFilmicToneMapping;
+    renderer.toneMappingExposure = 1.04;
+    renderer.shadowMap.enabled = false;
+    renderer.localClippingEnabled = true;
+    host.appendChild(renderer.domElement);
+
+    const controls = new OrbitControls(camera, renderer.domElement);
+    controls.enableDamping = true;
+    controls.dampingFactor = 0.08;
+    controls.minDistance = 0.12;
+    controls.maxDistance = 7;
+    controls.zoomToCursor = true;
+    controls.rotateSpeed = 0.7;
+    controls.autoRotateSpeed = 0.55;
+    controls.target.set(0, 0.88, 0);
+
+    // Clean 360-degree medical-atlas studio lighting (zero harsh cast shadows or dark torso slabs)
+    const keyLight = new THREE.DirectionalLight(0xfff5e6, 1.55);
+    keyLight.position.set(1.8, 3.6, 3.4);
+    keyLight.target.position.set(0, 0.85, 0);
+    keyLight.castShadow = false;
+    scene.add(keyLight, keyLight.target);
+
+    const fillLeft = new THREE.DirectionalLight(0xe4effd, 1.05);
+    fillLeft.position.set(-3.0, 1.8, 2.2);
+    scene.add(fillLeft);
+
+    const fillRight = new THREE.DirectionalLight(0xf6ede0, 0.92);
+    fillRight.position.set(3.2, 1.6, 1.4);
+    scene.add(fillRight);
+
+    const rimLight = new THREE.DirectionalLight(0xfff2dc, 0.9);
+    rimLight.position.set(-1.4, 2.6, -3.4);
+    scene.add(rimLight);
+
+    const bounceLight = new THREE.DirectionalLight(0xc8d6e8, 0.48);
+    bounceLight.position.set(0, -2.6, 2.0);
+    scene.add(bounceLight);
+
+    scene.add(new THREE.HemisphereLight(0xf8fbff, 0xb8c5d6, 1.08));
+
+    // Soft radial ground contact shadow (Easy Anat signature grounding shadow)
+    const groundShadowMat = (() => {
+      const c = document.createElement('canvas'); c.width = c.height = 256;
+      const ctx = c.getContext('2d');
+      const g = ctx.createRadialGradient(128, 128, 0, 128, 128, 128);
+      g.addColorStop(0, 'rgba(0,0,0,0.55)');
+      g.addColorStop(1, 'rgba(0,0,0,0)');
+      ctx.fillStyle = g; ctx.fillRect(0, 0, 256, 256);
+      const tex = new THREE.CanvasTexture(c);
+      return new THREE.MeshBasicMaterial({ map: tex, transparent: true, depthWrite: false, opacity: 0.4 });
+    })();
+    const groundShadowMesh = new THREE.Mesh(new THREE.PlaneGeometry(1.1, 0.8), groundShadowMat);
+    groundShadowMesh.rotation.x = -Math.PI / 2;
+    groundShadowMesh.position.y = 0.002;
+    scene.add(groundShadowMesh);
+
+    // Crisp procedural muscle fiber striation texture
+    function makeMuscleBump() {
+      const c = document.createElement('canvas'); c.width = 256; c.height = 256;
+      const ctx = c.getContext('2d');
+      ctx.fillStyle = '#808080'; ctx.fillRect(0, 0, 256, 256);
+      for (let i = 0; i < 256; i++) {
+        const v = Math.max(0, Math.min(255, Math.round(128 + Math.sin(i * 0.72) * 22 + (Math.random() - 0.5) * 18)));
+        ctx.fillStyle = `rgb(${v},${v},${v})`; ctx.fillRect(0, i, 256, 1);
+      }
+      const t = new THREE.CanvasTexture(c);
+      t.wrapS = t.wrapT = THREE.RepeatWrapping; t.repeat.set(3, 3);
+      return t;
+    }
+    const muscleBump = makeMuscleBump();
+
+    const dracoLoader = new DRACOLoader();
+    dracoLoader.setDecoderPath('./lib/draco/');
+    const gltfLoader = new GLTFLoader();
+    gltfLoader.setDRACOLoader(dracoLoader);
+
+    // Animation engines (Easy Anat easeInOutCubic camera glide & smooth WebGL fades!)
+    let camAnim = null;
+    const fadeAnims = []; // { layer, from, to, start, dur, onDone }
+    const ease = (t) => t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+
+    function animateCamera(pos, look, dur = 900) {
+      camAnim = { fromPos: camera.position.clone(), toPos: pos.clone(), fromTarget: controls.target.clone(), toTarget: look.clone(), start: performance.now(), dur };
+    }
+    function animateFade(layer, to, dur = 380, onDone = null) {
+      fadeAnims.push({ layer, from: layer.displayOpacity ?? 0, to, start: performance.now(), dur, onDone });
+      layer.opacity = to;
+    }
+
+    function hashStr(s) {
+      let h = 2166136261;
+      for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); }
+      return (h >>> 0) / 4294967295;
+    }
+    function vary(hex, name, amtL = 0.045, amtH = 0.012) {
+      const c = new THREE.Color(hex); const hsl = {}; c.getHSL(hsl);
+      const r = hashStr(name || 'a'), r2 = hashStr((name || 'a') + '_2');
+      c.setHSL((hsl.h + (r - 0.5) * amtH + 1) % 1, THREE.MathUtils.clamp(hsl.s, 0, 1), THREE.MathUtils.clamp(hsl.l + (r2 - 0.5) * amtL, 0.14, 0.94));
+      return c;
+    }
+    function cleanName(raw) {
+      let side = 'Médian / Bilatéral';
+      let s = String(raw || '').replace(/\.\d+$/, '');
+      if (/\.l$/i.test(s)) { side = 'Gauche'; s = s.replace(/\.l$/i, ''); }
+      else if (/\.r$/i.test(s)) { side = 'Droite'; s = s.replace(/\.r$/i, ''); }
+      else {
+        const glued = s.match(/(muscle|clavicle|scapulae?|humerus|femur|tibia|fibula|radius|ulna|patella|mandible|maxilla|sternum|rib|brachii|femoris|radii|ulnae|tibiae|fibulae|manus|pedis|capitis|colli|dorsi|lumborum|abdominis|thoracis|pollicis|hallucis|indicis|digiti|minimi|longus|brevis|magnus|maximus|medius|minimus|teres|pectoralis|deltoid|biceps|triceps|quadriceps|gluteus|sartorius|gracilis|soleus|gastrocnemius|psoas|iliacus|piriformis|quadratus|platysma|masseter|temporalis|buccinator|mentalis|nasalis|frontalis|occipitalis|zygomaticus|sternocleidomastoid|trapezius|latissimus|rhomboid|serratus|supraspinatus|infraspinatus|subscapularis|coracobrachialis|brachialis|brachioradialis|anconeus|popliteus|tibialis|peroneus|fibularis|artery|vein|nerve|ligament|tendon|fascia|aponeurosis|cartilage|meniscus|bursa|gland|bone|joint|capsule|disc|sinus|duct|valve|node|plexus|ganglion|tract|canal|foramen|fossa|crest|spine|tubercle|tuberosity|condyle|epicondyle|process|groove|notch|border|surface|angle|head|neck|body|shaft|root|wall|septum|membrane|sheath|retinaculum|branch|trunk|ramus)(l|r)$/i);
+        if (glued) {
+          side = glued[2].toLowerCase() === 'l' ? 'Gauche' : 'Droite';
+          s = s.slice(0, -1);
+        }
+      }
+      const name = s.replace(/_/g, ' ').trim().replace(/^\((.*)\)$/, '$1');
+      return { name: name || 'Sans nom', side };
+    }
+    function normLookupKey(s) {
+      return String(s || '')
+        .replace(/^(?:mu|os|rep|za-[a-z]{2}):\s*/i, '')
+        .replace(/[_-]+/g, ' ')
+        .replace(/\s+/g, ' ')
+        .trim()
+        .replace(/(?:\.(?:l|r|el|er)|\s*\((?:left|right|l|r|droit|droite|gauche)\))$/i, '')
+        .trim()
+        .toLowerCase();
+    }
+    function escapeHtml(s) {
+      return String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+    }
+    function fmtMd(s) {
+      return escapeHtml(s).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>');
+    }
+    function lookupInDict(dict, k) {
+      if (!dict || !k) return null;
+      const candidates = [k];
+      if (k.length > 5 && /[lr]$/.test(k)) candidates.push(k.slice(0, -1).trim());
+      for (const ck of candidates) {
+        if (dict[ck]) return dict[ck];
+      }
+      let best = null, bestLen = 0;
+      const entries = Object.entries(dict);
+      for (const ck of candidates) {
+        if (ck.length < 4) continue;
+        for (const [ek, ev] of entries) {
+          if (ek.length < 5) continue;
+          if (ck.includes(ek) || ek.includes(ck)) {
+            if (ek.length > bestLen && Math.abs(ek.length - ck.length) <= Math.max(18, ck.length * 0.45)) {
+              best = ev;
+              bestLen = ek.length;
+            }
+          }
+        }
+        if (best) return best;
+      }
+      return null;
+    }
+    function getActiveLessons(lang = currentLang) {
+      if (lang === 'ar' && lessonsAR?.fiches) return lessonsAR;
+      if (lang === 'en' && lessonsEN?.fiches) return lessonsEN;
+      return lessonsFR;
+    }
+    function lookupFiche(name, lang = currentLang) {
+      const k = normLookupKey(name);
+      const primary = getActiveLessons(lang);
+      return lookupInDict(primary?.fiches, k) || lookupInDict(lessonsFR?.fiches, k) || lookupInDict(scrapedInfos?.entries, k);
+    }
+    function getI18nEntry(name) {
+      const k = normLookupKey(name);
+      if (!k) return null;
+      const candidates = [k];
+      if (k.length > 5 && /[lr]$/.test(k)) candidates.push(k.slice(0, -1).trim());
+      for (const ck of candidates) {
+        if (nameI18n.has(ck)) return nameI18n.get(ck);
+      }
+      return null;
+    }
+    function ensureI18nEntry(nk) {
+      let e = nameI18n.get(nk);
+      if (!e) { e = { fr: '', ar: '', en: '', la: '' }; nameI18n.set(nk, e); }
+      return e;
+    }
+    function buildNameI18nIndex(enRaw, arRaw, laRaw) {
+      if (enRaw && typeof enRaw === 'object') {
+        for (const [hid, enVal] of Object.entries(enRaw)) {
+          if (typeof enVal !== 'string' || !enVal.trim() || isHashId(enVal)) continue;
+          const nk = normLookupKey(enVal);
+          if (!nk) continue;
+          const e = ensureI18nEntry(nk);
+          if (!e.en) e.en = enVal.trim();
+          const arVal = arRaw?.[hid];
+          if (typeof arVal === 'string' && arVal.trim() && !isHashId(arVal)) e.ar = arVal.trim();
+          const laVal = laRaw?.[hid];
+          if (typeof laVal === 'string' && laVal.trim() && !isHashId(laVal)) e.la = laVal.trim();
+        }
+      }
+      const mergeFiches = (dict, fieldKeys, targetProp) => {
+        if (!dict || typeof dict !== 'object') return;
+        for (const [k, val] of Object.entries(dict)) {
+          if (!val || typeof val !== 'object') continue;
+          const nk = normLookupKey(k);
+          if (!nk) continue;
+          const e = ensureI18nEntry(nk);
+          for (const fk of fieldKeys) {
+            const c = val[fk];
+            if (typeof c === 'string' && c.trim() && !isHashId(c)) {
+              if (!e[targetProp]) e[targetProp] = c.trim();
+              break;
+            }
+          }
+          if (!e.la && typeof val.la === 'string' && val.la.trim() && !isHashId(val.la)) {
+            e.la = val.la.trim();
+          }
+          if (!e.ar && typeof val.nom_ar === 'string' && val.nom_ar.trim() && !isHashId(val.nom_ar)) {
+            e.ar = val.nom_ar.trim();
+          }
+        }
+      };
+      mergeFiches(lessonsFR?.fiches, ['nom_fr', 'fr', 'nom', 'name'], 'fr');
+      mergeFiches(scrapedInfos?.entries, ['nom_fr', 'fr', 'nom', 'name'], 'fr');
+      mergeFiches(lessonsAR?.fiches, ['nom_ar', 'ar', 'nom', 'name'], 'ar');
+      mergeFiches(lessonsEN?.fiches, ['nom_en', 'en', 'nom', 'name'], 'en');
+      if (lessonsAR?.noms && typeof lessonsAR.noms === 'object') {
+        for (const [nk, arVal] of Object.entries(lessonsAR.noms)) {
+          if (typeof arVal === 'string' && arVal.trim() && !isHashId(arVal)) {
+            ensureI18nEntry(nk).ar = arVal.trim();
+          }
+        }
+      }
+    }
+    function getLocalizedName(rawOrCleanName, lang = currentLang) {
+      if (!rawOrCleanName) return '';
+      const entry = getI18nEntry(rawOrCleanName);
+      if (lang === 'ar') {
+        if (entry?.ar) return entry.ar;
+        const f = lookupInDict(lessonsAR?.fiches, normLookupKey(rawOrCleanName));
+        if (f?.nom_ar && !isHashId(f.nom_ar)) return f.nom_ar.trim();
+        if (f?.nom && !isHashId(f.nom)) return f.nom.trim();
+        return entry?.fr || rawOrCleanName;
+      }
+      if (lang === 'en') {
+        return entry?.en || rawOrCleanName;
+      }
+      if (entry?.fr) return entry.fr;
+      const f = lookupInDict(lessonsFR?.fiches, normLookupKey(rawOrCleanName)) || lookupInDict(scrapedInfos?.entries, normLookupKey(rawOrCleanName));
+      for (const c of [f?.nom_fr, f?.fr, f?.nom]) {
+        if (typeof c === 'string' && c.trim() && !isHashId(c)) return c.trim();
+      }
+      return rawOrCleanName;
+    }
+    function getLocalizedSide(side, lang = currentLang) {
+      if (lang === 'ar') {
+        if (/gauche|left/i.test(side)) return 'أيسر';
+        if (/droit|right/i.test(side)) return 'أيمن';
+        if (/médian|median|bilat/i.test(side)) return 'وسطي / ثنائي الجانب';
+        return side;
+      }
+      if (lang === 'en') {
+        if (/gauche|left/i.test(side)) return 'Left';
+        if (/droit|right/i.test(side)) return 'Right';
+        if (/médian|median|bilat/i.test(side)) return 'Median / Bilateral';
+        return side;
+      }
+      return side;
+    }
+
+    // EXACT EASY ANAT PHYSICAL TISSUE MATERIALS (scraped from assets_materiau_tissu-Gpk-Mx62.js)
+    function makeMaterial(rawName, entry) {
+      const n = (rawName || '').toLowerCase();
+      const f = entry.filename.toLowerCase();
+      let color = '#e8d7b6';
+      let roughness = 0.56;
+      let metalness = 0.0;
+      let clearcoat = 0.12;
+      let clearcoatRoughness = 0.34;
+      let sheen = 0.25;
+      let sheenRoughness = 0.5;
+      let sheenColor = '#fff6e4';
+      let useMuscle = false;
+      let varyL = 0.04;
+
+      if (entry.folder.startsWith('01_') || f.includes('squelette') || f.includes('os_')) {
+        if (/(cartilage|disc|menisc|labrum)/.test(n)) {
+          color = '#bdd6e4'; roughness = 0.22; clearcoat = 0.9; clearcoatRoughness = 0.22; sheen = 0.3; sheenColor = '#ffffff';
+        } else if (/(tooth|teeth|molar|incisor|canine|premolar)/.test(n)) {
+          color = '#f1efe6'; roughness = 0.15; clearcoat = 1.0; clearcoatRoughness = 0.07; sheen = 0.25; sheenColor = '#eaf2ff';
+        } else if (n.includes('ligament')) {
+          color = '#dbd2bf'; roughness = 0.4; clearcoat = 0.38; clearcoatRoughness = 0.3; sheen = 0.6; sheenColor = '#f8f0de';
+        } else {
+          color = '#e6d3ad'; roughness = 0.55; clearcoat = 0.12; clearcoatRoughness = 0.34; sheen = 0.18; sheenColor = '#fff6e0'; varyL = 0.045;
+        }
+      } else if (f.includes('muscle') || f.includes('vhf_') || f.includes('complements_mous')) {
+        if (/(tendon|aponeurosis|fascia|retinaculum|sheath|ligament|tract|raphe|septum|membrane)/.test(n)) {
+          color = '#dbd2bf'; roughness = 0.4; clearcoat = 0.38; clearcoatRoughness = 0.3; sheen = 0.6; sheenColor = '#f8f0de'; varyL = 0.02;
+        } else if (/(fat|adipose)/.test(n)) {
+          color = '#e9c452'; roughness = 0.3; clearcoat = 0.9; clearcoatRoughness = 0.16; sheen = 0.3; sheenColor = '#fff4c8';
+        } else {
+          color = '#a8382f'; roughness = 0.46; clearcoat = 0.3; clearcoatRoughness = 0.28; sheen = 0.5; sheenColor = '#ffcfc0'; useMuscle = true; varyL = 0.08;
+        }
+      } else if (f.includes('insertion')) {
+        color = n.includes('insertion') ? '#2673db' : '#e03632'; roughness = 0.44; clearcoat = 0.35;
+      } else if (f.includes('coeur')) {
+        if (/(leaflet|valve|cusp|chordae)/.test(n)) { color = '#efdcc0'; roughness = 0.45; clearcoat = 0.4; sheen = 0.5; sheenColor = '#fff2dc'; }
+        else if (n.includes('atrium')) { color = '#7a1922'; roughness = 0.38; clearcoat = 0.7; sheen = 0.25; sheenColor = '#ff8a74'; }
+        else if (n.includes('papillary')) { color = '#a83030'; roughness = 0.4; clearcoat = 0.6; sheen = 0.25; sheenColor = '#ff8a74'; }
+        else if (/(vein|cava)/.test(n)) { color = '#17348a'; roughness = 0.32; clearcoat = 0.75; sheen = 0.15; sheenColor = '#5a86ff'; }
+        else if (/(aorta|artery)/.test(n)) { color = '#8a0c14'; roughness = 0.26; clearcoat = 0.9; sheen = 0.15; sheenColor = '#ff6a5a'; }
+        else { color = '#6a1414'; roughness = 0.38; clearcoat = 0.7; sheen = 0.25; sheenColor = '#ff8a74'; useMuscle = true; }
+      } else if (f.includes('artere')) {
+        color = '#8a0c14'; roughness = 0.26; clearcoat = 0.9; clearcoatRoughness = 0.22; sheen = 0.15; sheenColor = '#ff6a5a'; varyL = 0.06;
+      } else if (f.includes('veine') || f.includes('caverneux')) {
+        color = '#17348a'; roughness = 0.32; clearcoat = 0.75; clearcoatRoughness = 0.26; sheen = 0.15; sheenColor = '#5a86ff'; varyL = 0.06;
+      } else if (f.includes('lymphatique')) {
+        color = '#7fb84e'; roughness = 0.38; clearcoat = 0.7; sheen = 0.3; sheenColor = '#e0ffb8'; varyL = 0.06;
+      } else if (f.includes('encephale')) {
+        if (n.includes('cerebell')) { color = '#cf8f82'; roughness = 0.5; clearcoat = 0.35; sheen = 0.5; sheenColor = '#ffd2c4'; }
+        else if (/(stem|pons|medulla|midbrain)/.test(n)) { color = '#efe6d8'; roughness = 0.5; clearcoat = 0.3; sheen = 0.4; }
+        else if (/(nucleus|amygdal|thalam|hippocamp|putamen|caudate)/.test(n)) { color = '#9a7fa8'; roughness = 0.45; clearcoat = 0.35; sheen = 0.4; }
+        else if (n.includes('ventricle')) { color = '#4aa7e0'; roughness = 0.15; clearcoat = 1.0; clearcoatRoughness = 0.12; }
+        else if (n.includes('nerve')) { color = '#e9c35a'; roughness = 0.4; clearcoat = 0.45; sheen = 0.6; sheenColor = '#fff6cf'; }
+        else { color = '#e3aa98'; roughness = 0.5; clearcoat = 0.35; sheen = 0.5; sheenColor = '#ffd9cc'; }
+        varyL = 0.065;
+      } else if (f.includes('nerf')) {
+        color = '#e9c35a'; roughness = 0.4; clearcoat = 0.45; clearcoatRoughness = 0.28; sheen = 0.6; sheenColor = '#fff6cf'; varyL = 0.055;
+      } else if (f.includes('digestif')) {
+        roughness = 0.3; clearcoat = 0.85; sheen = 0.35; varyL = 0.055;
+        if (/(liver|hepatic|segment of liver)/.test(n)) { color = '#6e2219'; roughness = 0.24; clearcoat = 1.0; clearcoatRoughness = 0.12; sheen = 0.25; }
+        else if (/(gallbladder|bile|cystic)/.test(n)) { color = '#3f7d3a'; roughness = 0.25; clearcoat = 1.0; }
+        else if (n.includes('pancrea')) { color = '#e2ad82'; roughness = 0.45; clearcoat = 0.5; sheen = 0.4; }
+        else if (n.includes('spleen')) { color = '#6a2335'; roughness = 0.26; clearcoat = 0.95; }
+        else if (/(stomach|esophag|oesophag)/.test(n)) { color = '#d48474'; }
+        else if (/(colon|rectum|cecum|appendix)/.test(n)) { color = '#d4826c'; }
+        else if (/(duoden|jejun|ileum|intestin)/.test(n)) { color = '#d4826c'; }
+        else if (/(parotid|submandib|subling|gland)/.test(n)) { color = '#dca07c'; roughness = 0.45; clearcoat = 0.5; sheen = 0.4; }
+        else if (n.includes('tongue')) { color = '#c95f5e'; }
+        else color = '#d4826c';
+      } else if (f.includes('respiratoire') || f.includes('lobule_pulm')) {
+        if (/(trachea|bronch|cartilage|larynx)/.test(n)) { color = '#efdcc6'; roughness = 0.4; clearcoat = 0.5; }
+        else { color = '#d9888c'; roughness = 0.6; clearcoat = 0.4; sheen = 0.6; sheenColor = '#ffd0cc'; }
+      } else if (f.includes('urinaire') || f.includes('rein')) {
+        if (/(bladder|ureter|urethra)/.test(n)) { color = '#c98f78'; roughness = 0.32; clearcoat = 0.8; }
+        else { color = '#7f2c22'; roughness = 0.26; clearcoat = 0.95; }
+      } else if (f.includes('genital_f')) {
+        if (/(ovary|follicle)/.test(n)) { color = '#e3c2b0'; roughness = 0.45; clearcoat = 0.5; sheen = 0.4; }
+        else if (/(uterus|tube)/.test(n)) { color = '#b0606c'; roughness = 0.34; clearcoat = 0.75; sheen = 0.3; }
+        else { color = '#c9777c'; roughness = 0.34; clearcoat = 0.8; }
+        varyL = 0.055;
+      } else if (f.includes('genital')) {
+        color = /(testis|epididym)/.test(n) ? '#e0a278' : /(prostate)/.test(n) ? '#b0606c' : '#a5626a';
+        roughness = 0.36; clearcoat = 0.7; varyL = 0.055;
+      } else if (f.includes('endocrine')) {
+        color = /(thyroid)/.test(n) ? '#a8423a' : /(adrenal|suprarenal)/.test(n) ? '#e0b040' : '#ac4d50';
+        roughness = 0.34; clearcoat = 0.8; varyL = 0.065;
+      } else if (f.includes('articulation') || f.includes('genou407')) {
+        if (/(cartilage|menisc)/.test(n)) { color = '#bdd6e4'; roughness = 0.22; clearcoat = 0.9; }
+        else { color = '#dbd2bf'; roughness = 0.4; clearcoat = 0.38; sheen = 0.6; sheenColor = '#f8f0de'; }
+      } else if (f.includes('dent')) {
+        if (n.includes('pulp')) { color = '#bd4450'; roughness = 0.3; clearcoat = 0.9; clearcoatRoughness = 0.2; sheen = 0.3; sheenColor = '#ffb0a8'; }
+        else if (/(gingiva|gum)/.test(n)) { color = '#d67478'; roughness = 0.44; clearcoat = 0.5; clearcoatRoughness = 0.3; sheen = 0.45; sheenColor = '#ffd6d0'; }
+        else if (n.includes('dentin')) { color = '#d8b06a'; roughness = 0.56; clearcoat = 0.14; clearcoatRoughness = 0.4; sheen = 0.3; }
+        else if (n.includes('root') || n.includes('cement')) { color = '#c9a66e'; roughness = 0.62; clearcoat = 0.08; }
+        else { color = '#f1efe6'; roughness = 0.15; clearcoat = 1.0; clearcoatRoughness = 0.07; sheen = 0.25; sheenColor = '#eaf2ff'; }
+      } else if (f.includes('dermatome') || f.includes('sens') || f.includes('territoire')) {
+        return new THREE.MeshPhysicalMaterial({ color: new THREE.Color().setHSL(hashStr(n), 0.52, 0.52), roughness: 0.62, clearcoat: 0.08, clearcoatRoughness: 0.55, sheen: 0.14, sheenColor: new THREE.Color('#fff2e8'), side: THREE.DoubleSide, vertexColors: false });
+      }
+
+      const mat = new THREE.MeshPhysicalMaterial({
+        color: vary(color, rawName, varyL),
+        roughness,
+        metalness,
+        clearcoat,
+        clearcoatRoughness,
+        sheen,
+        sheenRoughness,
+        sheenColor: new THREE.Color(sheenColor),
+        side: THREE.DoubleSide,
+        shadowSide: THREE.FrontSide,
+        vertexColors: false,
+      });
+      if (useMuscle) { mat.bumpMap = muscleBump; mat.bumpScale = 0.002; }
+      return mat;
+    }
+
+    function applyOpWire(group, op, wire) {
+      const isTrans = op < 0.995;
+      const dWrite = op >= 0.97;
+      group.traverse((o) => {
+        if (!o.isMesh || !o.material) return;
+        const m = o.material;
+        const changed = (m.transparent !== isTrans) || (m.depthWrite !== dWrite);
+        m.transparent = isTrans;
+        m.opacity = op;
+        m.depthWrite = dWrite;
+        m.wireframe = wire;
+        if (changed) m.needsUpdate = true;
+      });
+    }
+
+    function dotFor(e) {
+      const f = e.filename.toLowerCase();
+      if (f.includes('veine') || f.includes('caverneux')) return '#2e76d6';
+      if (f.includes('artere')) return '#e03232';
+      if (f.includes('coeur')) return '#bf2633';
+      if (f.includes('lymphatique')) return '#58b864';
+      if (f.includes('nerf')) return '#f0c430';
+      if (f.includes('encephale')) return '#edb8aa';
+      if (f.includes('muscle') || f.includes('vhf_') || f.includes('insertion')) return '#d6362e';
+      if (f.includes('digestif')) return '#c45b3b';
+      if (f.includes('respiratoire')) return '#e08294';
+      if (f.includes('urinaire') || f.includes('rein')) return '#ab382c';
+      if (f.includes('genital_f')) return '#d96c88';
+      if (f.includes('genital')) return '#d6827c';
+      if (f.includes('endocrine')) return '#ebb84b';
+      if (f.includes('dent')) return '#faf7f0';
+      return '#ead7ae';
+    }
+
+    const loadedLayers = new Map();
+    const hiddenMeshes = new Set();
+    const dissectStack = [];
+    let dissectMode = false;
+    let clipOn = false;
+    let clipAxis = 'axial';
+    let clipFlip = false;
+    const clipPlane = new THREE.Plane(new THREE.Vector3(0, -1, 0), 0.9);
+    let allEntries = [];
+    let structuresDB = null;
+    let scrapedInfos = null;
+    let lessonsFR = null;
+    let lessonsAR = null;
+    let lessonsEN = null;
+    const nameI18n = new Map();
+    let currentLang = (() => {
+      try { const v = localStorage.getItem('wasfa3d_lang'); return (v === 'fr' || v === 'ar' || v === 'en') ? v : 'fr'; }
+      catch { return 'fr'; }
+    })();
+
+    const I18N_UI = {
+      fr: {
+        searchPh: 'Recherche anatomique…',
+        noResult: 'Aucun résultat',
+        presets: { skel_muscles: 'Vue 3D', skeleton: 'Os', vascular: 'Vasculaire', nervous: 'Nerveux', organs: 'Organes', full: 'Corps entier' },
+        views: { back: 'Dos', front: 'Face', left: 'Gauche', right: 'Droite' },
+        labels: 'Étiquettes', dissect: 'Disséquer', clip: 'Vue coupe',
+        stripTop: 'SYSTÈMES', step1: '1 · Système', activeLayers: 'Calques actifs',
+        focus: 'Centrer', isolate: 'Isoler', show: 'Afficher', hide: 'Masquer',
+        removePrefix: 'Retirer : ', restoreAll: 'Tout restaurer', undo: 'Annuler',
+        dissectMode: 'Mode Disséquer',
+        clipTitle: 'Vue coupe 3D', axial: 'Axiale', coronal: 'Coronale', sagittal: 'Sagittale',
+        flip: 'Inverser', disable: 'Désactiver', clipHint: 'Touches ↑ / ↓ pour déplacer le plan',
+        pearls: 'Perles cliniques', memo: 'Mémo : ', relatedClips: 'Extraits liés',
+        anatomySheet: 'Fiche anatomique', offline: 'Hors ligne', sourceLayer: 'Calque source : ',
+        listPh: 'Chercher ou filtrer une structure…',
+        scopeScene: 'Scène', scopeRegion: 'Région', scopeAll: 'Corps entier',
+        langToast: 'Langue : Français',
+        sec: {
+          situation: 'Situation', morphology: 'Morphologie', origin: 'Origine', course: 'Trajet',
+          insertions: 'Insertions', constitution: 'Constitution', relations: 'Rapports',
+          branches: 'Branches', tributaries: 'Affluents', efferents: 'Efférences',
+          termination: 'Terminaison', territory: 'Territoire', connections: 'Connexions',
+          vascularization: 'Vascularisation', innervation: 'Innervation', lymphatics: 'Lymphatiques',
+          function: 'Fonction / Action', variants: 'Variantes', imaging: 'Imagerie',
+          pathology: 'Pathologie et clinique',
+        },
+      },
+      ar: {
+        searchPh: 'ابحث عن بنية تشريحية…',
+        noResult: 'لا توجد نتائج',
+        presets: { skel_muscles: 'عرض ثلاثي الأبعاد', skeleton: 'العظام', vascular: 'الأوعية', nervous: 'الأعصاب', organs: 'الأعضاء', full: 'الجسم كاملًا' },
+        views: { back: 'خلف', front: 'أمام', left: 'يسار', right: 'يمين' },
+        labels: 'التسميات', dissect: 'تشريح', clip: 'مقطع ثلاثي الأبعاد',
+        stripTop: 'الأجهزة', step1: '1 · الجهاز', activeLayers: 'الطبقات النشطة',
+        focus: 'تركيز', isolate: 'عزل', show: 'إظهار', hide: 'إخفاء',
+        removePrefix: 'إزالة: ', restoreAll: 'استعادة الكل', undo: 'تراجع',
+        dissectMode: 'وضع التشريح',
+        clipTitle: 'مقطع عرضي ثلاثي الأبعاد', axial: 'محوري', coronal: 'إكليلي', sagittal: 'سهمي',
+        flip: 'عكس', disable: 'تعطيل', clipHint: 'مفاتيح ↑ / ↓ لتحريك مستوى القطع',
+        pearls: 'ملاحظات سريرية', memo: 'تذكير: ', relatedClips: 'مقاطع مرتبطة',
+        anatomySheet: 'بطاقة تشريحية', offline: 'دون اتصال', sourceLayer: 'الطبقة المصدر: ',
+        listPh: 'ابحث أو صفّ بنية تشريحية…',
+        scopeScene: 'المشهد', scopeRegion: 'المنطقة', scopeAll: 'الجسم كاملًا',
+        langToast: 'اللغة: العربية (علمي)',
+        sec: {
+          situation: 'الموقع', morphology: 'الشكل والبنية', origin: 'المنشأ', course: 'المسار',
+          insertions: 'المرتكزات', constitution: 'التكوين', relations: 'المجاورات',
+          branches: 'الفروع', tributaries: 'الروافد', efferents: 'الصادرات',
+          termination: 'النهاية', territory: 'المجال التشريحي', connections: 'الاتصالات',
+          vascularization: 'التروية الدموية', innervation: 'التعصيب', lymphatics: 'الأوعية اللمفاوية',
+          function: 'الوظيفة / الفعل', variants: 'الاختلافات التشريحية', imaging: 'التصوير الطبي',
+          pathology: 'الأمراض والسريريات',
+        },
+      },
+      en: {
+        searchPh: 'Search anatomical structure…',
+        noResult: 'No results',
+        presets: { skel_muscles: '3D View', skeleton: 'Bones', vascular: 'Vascular', nervous: 'Nervous', organs: 'Organs', full: 'Full body' },
+        views: { back: 'Back', front: 'Front', left: 'Left', right: 'Right' },
+        labels: 'Labels', dissect: 'Dissect', clip: 'Slice view',
+        stripTop: 'SYSTEMS', step1: '1 · System', activeLayers: 'Active layers',
+        focus: 'Focus', isolate: 'Isolate', show: 'Show', hide: 'Hide',
+        removePrefix: 'Hide: ', restoreAll: 'Restore all', undo: 'Undo',
+        dissectMode: 'Dissect mode',
+        clipTitle: '3D Slice view', axial: 'Axial', coronal: 'Coronal', sagittal: 'Sagittal',
+        flip: 'Flip', disable: 'Disable', clipHint: 'Keys ↑ / ↓ to move slice plane',
+        pearls: 'Clinical pearls', memo: 'Note: ', relatedClips: 'Related clips',
+        anatomySheet: 'Anatomy sheet', offline: 'Offline', sourceLayer: 'Source layer: ',
+        listPh: 'Search or filter a structure…',
+        scopeScene: 'Scene', scopeRegion: 'Region', scopeAll: 'Full body',
+        langToast: 'Language: English',
+        sec: {
+          situation: 'Location', morphology: 'Morphology', origin: 'Origin', course: 'Course',
+          insertions: 'Insertions', constitution: 'Constitution', relations: 'Relations',
+          branches: 'Branches', tributaries: 'Tributaries', efferents: 'Efferents',
+          termination: 'Termination', territory: 'Territory', connections: 'Connections',
+          vascularization: 'Vascularization', innervation: 'Innervation', lymphatics: 'Lymphatics',
+          function: 'Function / Action', variants: 'Variants', imaging: 'Imaging',
+          pathology: 'Pathology & Clinic',
+        },
+      },
+    };
+    function tUI() { return I18N_UI[currentLang] || I18N_UI.fr; }
+    const SYS_I18N = {
+      skeleton:    { fr: 'Squelette', ar: 'الهيكل العظمي', en: 'Skeleton' },
+      muscles:     { fr: 'Muscles', ar: 'العضلات', en: 'Muscles' },
+      cardio:      { fr: 'Cœur et vaisseaux', ar: 'القلب والأوعية', en: 'Heart & vessels' },
+      cns:         { fr: 'SNC', ar: 'الجهاز العصبي المركزي', en: 'CNS' },
+      pns:         { fr: 'SNP', ar: 'الجهاز العصبي المحيطي', en: 'PNS' },
+      respiratory: { fr: 'Respiratoire', ar: 'الجهاز التنفسي', en: 'Respiratory' },
+      digestive:   { fr: 'Digestif', ar: 'الجهاز الهضمي', en: 'Digestive' },
+      urogenital:  { fr: 'Uro-génital', ar: 'البولي التناسلي', en: 'Urogenital' },
+      endocrine:   { fr: 'Endocrine', ar: 'الغدد الصماء', en: 'Endocrine' },
+      micro:       { fr: 'Coupes (Solo)', ar: 'مقاطع منفردة', en: 'Sections (Solo)' },
+    };
+    const SC_I18N = {
+      sk_full:    { fr: 'Vue d’ensemble', ar: 'نظرة عامة', en: 'Overview' },
+      sk_skull:   { fr: 'Crâne', ar: 'الجمجمة', en: 'Skull' },
+      sk_spine:   { fr: 'Rachis', ar: 'العمود الفقري', en: 'Spine' },
+      sk_thorax:  { fr: 'Thorax', ar: 'الصدر', en: 'Thorax' },
+      sk_pelvis:  { fr: 'Bassin', ar: 'الحوض', en: 'Pelvis' },
+      mu_full:    { fr: 'Vue d’ensemble', ar: 'نظرة عامة', en: 'Overview' },
+      mu_head:    { fr: 'Tête et cou', ar: 'الرأس والعنق', en: 'Head & neck' },
+      mu_cuff:    { fr: 'Épaule', ar: 'الكتف', en: 'Shoulder' },
+      mu_torso:   { fr: 'Torse', ar: 'الجذع', en: 'Torso' },
+      mu_leg:     { fr: 'Membre inf.', ar: 'الطرف السفلي', en: 'Lower limb' },
+      ca_heart:   { fr: 'Cœur', ar: 'القلب', en: 'Heart' },
+      ca_vessels: { fr: 'Vaisseaux', ar: 'الأوعية الدموية', en: 'Vessels' },
+      ca_head:    { fr: 'Tête et cou', ar: 'الرأس والعنق', en: 'Head & neck' },
+      cns_all:    { fr: 'Vue d’ensemble', ar: 'نظرة عامة', en: 'Overview' },
+      cns_brain:  { fr: 'Encéphale', ar: 'الدماغ', en: 'Brain' },
+      cns_stem:   { fr: 'Tronc cérébral', ar: 'جذع الدماغ', en: 'Brainstem' },
+      cns_cord:   { fr: 'Moelle spinale', ar: 'النخاع الشوكي', en: 'Spinal cord' },
+      pns_all:    { fr: 'Tous les nerfs', ar: 'جميع الأعصاب', en: 'All nerves' },
+      pns_cranial:{ fr: 'Nerfs crâniens', ar: 'الأعصاب القحفية', en: 'Cranial nerves' },
+      pns_sciatic:{ fr: 'Sciatique', ar: 'العصب الوركي', en: 'Sciatic' },
+      re_all:     { fr: 'Poumons', ar: 'الرئتان', en: 'Lungs' },
+      re_trachea: { fr: 'Trachée', ar: 'الرغامى', en: 'Trachea' },
+      di_all:     { fr: 'Vue d’ensemble', ar: 'نظرة عامة', en: 'Overview' },
+      di_liver:   { fr: 'Foie', ar: 'الكبد', en: 'Liver' },
+      di_stomach: { fr: 'Estomac', ar: 'المعدة', en: 'Stomach' },
+      ur_kidneys: { fr: 'Reins', ar: 'الكليتان', en: 'Kidneys' },
+      en_all:     { fr: 'Vue d’ensemble', ar: 'نظرة عامة', en: 'Overview' },
+      en_thyroid: { fr: 'Thyroïde', ar: 'الغدة الدرقية', en: 'Thyroid' },
+      en_adrenal: { fr: 'Surrénales', ar: 'الغدد الكظرية', en: 'Adrenals' },
+    };
+    const FILE_TITLE_I18N = {
+      'squelette.glb':            { fr: 'Squelette', ar: 'الهيكل العظمي', en: 'Skeleton' },
+      'muscles_corps.glb':        { fr: 'Muscles du corps', ar: 'عضلات الجسم', en: 'Body Muscles' },
+      'sys_articulations.glb':    { fr: 'Articulations & ligaments', ar: 'المفاصل والأربطة', en: 'Joints & Ligaments' },
+      'sys_coeur.glb':            { fr: 'Cœur', ar: 'القلب', en: 'Heart' },
+      'sys_arteres.glb':          { fr: 'Artères', ar: 'الشرايين', en: 'Arteries' },
+      'sys_veines.glb':           { fr: 'Veines', ar: 'الأوردة', en: 'Veins' },
+      'sys_encephale.glb':        { fr: 'Encéphale', ar: 'الدماغ', en: 'Brain' },
+      'sys_nerfs.glb':            { fr: 'Nerfs périphériques', ar: 'الأعصاب المحيطية', en: 'Peripheral Nerves' },
+      'sys_dermatomes.glb':       { fr: 'Dermatomes', ar: 'القطاعات الجلدية', en: 'Dermatomes' },
+      'sys_territoires.glb':      { fr: 'Territoires sensitifs', ar: 'المناطق الحسية', en: 'Sensory Territories' },
+      'sys_sens.glb':             { fr: 'Organes des sens', ar: 'أعضاء الحواس', en: 'Sensory Organs' },
+      'sys_respiratoire.glb':     { fr: 'Système respiratoire', ar: 'الجهاز التنفسي', en: 'Respiratory System' },
+      'sys_digestif.glb':         { fr: 'Système digestif', ar: 'الجهاز الهضمي', en: 'Digestive System' },
+      'sys_urinaire.glb':         { fr: 'Système urinaire', ar: 'الجهاز البولي', en: 'Urinary System' },
+      'sys_genital.glb':          { fr: 'Système génital (Homme)', ar: 'الجهاز التناسلي (ذكر)', en: 'Male Reproductive System' },
+      'sys_genital_f.glb':        { fr: 'Système génital (Femme)', ar: 'الجهاز التناسلي (أنثى)', en: 'Female Reproductive System' },
+      'sys_endocrine.glb':        { fr: 'Système endocrinien', ar: 'جهاز الغدد الصماء', en: 'Endocrine System' },
+      'sys_dent.glb':             { fr: 'Dent (Coupe)', ar: 'السن (مقطع)', en: 'Tooth (Section)' },
+      'sys_rein.glb':             { fr: 'Rein (Coupe)', ar: 'الكلية (مقطع)', en: 'Kidney (Section)' },
+      'sys_audition.glb':         { fr: 'Oreille / Audition', ar: 'الأذن والسمع', en: 'Ear / Hearing' },
+      'sys_lobule.glb':           { fr: 'Lobule hépatique', ar: 'فصيص كبدي', en: 'Hepatic Lobule' },
+      'sys_lobule_pulm.glb':      { fr: 'Lobule pulmonaire', ar: 'فصيص رئوي', en: 'Pulmonary Lobule' },
+      'sys_tuniques.glb':         { fr: 'Tuniques vasculaires', ar: 'طبقات جدار الوعاء', en: 'Vessel Tunics' },
+      'sys_caverneux.glb':        { fr: 'Corps caverneux', ar: 'الجسم الكهفي', en: 'Corpus Cavernosum' },
+      'plexus.glb':               { fr: 'Plexus brachial', ar: 'الضفيرة العضدية', en: 'Brachial Plexus' },
+      'base.glb':                 { fr: 'Base du crâne', ar: 'قاعدة الجمجمة', en: 'Skull Base' },
+      'orbite.glb':               { fr: 'Orbite', ar: 'الحجاج (محجر العين)', en: 'Orbit' },
+      'genou407_irm3d.glb':       { fr: 'Genou (IRM 3D)', ar: 'الركبة (رنين مغناطيسي ثلاثي الأبعاد)', en: 'Knee (3D MRI)' },
+      'complements_mous_bassett.glb': { fr: 'Compléments tissus mous (Bassett)', ar: 'ملحقات الأنسجة الرخوة (باسيت)', en: 'Bassett Soft Tissue Complements' },
+    };
+    const CHIP_I18N = {
+      'muscles_corps.glb':     { fr: 'Muscles', ar: 'العضلات', en: 'Muscles' },
+      'squelette.glb':         { fr: 'Os', ar: 'العظام', en: 'Bones' },
+      'sys_nerfs.glb':         { fr: '+ Nerfs', ar: '+ الأعصاب', en: '+ Nerves' },
+      'sys_arteres.glb':       { fr: '+ Artères', ar: '+ الشرايين', en: '+ Arteries' },
+      'sys_veines.glb':        { fr: '+ Veines', ar: '+ الأوردة', en: '+ Veins' },
+      'sys_articulations.glb': { fr: '+ Ligaments', ar: '+ الأربطة', en: '+ Ligaments' },
+    };
+    function getSysLabel(sys) { return SYS_I18N[sys?.id]?.[currentLang] || sys?.label || ''; }
+    function getShortcutLabel(sc) { return SC_I18N[sc?.id]?.[currentLang] || sc?.label || ''; }
+    function getEntryTitle(e) {
+      if (!e) return '';
+      const fn = (e.filename || '').toLowerCase();
+      if (FILE_TITLE_I18N[fn]?.[currentLang]) return FILE_TITLE_I18N[fn][currentLang];
+      const t = (e.title || '').toLowerCase();
+      if (currentLang === 'ar') {
+        if (t.includes('lower limb muscle')) return 'عضلات الطرف السفلي';
+        if (t.includes('upper limb muscle')) return 'عضلات الطرف العلوي';
+        if (t.includes('head') && t.includes('muscle')) return 'عضلات الرأس والعنق';
+        if (t.includes('muscle attachment')) return t.includes('lower') ? 'مرتكزات العضلات (الطرف السفلي)' : 'مرتكزات العضلات (الجسم)';
+        if (t.includes('body muscle')) return 'عضلات الجسم';
+        if (t.includes('female') && t.includes('lower limb')) return 'الطرف السفلي (أنثى)';
+        if (t.includes('skeleton') || t.includes('bone')) return 'الهيكل العظمي';
+        if (t.includes('digestive')) return 'الجهاز الهضمي';
+        if (t.includes('respiratory')) return 'الجهاز التنفسي';
+        if (t.includes('urinary')) return 'الجهاز البولي';
+        if (t.includes('endocrine')) return 'جهاز الغدد الصماء';
+        if (t.includes('heart')) return 'القلب';
+        if (t.includes('arter')) return 'الشرايين';
+        if (t.includes('vein')) return 'الأوردة';
+        if (t.includes('nerv')) return 'الأعصاب';
+        if (t.includes('brain')) return 'الدماغ';
+        if (t.includes('lymph')) return 'الجهاز اللمفاوي';
+        if (t.includes('ligament') || t.includes('joint')) return 'المفاصل والأربطة';
+        const loc = getLocalizedName(e.title, 'ar');
+        if (loc && loc !== e.title) return loc;
+      }
+      return e.title || e.filename;
+    }
+
+    function applyLang(lang, announce = false) {
+      if (lang !== 'fr' && lang !== 'ar' && lang !== 'en') lang = 'fr';
+      currentLang = lang;
+      try { localStorage.setItem('wasfa3d_lang', lang); } catch {}
+      document.documentElement.lang = lang;
+      document.body.classList.toggle('lang-ar', lang === 'ar');
+      document.querySelectorAll('#langSwitch .lang-btn').forEach((b) => {
+        b.classList.toggle('active', b.dataset.lang === lang);
+      });
+      const u = tUI();
+      if (searchInput) searchInput.placeholder = u.searchPh;
+      const lmS = document.getElementById('lmSearch');
+      if (lmS) lmS.placeholder = u.listPh;
+      document.querySelectorAll('[data-preset]').forEach((b) => {
+        if (u.presets[b.dataset.preset]) b.textContent = u.presets[b.dataset.preset];
+      });
+      document.querySelectorAll('[data-view]').forEach((b) => {
+        if (u.views[b.dataset.view]) b.textContent = u.views[b.dataset.view];
+      });
+      document.querySelectorAll('[data-chip]').forEach((b) => {
+        const chipLbl = CHIP_I18N[b.dataset.chip.toLowerCase()]?.[lang];
+        if (!chipLbl) return;
+        const dot = b.querySelector('.chip-dot');
+        const cnt = b.querySelector('.chip-count');
+        b.innerHTML = '';
+        if (dot) b.appendChild(dot);
+        b.appendChild(document.createTextNode(chipLbl + ' '));
+        if (cnt) b.appendChild(cnt);
+      });
+      const setTxt = (id, txt) => { const el = document.getElementById(id); if (el && txt) el.textContent = txt; };
+      setTxt('btnLabels', u.labels);
+      setTxt('btnDissect', u.dissect);
+      setTxt('btnClip', u.clip);
+      setTxt('icFocus', u.focus);
+      setTxt('icHide', u.hide);
+      setTxt('btnUndoDissect', u.undo);
+      setTxt('btnRestoreDissect', u.restoreAll);
+      setTxt('btnClipFlip', u.flip);
+      setTxt('btnClipOff', u.disable);
+      const smTop = document.querySelector('.strip-meta .sm-top');
+      if (smTop) smTop.textContent = u.stripTop;
+      const stripEl = document.getElementById('stripLabel');
+      if (stripEl) {
+        stripEl.textContent = lang === 'ar' ? 'الهيكل العظمي والعضلات' : (lang === 'en' ? 'Skeleton & Muscles' : 'Squelette & Muscles');
+      }
+      const stepLbl = document.querySelector('.sb-step-label');
+      if (stepLbl) stepLbl.textContent = u.step1;
+      const alHead = document.querySelector('#activeLayersHead > span:first-child');
+      if (alHead) alHead.innerHTML = `${escapeHtml(u.activeLayers)} (<span id="activeLayersCount">${loadedLayers.size}</span>)`;
+      const cpHead = document.querySelector('.cp-head span');
+      if (cpHead) cpHead.textContent = u.clipTitle;
+      const cpHint = document.querySelector('.cp-hint');
+      if (cpHint) cpHint.textContent = u.clipHint;
+      document.querySelectorAll('.cp-axis').forEach((b) => {
+        if (u[b.dataset.axis]) b.textContent = u[b.dataset.axis];
+      });
+      document.querySelectorAll('.lm-scope-btn').forEach((b) => {
+        if (b.dataset.scope === 'scene') b.textContent = u.scopeScene;
+        if (b.dataset.scope === 'region') b.textContent = u.scopeRegion;
+        if (b.dataset.scope === 'all') b.textContent = u.scopeAll;
+      });
+      if (statusEl && loadedLayers.size) {
+        statusEl.textContent = lang === 'ar'
+          ? `${loadedLayers.size} طبقات نشطة`
+          : (lang === 'en' ? `${loadedLayers.size} active layers` : `${loadedLayers.size} calques actifs`);
+      }
+      if (typeof renderSystemPills === 'function') renderSystemPills();
+      if (typeof renderTree === 'function') renderTree();
+      if (typeof renderActiveLayers === 'function') renderActiveLayers();
+      if (typeof syncQuickSlider === 'function') syncQuickSlider();
+      syncIsolateBtn();
+      rebuildCalloutAnchors();
+      if (selectedMesh) selectMesh(selectedMesh);
+      if (searchInput && searchInput.value.trim()) searchInput.dispatchEvent(new Event('input'));
+      if (document.getElementById('listModal')?.classList.contains('open')) renderListModal();
+      if (announce && typeof showKbdToast === 'function') showKbdToast(u.langToast);
+    }
+    let wireframeOn = false;
+    let labelsOn = true;
+    let selectedMesh = null;
+    let calloutAnchors = [];
+    let activeSystemId = 'muscles';
+
+    function removeLayerSmooth(id) {
+      const l = loadedLayers.get(id);
+      if (!l) return;
+      loadedLayers.delete(id);
+      if (selectedMesh?.userData.entryFilename === l.entry.filename) selectMesh(null);
+      animateFade(l, 0, 260, () => scene.remove(l.group));
+    }
+
+    async function ensureLoaded(entry, targetOp = 1.0) {
+      if (loadedLayers.has(entry.id)) {
+        const l = loadedLayers.get(entry.id);
+        animateFade(l, targetOp, 300);
+        return l.group;
+      }
+      statusEl.textContent = `Chargement de ${entry.title}…`;
+      const gltf = await gltfLoader.loadAsync(entry.url);
+      const group = gltf.scene;
+      group.traverse((o) => {
+        if (!o.isMesh) return;
+        o.userData.rawName = o.name || o.parent?.name || '';
+        o.userData.entryTitle = entry.title;
+        o.userData.entryFilename = entry.filename;
+        if (o.geometry && !o.geometry.attributes.normal) o.geometry.computeVertexNormals();
+        o.material = makeMaterial(o.userData.rawName, entry);
+        o.material.clippingPlanes = clipOn ? [clipPlane] : [];
+        const isThinSheet = /(aponeurosis|fascia|membrane|septum|retinaculum|sheath|pleura|peritoneum|pericardium|capsule|ligament|tendon|cartilage|menisc|labrum)/i.test(o.userData.rawName);
+        o.castShadow = !entry.isStandalone && !isThinSheet;
+        o.receiveShadow = !isThinSheet;
+      });
+      const layer = { group, opacity: targetOp, displayOpacity: 0, entry };
+      applyOpWire(group, 0, wireframeOn);
+      scene.add(group);
+      loadedLayers.set(entry.id, layer);
+      animateFade(layer, targetOp, 420);
+      return group;
+    }
+
+    async function toggleEntry(entry) {
+      if (loadedLayers.has(entry.id)) {
+        removeLayerSmooth(entry.id);
+      } else {
+        // Standalone cutaway models open alone
+        if (entry.isStandalone) clearAll();
+        else for (const [id, l] of Array.from(loadedLayers.entries())) if (l.entry.isStandalone) removeLayerSmooth(id);
+
+        // MUTUAL EXCLUSION: NEVER show Male and Female genital systems at the same time!
+        if (SEX_GROUP.has(entry.filename.toLowerCase())) {
+          for (const [id, l] of Array.from(loadedLayers.entries())) {
+            if (SEX_GROUP.has(l.entry.filename.toLowerCase()) && l.entry.filename !== entry.filename) {
+              removeLayerSmooth(id);
+            }
+          }
+        }
+        await ensureLoaded(entry, entry.defaultOpacity ?? 1.0);
+        setCameraView('front', 580);
+      }
+      rebuildCalloutAnchors();
+      syncAllUI();
+      if (clipOn) updateClipPlane();
+      statusEl.textContent = `${loadedLayers.size} calque${loadedLayers.size > 1 ? 's' : ''} actif${loadedLayers.size > 1 ? 's' : ''}`;
+    }
+
+    function clearAll() {
+      selectMesh(null);
+      hiddenMeshes.clear();
+      hiddenBanner.style.display = 'none';
+      for (const id of Array.from(loadedLayers.keys())) removeLayerSmooth(id);
+      rebuildCalloutAnchors();
+      syncAllUI();
+    }
+
+    // Left panel two-level pill system renderer
+    function renderSystemPills() {
+      sysGrid.innerHTML = '';
+      for (const sys of SYSTEMS) {
+        const btn = document.createElement('button');
+        btn.className = `sys-pill${activeSystemId === sys.id ? ' active' : ''}`;
+        btn.innerHTML = `${escapeHtml(getSysLabel(sys))} <span class="chev">▾</span>`;
+        btn.onclick = () => {
+          activeSystemId = activeSystemId === sys.id ? null : sys.id;
+          renderSystemPills();
+          renderTree();
+        };
+        sysGrid.appendChild(btn);
+      }
+    }
+
+    function renderTree() {
+      if (!activeSystemId) { treeWrap.classList.remove('open'); return; }
+      const sys = SYSTEMS.find((s) => s.id === activeSystemId);
+      const items = allEntries.filter((e) => !e.folder.startsWith('09_LOD_') && sys.match(e));
+      treeInner.innerHTML = '';
+
+      const head = document.createElement('div');
+      head.className = 'tree-head';
+      head.textContent = `2 · ${getSysLabel(sys)}`;
+      treeInner.appendChild(head);
+
+      // Dedicated Male / Female mutually-exclusive switch inside Urogenital!
+      if (sys.id === 'urogenital') {
+        const sw = document.createElement('div');
+        sw.className = 'sex-toggle';
+        const hasM = Array.from(loadedLayers.values()).some((l) => l.entry.filename === 'sys_genital.glb');
+        const hasF = Array.from(loadedLayers.values()).some((l) => l.entry.filename === 'sys_genital_f.glb');
+        const bm = document.createElement('button'); bm.className = `sex-btn${hasM ? ' active' : ''}`; bm.textContent = currentLang === 'ar' ? 'ذكر' : (currentLang === 'en' ? 'Male' : 'Homme');
+        const bf = document.createElement('button'); bf.className = `sex-btn${hasF ? ' active' : ''}`; bf.textContent = currentLang === 'ar' ? 'أنثى' : (currentLang === 'en' ? 'Female' : 'Femme');
+        bm.onclick = () => { const e = allEntries.find((x) => x.filename === 'sys_genital.glb'); if (e) toggleEntry(e); };
+        bf.onclick = () => { const e = allEntries.find((x) => x.filename === 'sys_genital_f.glb'); if (e) toggleEntry(e); };
+        sw.append(bm, bf);
+        treeInner.appendChild(sw);
+      }
+
+      // Special Easy Anat 3-level SNP branch (Nerfs crâniens I–XII + Plexus + Base du crâne + Dermatomes)
+      if (sys.id === 'pns') {
+        const snpWrap = document.createElement('div');
+        snpWrap.className = 'snp-chips';
+        const mkChip = (label, isActive, onClick) => {
+          const b = document.createElement('button');
+          b.className = `snp-chip${isActive ? ' active' : ''}`;
+          b.innerHTML = label;
+          b.onclick = onClick;
+          return b;
+        };
+        const L = currentLang;
+        const pnsTxt = {
+          all: L === 'ar' ? 'نظرة عامة' : (L === 'en' ? 'Overview' : 'Vue d’ensemble'),
+          cranial: L === 'ar' ? 'الأعصاب القحفية' : (L === 'en' ? 'Cranial nerves' : 'Nerfs crâniens'),
+          plexus: L === 'ar' ? 'الضفيرة العضدية التفاعلية' : (L === 'en' ? 'Interactive brachial plexus' : 'Plexus brachial interactif'),
+          base: L === 'ar' ? 'قاعدة الجمجمة والثقوب' : (L === 'en' ? 'Skull base - foramina' : 'Base du crâne - foramina'),
+          upper: L === 'ar' ? 'الطرف العلوي' : (L === 'en' ? 'Upper limb' : 'Membre supérieur'),
+          trunk: L === 'ar' ? 'الجذع' : (L === 'en' ? 'Trunk' : 'Tronc'),
+          lower: L === 'ar' ? 'الطرف السفلي' : (L === 'en' ? 'Lower limb' : 'Membre inférieur'),
+          derm: L === 'ar' ? 'القطاعات الجلدية' : (L === 'en' ? 'Dermatomes' : 'Dermatomes'),
+          terr: L === 'ar' ? 'المناطق الحسية' : (L === 'en' ? 'Sensory territories' : 'Territoires sensitifs'),
+          step3: L === 'ar' ? '3 · الأعصاب القحفية' : (L === 'en' ? '3 · Cranial nerves' : '3 · Nerfs crâniens'),
+          cnHint: L === 'ar' ? 'اختر عصبًا لعرض مساره وأهدافه' : (L === 'en' ? 'Select a nerve to view its course and targets' : 'Choisis un nerf pour voir son trajet et ses cibles'),
+        };
+        snpWrap.appendChild(mkChip(pnsTxt.all, activeShortcutId === 'pns_all', () => {
+          cranialPanelOpen = false; activeCranialId = null;
+          applyShortcut({ id: 'pns_all', label: pnsTxt.all, files: [['squelette.glb', 0.18], ['sys_nerfs.glb', 1], ['sys_encephale.glb', 0.65]] });
+        }));
+        snpWrap.appendChild(mkChip(`${pnsTxt.cranial} <span class="chev">${cranialPanelOpen ? '▴' : '▾'}</span>`, cranialPanelOpen, () => {
+          cranialPanelOpen = !cranialPanelOpen;
+          renderTree();
+          if (cranialPanelOpen) focusCranialNerve(null);
+        }));
+        snpWrap.appendChild(mkChip(pnsTxt.plexus, activeShortcutId === 'pns_plexus', () => {
+          const e = allEntries.find((x) => x.filename.toLowerCase() === 'plexus.glb');
+          activeShortcutId = 'pns_plexus';
+          if (e) toggleEntry(e);
+        }));
+        snpWrap.appendChild(mkChip(pnsTxt.base, activeShortcutId === 'pns_base', () => {
+          const e = allEntries.find((x) => x.filename.toLowerCase() === 'base.glb');
+          activeShortcutId = 'pns_base';
+          if (e) toggleEntry(e);
+        }));
+        snpWrap.appendChild(mkChip(pnsTxt.upper, activeShortcutId === 'pns_upper', () => applyShortcut({ id: 'pns_upper', label: pnsTxt.upper, files: [['squelette.glb', 0.18], ['sys_nerfs.glb', 1]], match: /median|ulnar|radial|axillary|musculocutaneous|brachial/i })));
+        snpWrap.appendChild(mkChip(pnsTxt.trunk, activeShortcutId === 'pns_trunk', () => applyShortcut({ id: 'pns_trunk', label: pnsTxt.trunk, files: [['squelette.glb', 0.18], ['sys_nerfs.glb', 1]], match: /intercostal|subcostal|phrenic|iliohypogastric|ilioinguinal|thoracic/i })));
+        snpWrap.appendChild(mkChip(pnsTxt.lower, activeShortcutId === 'pns_lower', () => applyShortcut({ id: 'pns_lower', label: pnsTxt.lower, files: [['squelette.glb', 0.18], ['sys_nerfs.glb', 1]], match: /sciatic|femoral nerve|tibial|fibular|peroneal|obturator|pudendal/i })));
+        snpWrap.appendChild(mkChip(pnsTxt.derm, activeShortcutId === 'pns_derm', () => applyShortcut({ id: 'pns_derm', label: pnsTxt.derm, files: [['squelette.glb', 0.18], ['sys_dermatomes.glb', 0.92]] })));
+        snpWrap.appendChild(mkChip(pnsTxt.terr, activeShortcutId === 'pns_terr', () => applyShortcut({ id: 'pns_terr', label: pnsTxt.terr, files: [['squelette.glb', 0.18], ['sys_territoires.glb', 0.92]] })));
+        treeInner.appendChild(snpWrap);
+
+        if (cranialPanelOpen) {
+          const l3 = document.createElement('div');
+          l3.className = 'tree-l3';
+          l3.innerHTML = `<div class="tree-l3-head">${escapeHtml(pnsTxt.step3)}</div>`;
+          const ov = document.createElement('button');
+          ov.className = `cn-overview${activeCranialId === null ? ' active' : ''}`;
+          ov.textContent = pnsTxt.all;
+          ov.onclick = () => focusCranialNerve(null);
+          l3.appendChild(ov);
+
+          const grid = document.createElement('div');
+          grid.className = 'cn-grid';
+          for (const cn of CRANIAL_NERVES) {
+            const b = document.createElement('button');
+            b.className = `cn-btn${activeCranialId === cn.num ? ' active' : ''}`;
+            b.textContent = cn.roman;
+            b.title = `${cn.roman} · ${L === 'en' ? cn.en : (L === 'ar' ? (getLocalizedName(cn.en, 'ar') || cn.fr) : cn.fr)}`;
+            b.onclick = () => focusCranialNerve(cn);
+            grid.appendChild(b);
+          }
+          l3.appendChild(grid);
+
+          const hint = document.createElement('div');
+          hint.className = 'cn-hint';
+          if (activeCranialId !== null) {
+            const cur = CRANIAL_NERVES.find((c) => c.num === activeCranialId);
+            const curTitle = L === 'en' ? cur.en : (L === 'ar' ? (getLocalizedName(cur.en, 'ar') || cur.fr) : cur.fr);
+            hint.innerHTML = `<b style="color:var(--gold)">${cur.roman} · ${escapeHtml(curTitle)}</b><br/>${escapeHtml(cur.role)}`;
+          } else {
+            hint.textContent = pnsTxt.cnHint;
+          }
+          l3.appendChild(hint);
+          treeInner.appendChild(l3);
+        }
+      }
+
+      // Anatomical Quick-Focus Shortcuts (Raccourcis)
+      const scList = sys.id === 'pns' ? [] : (SHORTCUTS[sys.id] || []);
+      if (scList.length) {
+        const sh = document.createElement('div');
+        sh.className = 'sc-head';
+        sh.textContent = currentLang === 'ar' ? 'اختصارات' : (currentLang === 'en' ? 'Shortcuts' : 'Raccourcis');
+        treeInner.appendChild(sh);
+        const sg = document.createElement('div');
+        sg.className = 'sc-grid';
+        for (const sc of scList) {
+          const sb = document.createElement('button');
+          sb.className = `sc-pill${activeShortcutId === sc.id ? ' active' : ''}`;
+          sb.textContent = getShortcutLabel(sc);
+          sb.onclick = () => applyShortcut(sc);
+          sg.appendChild(sb);
+        }
+        treeInner.appendChild(sg);
+      }
+
+      const soloLbl = currentLang === 'ar' ? 'منفرد' : 'Solo';
+      items.forEach((e, idx) => {
+        const isOn = loadedLayers.has(e.id);
+        const btn = document.createElement('button');
+        btn.className = `tree-btn${isOn ? ' active' : ''}`;
+        btn.style.animationDelay = `${Math.min(idx * 35, 220)}ms`;
+        btn.innerHTML = `<span class="tb-left"><span class="dot" style="background:${dotFor(e)}"></span><span>${escapeHtml(getEntryTitle(e))}</span></span>${e.isStandalone ? `<span class="tag">${soloLbl}</span>` : ''}`;
+        btn.onclick = () => toggleEntry(e);
+        treeInner.appendChild(btn);
+      });
+      treeWrap.classList.add('open');
+    }
+
+    let cranialPanelOpen = false;
+    let activeCranialId = null;
+    const CRANIAL_NERVES = [
+      { num: 1, roman: 'I', fr: 'Nerf olfactif', en: 'Olfactory nerve', role: 'Sensitif · Odorat', match: /olfactory/i },
+      { num: 2, roman: 'II', fr: 'Nerf optique', en: 'Optic nerve', role: 'Sensitif · Vision', match: /optic nerve|optic chiasm|optic tract/i },
+      { num: 3, roman: 'III', fr: 'Nerf oculomoteur', en: 'Oculomotor nerve', role: 'Moteur · Oculomotricité & pupille', match: /oculomotor/i },
+      { num: 4, roman: 'IV', fr: 'Nerf trochléaire', en: 'Trochlear nerve', role: 'Moteur · Muscle oblique supérieur', match: /trochlear/i },
+      { num: 5, roman: 'V', fr: 'Nerf trijumeau', en: 'Trigeminal nerve', role: 'Mixte · Sensibilité face & mastication', match: /trigeminal|ophthalmic nerve|maxillary nerve|mandibular nerve/i },
+      { num: 6, roman: 'VI', fr: 'Nerf abducens', en: 'Abducens nerve', role: 'Moteur · Muscle droit latéral', match: /abducens/i },
+      { num: 7, roman: 'VII', fr: 'Nerf facial', en: 'Facial nerve', role: 'Mixte · Mimique, goût (2/3 ant.) & glandes', match: /facial nerve|chorda tympani/i },
+      { num: 8, roman: 'VIII', fr: 'Nerf vestibulocochléaire', en: 'Vestibulocochlear nerve', role: 'Sensitif · Audition & équilibre', match: /vestibulocochlear|cochlear nerve|vestibular nerve/i },
+      { num: 9, roman: 'IX', fr: 'Nerf glossopharyngien', en: 'Glossopharyngeal nerve', role: 'Mixte · Pharynx, goût (1/3 post.) & parotide', match: /glossopharyngeal/i },
+      { num: 10, roman: 'X', fr: 'Nerf vague', en: 'Vagus nerve', role: 'Mixte · Parasympathique thoraco-abdominal', match: /vagus|recurrent laryngeal/i },
+      { num: 11, roman: 'XI', fr: 'Nerf accessoire', en: 'Accessory nerve', role: 'Moteur · SCM & trapèze', match: /accessory nerve|spinal accessory/i },
+      { num: 12, roman: 'XII', fr: 'Nerf hypoglosse', en: 'Hypoglossal nerve', role: 'Moteur · Muscles de la langue', match: /hypoglossal/i },
+    ];
+
+    async function focusCranialNerve(cn) {
+      activeCranialId = cn ? cn.num : null;
+      activeShortcutId = cn ? `cn_${cn.num}` : 'cn_all';
+      const needFiles = [['squelette.glb', 0.18], ['sys_nerfs.glb', 1.0], ['sys_encephale.glb', 0.65]];
+      const hasOnlyCranial = needFiles.every(([fn]) => Array.from(loadedLayers.values()).some((l) => l.entry.filename.toLowerCase() === fn));
+      if (!hasOnlyCranial) {
+        clearAll();
+        for (const [fn, op] of needFiles) {
+          const e = allEntries.find((x) => !x.folder.startsWith('09_') && x.filename.toLowerCase() === fn);
+          if (e) await ensureLoaded(e, op);
+        }
+      }
+      stripLabel.textContent = cn ? `${cn.roman} · ${cn.fr}` : 'Nerfs crâniens (I–XII)';
+      rebuildCalloutAnchors();
+      syncAllUI();
+
+      const pattern = cn ? cn.match : /olfactory|optic|oculomotor|trochlear|trigeminal|abducens|facial nerve|vestibulocochlear|glossopharyngeal|vagus|accessory nerve|hypoglossal/i;
+      const box = new THREE.Box3();
+      let firstMesh = null;
+      for (const { group } of loadedLayers.values()) {
+        group.traverse((o) => {
+          if (!o.isMesh || !o.visible) return;
+          const nm = cleanName(o.userData.rawName || o.name).name;
+          if (pattern.test(nm)) {
+            if (!firstMesh) firstMesh = o;
+            box.expandByObject(o);
+          }
+        });
+      }
+      if (cn && firstMesh) {
+        selectMesh(firstMesh);
+      } else if (cn) {
+        document.getElementById('icTag').textContent = `NERF CRÂNIEN ${cn.roman}`;
+        document.getElementById('icTitle').textContent = cn.fr;
+        document.getElementById('icSub').textContent = `${cn.en} · ${cn.role}`;
+        const crHint = lessonsFR?.fiches ? 'Aucune fiche détaillée associée à ce nerf crânien.' : 'Lance <b>run_build_lessons_db.bat</b> pour afficher la fiche complète (origine, trajet, rapports, pathologie).';
+        document.getElementById('icBody').innerHTML = `<div class="ic-acc open"><button type="button" class="ic-acc-head"><span class="ic-acc-left"><span class="ic-chev">▸</span><span>Synthèse</span></span></button><div class="ic-acc-body">${cn.role}. ${crHint}</div></div>`;
+        infoCard.style.display = 'block';
+      }
+      if (!box.isEmpty()) {
+        const c = box.getCenter(new THREE.Vector3()), s = box.getSize(new THREE.Vector3());
+        const maxDim = Math.max(s.x, s.y, s.z, 0.08);
+        const dist = (maxDim / (2 * Math.tan((camera.fov * Math.PI) / 360))) * 1.9;
+        animateCamera(new THREE.Vector3(c.x, c.y + maxDim * 0.06, c.z + dist), c, 720);
+      } else {
+        setCameraView('front', 620);
+      }
+    }
+
+    let activeShortcutId = null;
+    const SHORTCUTS = {
+      skeleton: [
+        { id: 'sk_full', label: 'Vue d’ensemble', files: [['squelette.glb', 1]], y: null },
+        { id: 'sk_skull', label: 'Crâne', files: [['squelette.glb', 1]], match: /skull|cranium|mandible|frontal|parietal|temporal|occipital/i },
+        { id: 'sk_spine', label: 'Rachis', files: [['squelette.glb', 1]], match: /vertebra|cervical|thoracic|lumbar|sacrum/i },
+        { id: 'sk_thorax', label: 'Thorax', files: [['squelette.glb', 1]], match: /rib|sternum|clavicle/i },
+        { id: 'sk_pelvis', label: 'Bassin', files: [['squelette.glb', 1]], match: /pelvis|hip bone|ilium|ischium|pubis|sacrum/i },
+      ],
+      muscles: [
+        { id: 'mu_full', label: 'Vue d’ensemble', files: [['squelette.glb', 1], ['muscles_corps.glb', 1]] },
+        { id: 'mu_head', label: 'Tête et cou', files: [['squelette.glb', 0.3], ['muscles_corps.glb', 1]], match: /frontalis|masseter|temporalis|orbicularis|sternocleidomastoid|buccinator|nasalis|platysma/i },
+        { id: 'mu_cuff', label: 'Épaule', files: [['squelette.glb', 0.6], ['muscles_corps.glb', 1]], match: /supraspinatus|infraspinatus|teres minor|subscapularis|deltoid/i },
+        { id: 'mu_torso', label: 'Torse', files: [['squelette.glb', 0.25], ['muscles_corps.glb', 1]], match: /pectoralis|rectus abdominis|latissimus|trapezius|oblique/i },
+        { id: 'mu_leg', label: 'Membre inf.', files: [['squelette.glb', 0.25], ['muscles_corps.glb', 1]], match: /quadriceps|rectus femoris|vastus|gastrocnemius|gluteus|sartorius/i },
+      ],
+      cardio: [
+        { id: 'ca_heart', label: 'Cœur', files: [['squelette.glb', 0.16], ['sys_coeur.glb', 1]], match: /atrium|ventricle|aorta|mitral|tricuspid/i },
+        { id: 'ca_vessels', label: 'Vaisseaux', files: [['squelette.glb', 0.14], ['sys_coeur.glb', 1], ['sys_arteres.glb', 1], ['sys_veines.glb', 1]] },
+        { id: 'ca_head', label: 'Tête et cou', files: [['squelette.glb', 0.16], ['sys_arteres.glb', 1], ['sys_veines.glb', 1]], match: /carotid|jugular|cerebral artery/i },
+      ],
+      cns: [
+        { id: 'cns_all', label: 'Vue d’ensemble', files: [['squelette.glb', 0.2], ['sys_encephale.glb', 1]] },
+        { id: 'cns_brain', label: 'Encéphale', files: [['squelette.glb', 0.16], ['sys_encephale.glb', 1]], match: /frontal|parietal|temporal|occipital|cortex|cerebell/i },
+        { id: 'cns_stem', label: 'Tronc cérébral', files: [['squelette.glb', 0.14], ['sys_encephale.glb', 1]], match: /pons|medulla|midbrain|brainstem|thalamus/i },
+        { id: 'cns_cord', label: 'Moelle spinale', files: [['squelette.glb', 0.2], ['sys_encephale.glb', 1], ['sys_nerfs.glb', 0.8]], match: /spinal cord|cauda equina|dura mater/i },
+      ],
+      pns: [
+        { id: 'pns_all', label: 'Tous les nerfs', files: [['squelette.glb', 0.18], ['sys_nerfs.glb', 1]] },
+        { id: 'pns_cranial', label: 'Nerfs crâniens', files: [['squelette.glb', 0.18], ['sys_encephale.glb', 0.65], ['sys_nerfs.glb', 1]], match: /trigeminal|facial nerve|vagus|optic|oculomotor/i },
+        { id: 'pns_sciatic', label: 'Sciatique', files: [['squelette.glb', 0.2], ['sys_nerfs.glb', 1]], match: /sciatic|femoral nerve|tibial/i },
+      ],
+      respiratory: [
+        { id: 're_all', label: 'Poumons', files: [['squelette.glb', 0.18], ['sys_respiratoire.glb', 0.9]] },
+        { id: 're_trachea', label: 'Trachée', files: [['squelette.glb', 0.15], ['sys_respiratoire.glb', 0.9]], match: /trachea|larynx|bronch/i },
+      ],
+      digestive: [
+        { id: 'di_all', label: 'Vue d’ensemble', files: [['squelette.glb', 0.14], ['sys_digestif.glb', 1]] },
+        { id: 'di_liver', label: 'Foie', files: [['squelette.glb', 0.14], ['sys_digestif.glb', 1]], match: /liver|gallbladder|hepatic/i },
+        { id: 'di_stomach', label: 'Estomac', files: [['squelette.glb', 0.14], ['sys_digestif.glb', 1]], match: /stomach|pancreas|spleen/i },
+      ],
+      urogenital: [
+        { id: 'ur_kidneys', label: 'Reins', files: [['squelette.glb', 0.16], ['sys_urinaire.glb', 1]], match: /kidney|ureter|bladder/i },
+      ],
+      endocrine: [
+        { id: 'en_all', label: 'Vue d’ensemble', files: [['squelette.glb', 0.18], ['sys_endocrine.glb', 1]] },
+        { id: 'en_thyroid', label: 'Thyroïde', files: [['squelette.glb', 0.18], ['sys_endocrine.glb', 1]], match: /thyroid|parathyroid/i },
+        { id: 'en_adrenal', label: 'Surrénales', files: [['squelette.glb', 0.18], ['sys_endocrine.glb', 1]], match: /adrenal|suprarenal/i },
+      ],
+    };
+
+    async function applyShortcut(sc) {
+      activeShortcutId = sc.id;
+      clearAll();
+      for (const [fn, op] of sc.files) {
+        const e = allEntries.find((x) => !x.folder.startsWith('09_') && x.filename.toLowerCase() === fn.toLowerCase());
+        if (e) await ensureLoaded(e, op);
+      }
+      stripLabel.textContent = sc.label;
+      rebuildCalloutAnchors();
+      syncAllUI();
+      if (sc.match) {
+        const box = new THREE.Box3();
+        for (const { group } of loadedLayers.values()) {
+          group.traverse((o) => {
+            if (!o.isMesh || !o.visible) return;
+            const nm = cleanName(o.userData.rawName || o.name).name;
+            if (sc.match.test(nm)) box.expandByObject(o);
+          });
+        }
+        if (!box.isEmpty()) {
+          const c = box.getCenter(new THREE.Vector3()), s = box.getSize(new THREE.Vector3());
+          const maxDim = Math.max(s.x, s.y, s.z, 0.12);
+          const dist = (maxDim / (2 * Math.tan((camera.fov * Math.PI) / 360))) * 1.65;
+          animateCamera(new THREE.Vector3(c.x, c.y + maxDim * 0.05, c.z + dist), c, 720);
+          return;
+        }
+      }
+      setCameraView('front', 620);
+    }
+
+    function syncQuickSlider() {
+      const skel = Array.from(loadedLayers.values()).find((l) => l.entry.filename === 'squelette.glb');
+      const target = skel || Array.from(loadedLayers.values())[0];
+      if (!target) {
+        quickSliderName.textContent = currentLang === 'ar' ? 'الطبقة' : (currentLang === 'en' ? 'Layer' : 'Calque');
+        quickSlider.value = '1';
+        quickSliderPct.textContent = '—';
+        quickSlider.disabled = true;
+        return;
+      }
+      quickSlider.disabled = false;
+      quickSliderName.textContent = skel
+        ? (currentLang === 'ar' ? 'العظام' : (currentLang === 'en' ? 'Bones' : 'Os'))
+        : getEntryTitle(target.entry).split(' ')[0];
+      quickSlider.value = String(target.opacity);
+      quickSliderPct.textContent = `${Math.round(target.opacity * 100)} %`;
+      quickSlider.oninput = () => {
+        const v = parseFloat(quickSlider.value);
+        target.opacity = v; target.displayOpacity = v;
+        quickSliderPct.textContent = `${Math.round(v * 100)} %`;
+        applyOpWire(target.group, v, wireframeOn);
+        renderActiveLayers();
+      };
+    }
+
+    function renderActiveLayers() {
+      const cntEl = document.getElementById('activeLayersCount');
+      if (cntEl) cntEl.textContent = String(loadedLayers.size);
+      activeLayersBody.innerHTML = '';
+      for (const l of loadedLayers.values()) {
+        const r = document.createElement('div');
+        r.className = 'act-row';
+        const rmTitle = currentLang === 'ar' ? 'إزالة' : (currentLang === 'en' ? 'Remove' : 'Retirer');
+        r.innerHTML = `<span class="dot" style="background:${dotFor(l.entry)}"></span><label>${escapeHtml(getEntryTitle(l.entry))}</label><input type="range" min="0.05" max="1" step="0.05" value="${l.opacity}"><button class="rm" title="${rmTitle}">&times;</button>`;
+        r.querySelector('input').oninput = (ev) => {
+          const v = parseFloat(ev.target.value);
+          l.opacity = v; l.displayOpacity = v;
+          applyOpWire(l.group, v, wireframeOn);
+          syncQuickSlider();
+        };
+        r.querySelector('.rm').onclick = () => { removeLayerSmooth(l.entry.id); syncAllUI(); };
+        activeLayersBody.appendChild(r);
+      }
+    }
+
+    function syncChips() {
+      document.querySelectorAll('[data-chip]').forEach((btn) => {
+        const fn = btn.dataset.chip.toLowerCase();
+        const isOn = Array.from(loadedLayers.values()).some((l) => l.entry.filename.toLowerCase() === fn);
+        btn.classList.toggle('active', isOn);
+      });
+    }
+
+    function updateListCount() {
+      let c = 0;
+      for (const { group } of loadedLayers.values()) group.traverse((o) => { if (o.isMesh) c++; });
+      const el = document.getElementById('listCount');
+      if (el) el.textContent = String(c);
+    }
+
+    function syncAllUI() {
+      syncChips();
+      renderSystemPills();
+      renderTree();
+      syncQuickSlider();
+      renderActiveLayers();
+      updateListCount();
+      if (document.getElementById('listModal')?.classList.contains('open')) renderListModal();
+    }
+
+    // Leader-line callout labels (PERSISTENT DOM — zero flickering, zero 60fps recreation!)
+    function makeAnchorObj(mesh, label) {
+      const box = new THREE.Box3().setFromObject(mesh);
+      const center = box.isEmpty() ? new THREE.Vector3() : box.getCenter(new THREE.Vector3());
+      const pill = document.createElement('div');
+      pill.className = 'callout-pill' + (mesh === selectedMesh ? ' selected' : '');
+      pill.textContent = label;
+      pill.onclick = () => { selectMesh(mesh); focusObject(mesh); };
+      calloutLabels.appendChild(pill);
+
+      const line = document.createElementNS('http://www.w3.org/2000/svg', 'line');
+      line.setAttribute('stroke-width', '1.25');
+      calloutSvg.appendChild(line);
+
+      const dot = document.createElementNS('http://www.w3.org/2000/svg', 'circle');
+      dot.setAttribute('r', '3.8');
+      dot.setAttribute('fill', '#e8cd72');
+      calloutSvg.appendChild(dot);
+
+      return { mesh, label, center, pill, line, dot };
+    }
+
+    function rebuildCalloutAnchors() {
+      calloutSvg.innerHTML = '';
+      calloutLabels.innerHTML = '';
+      calloutAnchors = [];
+      if (selectedMesh && selectedMesh.visible) {
+        const rawClean = cleanName(selectedMesh.userData.rawName || selectedMesh.name).name;
+        const label = getLocalizedName(rawClean);
+        calloutAnchors.push(makeAnchorObj(selectedMesh, label));
+        return;
+      }
+      const seen = new Set();
+      for (const { group } of loadedLayers.values()) {
+        group.traverse((o) => {
+          if (!o.isMesh || !o.visible || calloutAnchors.length >= 6) return;
+          const { name } = cleanName(o.userData.rawName || o.name);
+          if (seen.has(name)) return;
+          if (/(Supraspinatus|Infraspinatus|Teres minor|Deltoid|Biceps brachii|Pectoralis major|Femur|Mandible|Humerus|Clavicle|Sternum|Left atrium|Aorta|Liver|Stomach|Spleen|Cerebellum|Scapula)/i.test(name)) {
+            seen.add(name);
+            calloutAnchors.push(makeAnchorObj(o, getLocalizedName(name)));
+          }
+        });
+      }
+    }
+
+    const tmpProj = new THREE.Vector3();
+    function updateCallouts() {
+      if (!labelsOn || !calloutAnchors.length) {
+        calloutSvg.style.display = 'none';
+        calloutLabels.style.display = 'none';
+        return;
+      }
+      calloutSvg.style.display = 'block';
+      calloutLabels.style.display = 'block';
+      const w = window.innerWidth, h = window.innerHeight;
+      const strokeColor = document.body.classList.contains('light') ? 'rgba(166,130,28,0.82)' : 'rgba(232,205,114,0.78)';
+      const left = [], right = [];
+      for (const a of calloutAnchors) {
+        if (!a.mesh.visible) {
+          a.pill.style.display = 'none'; a.line.style.display = 'none'; a.dot.style.display = 'none';
+          continue;
+        }
+        tmpProj.copy(a.center).project(camera);
+        if (tmpProj.z < -1 || tmpProj.z > 1) {
+          a.pill.style.display = 'none'; a.line.style.display = 'none'; a.dot.style.display = 'none';
+          continue;
+        }
+        a.pill.style.display = 'block'; a.line.style.display = 'block'; a.dot.style.display = 'block';
+        const sx = (tmpProj.x * 0.5 + 0.5) * w;
+        const sy = (-tmpProj.y * 0.5 + 0.5) * h;
+        (sx < w * 0.54 ? left : right).push({ a, sx, sy });
+      }
+      const positionSide = (items, isLeft) => {
+        items.sort((x, y) => x.sy - y.sy);
+        let prevY = 140;
+        for (const it of items) {
+          let ly = Math.max(it.sy, prevY + 38, 175);
+          ly = Math.min(ly, h - 76);
+          prevY = ly;
+          const p = it.a.pill;
+          p.style.top = `${ly}px`;
+          if (isLeft) { p.style.left = '292px'; p.style.right = 'auto'; }
+          else { p.style.right = '22px'; p.style.left = 'auto'; }
+          const xEnd = isLeft ? 292 + p.offsetWidth : w - 22 - p.offsetWidth;
+          it.a.line.setAttribute('x1', xEnd);
+          it.a.line.setAttribute('y1', ly);
+          it.a.line.setAttribute('x2', it.sx);
+          it.a.line.setAttribute('y2', it.sy);
+          it.a.line.setAttribute('stroke', strokeColor);
+          it.a.dot.setAttribute('cx', it.sx);
+          it.a.dot.setAttribute('cy', it.sy);
+        }
+      };
+      positionSide(left, true);
+      positionSide(right, false);
+    }
+
+    function setCameraView(dir = 'front', dur = 580) {
+      document.querySelectorAll('[data-view]').forEach((b) => b.classList.toggle('active', b.dataset.view === dir));
+      const box = new THREE.Box3();
+      for (const { group } of loadedLayers.values()) group.traverse((o) => { if (o.isMesh && o.visible) box.expandByObject(o); });
+      if (box.isEmpty()) return;
+      const c = box.getCenter(new THREE.Vector3()), s = box.getSize(new THREE.Vector3());
+      const maxDim = Math.max(s.x, s.y, s.z, 0.08);
+      const dist = (maxDim / (2 * Math.tan((camera.fov * Math.PI) / 360))) * 1.24;
+      const pos = new THREE.Vector3(c.x, c.y + maxDim * 0.04, c.z + dist);
+      if (dir === 'back') pos.set(c.x, c.y + maxDim * 0.04, c.z - dist);
+      else if (dir === 'left') pos.set(c.x - dist, c.y + maxDim * 0.04, c.z);
+      else if (dir === 'right') pos.set(c.x + dist, c.y + maxDim * 0.04, c.z);
+      camera.near = Math.max(0.001, dist / 250); camera.far = dist * 40; camera.updateProjectionMatrix();
+      animateCamera(pos, c, dur);
+    }
+
+    function focusObject(obj) {
+      const box = new THREE.Box3().setFromObject(obj);
+      if (box.isEmpty()) return;
+      const c = box.getCenter(new THREE.Vector3()), s = box.getSize(new THREE.Vector3());
+      const dist = (Math.max(s.x, s.y, s.z, 0.04) / (2 * Math.tan((camera.fov * Math.PI) / 360))) * 2.2;
+      const dir = camera.position.clone().sub(controls.target).normalize();
+      if (dir.lengthSq() < 0.01) dir.set(0, 0.08, 1);
+      animateCamera(c.clone().addScaledVector(dir, dist), c, 750);
+    }
+
+    function formatAccVal(val) {
+      if (Array.isArray(val)) {
+        return `<ul>${val.map((x) => `<li>${typeof x === 'object' ? fmtMd(x.text || x.label || x.title || JSON.stringify(x)) : fmtMd(x)}</li>`).join('')}</ul>`;
+      }
+      if (val && typeof val === 'object') {
+        return `<div>${fmtMd(val.text || val.desc || val.description || Object.values(val).filter((v) => typeof v === 'string').join(' · '))}</div>`;
+      }
+      return `<div>${fmtMd(String(val))}</div>`;
+    }
+
+    function isHashId(str) {
+      if (typeof str !== 'string') return true;
+      const t = str.trim();
+      if (t.length < 2) return true;
+      return /^[a-z0-9]{6,14}$/i.test(t) && /\d/.test(t) && !/\s/.test(t);
+    }
+
+    function pickDisplayTitle(extra, fallbackName, lang = currentLang) {
+      if (lang === 'ar') {
+        const i18n = getI18nEntry(fallbackName);
+        if (i18n?.ar) return i18n.ar;
+        for (const c of [extra?.nom_ar, extra?.ar, extra?.nom]) {
+          if (typeof c === 'string' && c.trim() && !isHashId(c)) return c.trim();
+        }
+        return i18n?.fr || fallbackName;
+      }
+      if (lang === 'en') {
+        const i18n = getI18nEntry(fallbackName);
+        if (i18n?.en) return i18n.en;
+        for (const c of [extra?.nom_en, extra?.en]) {
+          if (typeof c === 'string' && c.trim() && !isHashId(c)) return c.trim();
+        }
+        return fallbackName;
+      }
+      const candidates = [extra?.nom_fr, extra?.fr, extra?.nom, getI18nEntry(fallbackName)?.fr, extra?.name];
+      for (const c of candidates) {
+        if (typeof c === 'string' && c.trim() && !isHashId(c)) return c.trim();
+      }
+      return fallbackName;
+    }
+
+    function selectMesh(mesh) {
+      if (selectedMesh?.material?.emissive) selectedMesh.material.emissive.setHex(0x000000);
+      selectedMesh = mesh;
+      rebuildCalloutAnchors();
+      if (!mesh) { infoCard.style.display = 'none'; syncIsolateBtn(); return; }
+      if (mesh.material?.emissive) mesh.material.emissive.setHex(0x5c4a12);
+      syncIsolateBtn();
+      const { name, side } = cleanName(mesh.userData.rawName || mesh.name);
+      const extra = lookupFiche(name);
+      const u = tUI();
+      const displayTitle = pickDisplayTitle(extra, name);
+      const sideLoc = getLocalizedSide(side);
+      const i18n = getI18nEntry(name);
+      const subAlt = currentLang === 'ar' ? (i18n?.fr || name) : (currentLang === 'fr' && displayTitle !== name ? name : (i18n?.la || ''));
+      document.getElementById('icTag').textContent = (extra?.type ? `${extra.type.toUpperCase()} · ` : '') + (mesh.userData.entryTitle || (currentLang === 'ar' ? 'التشريح' : (currentLang === 'en' ? 'Anatomy' : 'Anatomie')));
+      document.getElementById('icTitle').textContent = displayTitle;
+      document.getElementById('icSub').textContent = subAlt && subAlt !== displayTitle ? `${subAlt} · ${sideLoc}` : sideLoc;
+
+      let html = '';
+      if (extra) {
+        const summary = extra.resume || extra.description || extra.desc || '';
+        if (summary) html += `<p class="ic-summary">${fmtMd(summary)}</p>`;
+
+        const ytLinks = extra.extraits || extra.videos || [];
+        if (Array.isArray(ytLinks) && ytLinks.length) {
+          html += `<div class="ic-video-pill"><span class="ic-vp-left"><span class="ic-play">▶</span><span>En vidéo · Pr Olivier Trost</span></span><span class="ic-badge">${ytLinks.length}</span></div>`;
+        }
+
+        const pearls = Array.isArray(extra.perles) ? extra.perles : (extra.pearls || []);
+        if (pearls && pearls.length) {
+          html += `<div class="ic-pearl-banner"><span>${escapeHtml(u.pearls)}</span><span>${pearls.length} · EDN ▸</span></div>`;
+          html += `<div class="ic-acc open">
+            <button type="button" class="ic-acc-head">
+              <span class="ic-acc-left"><span class="ic-chev">▸</span><span>${escapeHtml(u.pearls)}</span></span>
+              <span class="ic-acc-meta">${pearls.length}</span>
+            </button>
+            <div class="ic-acc-body">${formatAccVal(pearls)}</div>
+          </div>`;
+        }
+
+        const sc = u.sec;
+        const sections = [
+          [sc.situation, extra.situation, false],
+          [sc.morphology, extra.morphologie || extra.forme || extra.shape, false],
+          [sc.origin, extra.origine || extra.origin, false],
+          [sc.course, extra.trajet, false],
+          [sc.insertions, extra.insertions || extra.insertion, false],
+          [sc.constitution, extra.constitution, false],
+          [sc.relations, extra.rapports, false],
+          [sc.branches, extra.branches, false],
+          [sc.tributaries, extra.affluents, false],
+          [sc.efferents, extra.efferences, false],
+          [sc.termination, extra.terminaison, false],
+          [sc.territory, extra.territoire, false],
+          [sc.connections, extra.connexions, false],
+          [sc.vascularization, extra.vascularisation, false],
+          [sc.innervation, extra.innervation, false],
+          [sc.lymphatics, extra.lymphatiques, false],
+          [sc.function, extra.fonction || extra.action || extra.actions, true],
+          [sc.variants, extra.variantes, false],
+          [sc.imaging, extra.imagerie || extra.imaging, false],
+          [sc.pathology, extra.pathologie || extra.clinique || extra.edn || extra.externat, false],
+        ];
+
+        for (const [title, val, startOpen] of sections) {
+          if (!val || (Array.isArray(val) && !val.length)) continue;
+          html += `<div class="ic-acc${startOpen ? ' open' : ''}">
+            <button type="button" class="ic-acc-head">
+              <span class="ic-acc-left"><span class="ic-chev">▸</span><span>${escapeHtml(title)}</span></span>
+            </button>
+            <div class="ic-acc-body">${formatAccVal(val)}</div>
+          </div>`;
+        }
+
+        if (extra.memo) {
+          html += `<div class="ic-memo"><b>${escapeHtml(u.memo)}</b>${fmtMd(extra.memo)}</div>`;
+        }
+
+        if (Array.isArray(ytLinks) && ytLinks.length) {
+          html += `<div class="ic-acc open"><button type="button" class="ic-acc-head"><span class="ic-acc-left"><span class="ic-chev">▸</span><span>${escapeHtml(u.relatedClips)}</span></span><span class="ic-acc-meta">${ytLinks.length}</span></button><div class="ic-acc-body">`;
+          for (const v of ytLinks.slice(0, 8)) {
+            const url = typeof v === 'string' ? v : (v.url || '#');
+            const label = typeof v === 'string' ? 'Voir l’extrait' : (v.titre || v.title || v.label || 'Voir l’extrait');
+            const dur = (typeof v === 'object' && v.duration) ? v.duration : ((typeof v === 'object' && v.start) ? `${Math.floor(v.start / 60)}:${String(v.start % 60).padStart(2, '0')}` : '');
+            html += `<a class="ic-yt-item" href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer"><span>▶ ${escapeHtml(label)}</span><span class="ic-acc-meta">${escapeHtml(dur)}</span></a>`;
+          }
+          html += `</div></div>`;
+        }
+
+        const metaBits = [
+          [currentLang === 'ar' ? 'الاسم العلمي اللاتيني' : 'Latin', extra.la || i18n?.la],
+          [currentLang === 'ar' ? 'الفرنسية' : 'AR', currentLang === 'ar' ? (i18n?.fr || '') : (i18n?.ar || '')],
+        ].filter(([, v]) => Boolean(v));
+        for (const [lbl, val] of metaBits) html += `<div class="ic-row"><b>${escapeHtml(lbl)}</b>${escapeHtml(val)}</div>`;
+      } else {
+        const activeDb = getActiveLessons();
+        html += `<div class="ic-acc open">
+          <button type="button" class="ic-acc-head">
+            <span class="ic-acc-left"><span class="ic-chev">▸</span><span>${escapeHtml(u.anatomySheet)}</span></span>
+            <span class="ic-acc-meta">${escapeHtml(u.offline)}</span>
+          </button>
+          <div class="ic-acc-body">
+            <div>${escapeHtml(u.sourceLayer)}<b>${escapeHtml(mesh.userData.entryFilename || 'GLB')}</b></div>
+            ${activeDb?.fiches
+              ? `<div style="margin-top:6px;opacity:0.78;">${currentLang === 'ar' ? 'القاعدة العلمية محملة.' : (currentLang === 'en' ? 'Database loaded.' : 'Base française chargée.')} (${activeDb.meta?.total_structures || Object.keys(activeDb.fiches).length})</div>`
+              : `<div style="margin-top:6px;opacity:0.78;">Lance <b>run_build_lessons_db.bat</b> une fois pour charger toutes les fiches A–Z (FR / AR / EN).</div>`}
+          </div>
+        </div>`;
+      }
+
+      const bodyEl = document.getElementById('icBody');
+      bodyEl.innerHTML = html;
+      bodyEl.querySelectorAll('.ic-acc-head').forEach((btn) => {
+        btn.onclick = () => btn.parentElement.classList.toggle('open');
+      });
+      infoCard.style.display = 'block';
+    }
+
+    // Central Structure List & Filter Modal (#listModal)
+    const listModal = document.getElementById('listModal');
+    const lmSearch = document.getElementById('lmSearch');
+    const lmCats = document.getElementById('lmCats');
+    const lmList = document.getElementById('lmList');
+    let lmScope = 'scene';
+    let lmCatFilter = 'all';
+
+    function toggleListModal(force) {
+      const open = typeof force === 'boolean' ? force : !listModal.classList.contains('open');
+      listModal.classList.toggle('open', open);
+      document.getElementById('btnListModal')?.classList.toggle('active', open);
+      if (open) { renderListModal(); lmSearch.focus(); }
+    }
+
+    function renderListModal() {
+      const q = lmSearch.value.trim().toLowerCase();
+      let pool = [];
+      const counts = new Map();
+
+      if (lmScope === 'all' && structuresDB?.systems) {
+        for (const [key, sys] of Object.entries(structuresDB.systems)) {
+          counts.set(sys.title, (counts.get(sys.title) || 0) + sys.structures.length);
+          for (const st of sys.structures) pool.push({ name: st.name, side: st.side, layerTitle: sys.title, entryId: key, raw: st.raw, dot: '#e8cd72', mesh: null });
+        }
+      } else {
+        for (const l of loadedLayers.values()) {
+          const lt = l.entry.title;
+          const dot = dotFor(l.entry);
+          l.group.traverse((o) => {
+            if (!o.isMesh) return;
+            const { name, side } = cleanName(o.userData.rawName || o.name);
+            if (lmScope === 'region' && activeShortcutId) {
+              const allSc = Object.values(SHORTCUTS).flat();
+              const sc = allSc.find((x) => x.id === activeShortcutId);
+              if (sc?.match && !sc.match.test(name)) return;
+            }
+            counts.set(lt, (counts.get(lt) || 0) + 1);
+            pool.push({ name, side, layerTitle: lt, entryId: l.entry.id, raw: o.userData.rawName || o.name, dot, mesh: o });
+          });
+        }
+      }
+
+      lmCats.innerHTML = '';
+      const allBtn = document.createElement('button');
+      allBtn.className = `lm-cat${lmCatFilter === 'all' ? ' active' : ''}`;
+      allBtn.textContent = `Tout ${pool.length}`;
+      allBtn.onclick = () => { lmCatFilter = 'all'; renderListModal(); };
+      lmCats.appendChild(allBtn);
+      for (const [lt, cnt] of counts.entries()) {
+        const b = document.createElement('button');
+        b.className = `lm-cat${lmCatFilter === lt ? ' active' : ''}`;
+        b.innerHTML = `${lt} <span style="opacity:0.7">${cnt}</span>`;
+        b.onclick = () => { lmCatFilter = lt; renderListModal(); };
+        lmCats.appendChild(b);
+      }
+
+      const filtered = pool.filter((item) => {
+        if (lmCatFilter !== 'all' && item.layerTitle !== lmCatFilter) return false;
+        if (q && !item.name.toLowerCase().includes(q)) return false;
+        return true;
+      }).sort((a, b) => a.name.localeCompare(b.name)).slice(0, 220);
+
+      lmList.innerHTML = filtered.length ? '' : '<div class="lm-row"><div class="lm-row-sub">Aucune structure trouvée</div></div>';
+      for (const item of filtered) {
+        const row = document.createElement('div');
+        row.className = `lm-row${item.mesh && !item.mesh.visible ? ' hidden-mesh' : ''}`;
+        row.innerHTML = `<div class="lm-row-main"><div class="lm-row-name">${item.name}</div><div class="lm-row-sub">${item.layerTitle} · ${item.side}</div></div>${item.mesh ? `<button class="lm-eye" title="Afficher/Masquer">${item.mesh.visible ? '👁' : '🚫'}</button>` : ''}`;
+        row.querySelector('.lm-row-main').onclick = async () => {
+          toggleListModal(false);
+          if (item.mesh) {
+            item.mesh.visible = true; hiddenMeshes.delete(item.mesh);
+            selectMesh(item.mesh); focusObject(item.mesh);
+          } else {
+            const e = allEntries.find((x) => x.id === item.entryId);
+            if (!e) return;
+            if (e.isStandalone) clearAll();
+            const grp = await ensureLoaded(e, 1.0);
+            syncAllUI();
+            let target = null;
+            grp.traverse((o) => { if (o.isMesh && o.userData.rawName === item.raw) target = o; });
+            if (target) { target.visible = true; hiddenMeshes.delete(target); selectMesh(target); focusObject(target); }
+          }
+        };
+        const eye = row.querySelector('.lm-eye');
+        if (eye && item.mesh) {
+          eye.onclick = (ev) => {
+            ev.stopPropagation();
+            item.mesh.visible = !item.mesh.visible;
+            if (!item.mesh.visible) hiddenMeshes.add(item.mesh); else hiddenMeshes.delete(item.mesh);
+            hiddenCount.textContent = `${hiddenMeshes.size} masquée${hiddenMeshes.size > 1 ? 's' : ''}`;
+            hiddenBanner.style.display = hiddenMeshes.size ? 'flex' : 'none';
+            renderListModal();
+          };
+        }
+        lmList.appendChild(row);
+      }
+    }
+
+    document.getElementById('btnListModal').onclick = () => toggleListModal();
+    document.getElementById('lmClose').onclick = () => toggleListModal(false);
+    lmSearch.addEventListener('input', renderListModal);
+    document.querySelectorAll('.lm-scope-btn').forEach((b) => {
+      b.onclick = () => {
+        document.querySelectorAll('.lm-scope-btn').forEach((x) => x.classList.toggle('active', x === b));
+        lmScope = b.dataset.scope;
+        lmCatFilter = 'all';
+        renderListModal();
+      };
+    });
+    window.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        if (listModal.classList.contains('open')) toggleListModal(false);
+        else if (infoCard.style.display === 'block') selectMesh(null);
+      }
+    });
+
+    async function applyPreset(name) {
+      document.querySelectorAll('[data-preset]').forEach((b) => b.classList.toggle('active', b.dataset.preset === name));
+      clearAll();
+      const find = (fn) => allEntries.find((e) => !e.folder.startsWith('09_') && !e.isStandalone && fn(e.filename.toLowerCase()));
+      let plan = [], label = 'Vue 3D';
+      if (name === 'skeleton') { label = 'Squelette'; activeSystemId = 'skeleton'; plan = [[find((f) => f === 'squelette.glb'), 1.0]]; }
+      else if (name === 'skel_muscles') { label = 'Squelette & Muscles'; activeSystemId = 'muscles'; plan = [[find((f) => f === 'squelette.glb'), 1.0], [find((f) => f === 'muscles_corps.glb'), 1.0]]; }
+      else if (name === 'vascular') { label = 'Cardio-vasculaire'; activeSystemId = 'cardio'; plan = [[find((f) => f === 'squelette.glb'), 0.16], [find((f) => f === 'sys_coeur.glb'), 1.0], [find((f) => f === 'sys_arteres.glb'), 1.0], [find((f) => f === 'sys_veines.glb'), 1.0]]; }
+      else if (name === 'nervous') { label = 'Système nerveux'; activeSystemId = 'cns'; plan = [[find((f) => f === 'squelette.glb'), 0.16], [find((f) => f === 'sys_encephale.glb'), 1.0], [find((f) => f === 'sys_nerfs.glb'), 1.0]]; }
+      else if (name === 'organs') { label = 'Organes internes'; activeSystemId = 'digestive'; plan = [[find((f) => f === 'squelette.glb'), 0.14], [find((f) => f === 'sys_coeur.glb'), 1.0], [find((f) => f === 'sys_respiratoire.glb'), 0.72], [find((f) => f === 'sys_digestif.glb'), 1.0], [find((f) => f === 'sys_urinaire.glb'), 1.0]]; }
+      else if (name === 'full') { label = 'Corps entier'; activeSystemId = 'muscles'; plan = [[find((f) => f === 'squelette.glb'), 1.0], [find((f) => f === 'muscles_corps.glb'), 0.25], [find((f) => f === 'sys_coeur.glb'), 1.0], [find((f) => f === 'sys_arteres.glb'), 1.0], [find((f) => f === 'sys_veines.glb'), 1.0], [find((f) => f === 'sys_nerfs.glb'), 0.92], [find((f) => f === 'sys_encephale.glb'), 1.0], [find((f) => f === 'sys_respiratoire.glb'), 0.62], [find((f) => f === 'sys_digestif.glb'), 0.88]]; }
+      stripLabel.textContent = label;
+      for (const [e, op] of plan.filter(([x]) => Boolean(x))) await ensureLoaded(e, op);
+      rebuildCalloutAnchors();
+      syncAllUI();
+      if (clipOn) updateClipPlane();
+      setCameraView('front', 600);
+      statusEl.textContent = `${loadedLayers.size} calque${loadedLayers.size > 1 ? 's' : ''} actif${loadedLayers.size > 1 ? 's' : ''}`;
+    }
+
+    document.querySelectorAll('[data-chip]').forEach((btn) => btn.onclick = () => {
+      const e = allEntries.find((x) => !x.folder.startsWith('09_') && x.filename.toLowerCase() === btn.dataset.chip.toLowerCase());
+      if (e) toggleEntry(e);
+    });
+    document.getElementById('btnLabels').onclick = (e) => { labelsOn = !labelsOn; e.target.classList.toggle('gold-active', labelsOn); updateCallouts(); };
+    document.getElementById('btnDrawer').onclick = () => document.getElementById('sidebar').classList.toggle('closed');
+    document.getElementById('btnCollapseSide').onclick = () => document.getElementById('sidebar').classList.add('closed');
+    document.getElementById('activeLayersHead').onclick = () => {
+      const open = activeLayersBody.classList.toggle('open');
+      activeLayersArrow.textContent = open ? '▾' : '›';
+    };
+    document.getElementById('btnWire').onclick = (e) => {
+      wireframeOn = !wireframeOn;
+      for (const l of loadedLayers.values()) applyOpWire(l.group, l.displayOpacity, wireframeOn);
+      e.target.style.borderColor = wireframeOn ? 'var(--gold)' : '';
+    };
+    document.getElementById('btnTheme').onclick = (e) => {
+      const dark = document.body.classList.toggle('dark');
+      e.target.textContent = dark ? '☀' : '☾';
+      groundShadowMat.opacity = dark ? 1.0 : 0.4;
+    };
+    document.querySelectorAll('[data-preset]').forEach((b) => b.onclick = () => applyPreset(b.dataset.preset));
+    document.querySelectorAll('[data-view]').forEach((b) => b.onclick = () => setCameraView(b.dataset.view));
+
+    window.addEventListener('keydown', (e) => {
+      if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); searchInput.focus(); }
+    });
+    searchInput.addEventListener('input', () => {
+      const q = searchInput.value.trim().toLowerCase();
+      if (!q || !structuresDB) { searchResults.style.display = 'none'; return; }
+      const hits = [];
+      for (const [key, sys] of Object.entries(structuresDB.systems)) {
+        for (const st of sys.structures) {
+          const i18n = getI18nEntry(st.name);
+          const dispFr = i18n?.fr || getLocalizedName(st.name, 'fr');
+          const dispAr = i18n?.ar || getLocalizedName(st.name, 'ar');
+          const dispEn = i18n?.en || st.name;
+          const dispLa = i18n?.la || '';
+          const haystack = `${st.name} ${dispFr} ${dispAr} ${dispEn} ${dispLa}`.toLowerCase();
+          if (haystack.includes(q)) {
+            const primary = currentLang === 'ar' ? dispAr : (currentLang === 'en' ? dispEn : dispFr);
+            const secondary = currentLang === 'ar'
+              ? (dispFr !== primary ? dispFr : dispEn)
+              : (currentLang === 'en' ? dispLa : (dispEn !== primary ? dispEn : dispLa));
+            hits.push({ key, sys, st, primary, secondary });
+            if (hits.length >= 25) break;
+          }
+        }
+        if (hits.length >= 25) break;
+      }
+      searchResults.innerHTML = hits.length ? '' : `<div class="sr-item"><div class="sr-sub">${escapeHtml(tUI().noResult)}</div></div>`;
+      for (const h of hits) {
+        const d = document.createElement('div'); d.className = 'sr-item';
+        const subBits = [h.secondary && h.secondary !== h.primary ? h.secondary : '', h.sys.title, getLocalizedSide(h.st.side)].filter(Boolean).join(' · ');
+        d.innerHTML = `<div class="sr-name">${escapeHtml(h.primary)}</div><div class="sr-sub">${escapeHtml(subBits)}</div>`;
+        d.onclick = async () => {
+          searchResults.style.display = 'none';
+          const e = allEntries.find((x) => x.id === h.key);
+          if (!e) return;
+          if (e.isStandalone) clearAll();
+          if (SEX_GROUP.has(e.filename.toLowerCase())) {
+            for (const [id, l] of Array.from(loadedLayers.entries())) if (SEX_GROUP.has(l.entry.filename.toLowerCase()) && l.entry.filename !== e.filename) removeLayerSmooth(id);
+          }
+          const grp = await ensureLoaded(e, 1.0);
+          syncAllUI();
+          let target = null;
+          grp.traverse((o) => { if (o.isMesh && o.userData.rawName === h.st.raw) target = o; });
+          if (target) { target.visible = true; hiddenMeshes.delete(target); selectMesh(target); focusObject(target); }
+        };
+        searchResults.appendChild(d);
+      }
+      searchResults.style.display = 'block';
+    });
+    document.addEventListener('click', (e) => {
+      if (!document.getElementById('searchWrap').contains(e.target)) searchResults.style.display = 'none';
+    });
+
+    const raycaster = new THREE.Raycaster(), pointer = new THREE.Vector2();
+    const survolEl = document.getElementById('survol');
+    const survolName = document.getElementById('survolName');
+    const survolSub = document.getElementById('survolSub');
+    const dissectBar = document.getElementById('dissectBar');
+    const dissectCount = document.getElementById('dissectCount');
+    const clipPanel = document.getElementById('clipPanel');
+    const clipSlider = document.getElementById('clipSlider');
+    const clipPct = document.getElementById('clipPct');
+    let dx = 0, dy = 0, isDragging = false;
+
+    function syncHiddenUI() {
+      const n = hiddenMeshes.size;
+      hiddenCount.textContent = `${n} masquée${n > 1 ? 's' : ''}`;
+      hiddenBanner.style.display = n ? 'flex' : 'none';
+      const d = dissectStack.length;
+      dissectCount.textContent = `${d} retirée${d > 1 ? 's' : ''}`;
+    }
+
+    function applyClippingToAll() {
+      const planes = clipOn ? [clipPlane] : [];
+      for (const { group } of loadedLayers.values()) {
+        group.traverse((o) => {
+          if (o.isMesh && o.material) { o.material.clippingPlanes = planes; o.material.needsUpdate = true; }
+        });
+      }
+    }
+
+    function updateClipPlane() {
+      const box = new THREE.Box3();
+      for (const { group } of loadedLayers.values()) group.traverse((o) => { if (o.isMesh && o.visible) box.expandByObject(o); });
+      if (box.isEmpty()) return;
+      const t = parseFloat(clipSlider.value);
+      clipPct.textContent = `${Math.round(t * 100)} %`;
+      const sgn = clipFlip ? -1 : 1;
+      if (clipAxis === 'axial') {
+        const y = THREE.MathUtils.lerp(box.min.y, box.max.y, t);
+        clipPlane.normal.set(0, -sgn, 0);
+        clipPlane.constant = sgn * y;
+      } else if (clipAxis === 'coronal') {
+        const z = THREE.MathUtils.lerp(box.min.z, box.max.z, t);
+        clipPlane.normal.set(0, 0, -sgn);
+        clipPlane.constant = sgn * z;
+      } else {
+        const x = THREE.MathUtils.lerp(box.min.x, box.max.x, t);
+        clipPlane.normal.set(-sgn, 0, 0);
+        clipPlane.constant = sgn * x;
+      }
+    }
+
+    function setClipMode(on) {
+      clipOn = on;
+      clipPanel.classList.toggle('open', on);
+      document.getElementById('btnClip').classList.toggle('tool-active', on);
+      if (on) updateClipPlane();
+      applyClippingToAll();
+    }
+
+    function setDissectMode(on) {
+      dissectMode = on;
+      document.body.classList.toggle('dissecting', on);
+      dissectBar.classList.toggle('open', on);
+      document.getElementById('btnDissect').classList.toggle('tool-active', on);
+      if (on) syncHiddenUI();
+    }
+
+    document.getElementById('btnDissect').onclick = () => setDissectMode(!dissectMode);
+    document.getElementById('btnUndoDissect').onclick = () => {
+      const m = dissectStack.pop();
+      if (m) { m.visible = true; hiddenMeshes.delete(m); syncHiddenUI(); }
+    };
+    document.getElementById('btnRestoreDissect').onclick = () => {
+      for (const m of hiddenMeshes) m.visible = true;
+      hiddenMeshes.clear(); dissectStack.length = 0; syncHiddenUI();
+    };
+
+    document.getElementById('btnClip').onclick = () => setClipMode(!clipOn);
+    document.getElementById('btnClipClose').onclick = () => setClipMode(false);
+    document.getElementById('btnClipOff').onclick = () => setClipMode(false);
+    document.getElementById('btnClipFlip').onclick = () => { clipFlip = !clipFlip; updateClipPlane(); };
+    clipSlider.addEventListener('input', updateClipPlane);
+    document.querySelectorAll('.cp-axis').forEach((b) => {
+      b.onclick = () => {
+        document.querySelectorAll('.cp-axis').forEach((x) => x.classList.toggle('active', x === b));
+        clipAxis = b.dataset.axis;
+        updateClipPlane();
+      };
+    });
+    const kbdModal = document.getElementById('kbdModal');
+    const kbdToast = document.getElementById('kbdToast');
+    let kbdToastTimer = null;
+    function showKbdToast(msg) {
+      if (!kbdToast) return;
+      kbdToast.textContent = msg;
+      kbdToast.classList.add('show');
+      clearTimeout(kbdToastTimer);
+      kbdToastTimer = setTimeout(() => kbdToast.classList.remove('show'), 1450);
+    }
+    function toggleKbdModal(force) {
+      if (!kbdModal) return;
+      const open = typeof force === 'boolean' ? force : !kbdModal.classList.contains('open');
+      kbdModal.classList.toggle('open', open);
+      kbdModal.setAttribute('aria-hidden', String(!open));
+    }
+    document.getElementById('btnKbdHelp')?.addEventListener('click', () => toggleKbdModal(true));
+    document.getElementById('btnKbdClose')?.addEventListener('click', () => toggleKbdModal(false));
+    kbdModal?.addEventListener('click', (e) => { if (e.target === kbdModal) toggleKbdModal(false); });
+
+    function orbitBy(dAzimuthDeg, dPolarDeg) {
+      camAnim = null;
+      const offset = camera.position.clone().sub(controls.target);
+      const spherical = new THREE.Spherical().setFromVector3(offset);
+      spherical.theta += THREE.MathUtils.degToRad(dAzimuthDeg);
+      spherical.phi = THREE.MathUtils.clamp(spherical.phi + THREE.MathUtils.degToRad(dPolarDeg), 0.12, Math.PI - 0.12);
+      offset.setFromSpherical(spherical);
+      camera.position.copy(controls.target).add(offset);
+      controls.update();
+    }
+    function panBy(dxPx, dyPx) {
+      camAnim = null;
+      const dist = camera.position.distanceTo(controls.target);
+      const scale = Math.max(0.015, dist * (eventScaleFactor()));
+      const right = new THREE.Vector3().setFromMatrixColumn(camera.matrix, 0).multiplyScalar(dxPx * scale);
+      const up = new THREE.Vector3().setFromMatrixColumn(camera.matrix, 1).multiplyScalar(dyPx * scale);
+      camera.position.add(right).add(up);
+      controls.target.add(right).add(up);
+      controls.update();
+    }
+    function eventScaleFactor() { return 0.045; }
+    function zoomByFactor(factor) {
+      camAnim = null;
+      const offset = camera.position.clone().sub(controls.target);
+      const len = THREE.MathUtils.clamp(offset.length() * factor, controls.minDistance, controls.maxDistance);
+      offset.setLength(len);
+      camera.position.copy(controls.target).add(offset);
+      controls.update();
+    }
+
+    window.addEventListener('keydown', (e) => {
+      const ae = document.activeElement;
+      const typing = ae && (['INPUT', 'TEXTAREA', 'SELECT'].includes(ae.tagName) || ae.isContentEditable);
+      if (e.key === 'Escape') {
+        if (kbdModal?.classList.contains('open')) { toggleKbdModal(false); return; }
+        if (dissectMode) { setDissectMode(false); showKbdToast('Mode Disséquer désactivé'); return; }
+        return;
+      }
+      if (typing) return;
+
+      const key = e.key;
+      const lk = key.toLowerCase();
+
+      // Help overlay
+      if (key === '?' || (key === '/' && e.shiftKey)) {
+        e.preventDefault();
+        toggleKbdModal();
+        return;
+      }
+
+      // Undo last hidden/dissected structure (Ctrl+Z / Cmd+Z / Z)
+      if (((e.ctrlKey || e.metaKey) && lk === 'z') || (!e.ctrlKey && !e.metaKey && !e.altKey && lk === 'z')) {
+        if (dissectStack.length) {
+          e.preventDefault();
+          const m = dissectStack.pop();
+          if (m) { m.visible = true; hiddenMeshes.delete(m); syncHiddenUI(); syncIsolateBtn(); showKbdToast('Dernière structure restaurée'); }
+        }
+        return;
+      }
+
+      // Ignore other Ctrl/Cmd combos (e.g. Ctrl+K, Ctrl+R, Ctrl+C)
+      if (e.ctrlKey || e.metaKey) return;
+
+      // Arrow keys: Shift+Arrows zoom, clip plane (↑/↓ when active), Alt+Arrows pan, otherwise orbit
+      if (key === 'ArrowUp' || key === 'ArrowDown' || key === 'ArrowLeft' || key === 'ArrowRight') {
+        e.preventDefault();
+        if (e.shiftKey && !e.altKey) {
+          if (key === 'ArrowUp' || key === 'ArrowRight') zoomByFactor(0.86);
+          else zoomByFactor(1.16);
+          return;
+        }
+        if (clipOn && !e.altKey && (key === 'ArrowUp' || key === 'ArrowDown')) {
+          const step = 0.015;
+          const v = THREE.MathUtils.clamp(parseFloat(clipSlider.value) + (key === 'ArrowUp' ? step : -step), 0, 1);
+          clipSlider.value = String(v);
+          updateClipPlane();
+          return;
+        }
+        if (e.altKey) {
+          const p = e.shiftKey ? 0.4 : 1.0;
+          if (key === 'ArrowLeft') panBy(-p, 0);
+          else if (key === 'ArrowRight') panBy(p, 0);
+          else if (key === 'ArrowUp') panBy(0, p);
+          else if (key === 'ArrowDown') panBy(0, -p);
+          return;
+        }
+        if (key === 'ArrowLeft') orbitBy(12, 0);
+        else if (key === 'ArrowRight') orbitBy(-12, 0);
+        else if (key === 'ArrowUp') orbitBy(0, -9);
+        else if (key === 'ArrowDown') orbitBy(0, 9);
+        return;
+      }
+
+      // Zoom
+      if (key === '+' || key === '=') { e.preventDefault(); zoomByFactor(0.86); return; }
+      if (key === '-' || key === '_') { e.preventDefault(); zoomByFactor(1.16); return; }
+
+      // Auto-rotate
+      if (key === ' ') {
+        e.preventDefault();
+        controls.autoRotate = !controls.autoRotate;
+        showKbdToast(controls.autoRotate ? 'Rotation automatique : ON' : 'Rotation automatique : OFF');
+        return;
+      }
+
+      // Quick camera views
+      if (key === '1') { e.preventDefault(); setCameraView('front', 500); showKbdToast('Vue Face'); return; }
+      if (key === '2') { e.preventDefault(); setCameraView('back', 500); showKbdToast('Vue Dos'); return; }
+      if (key === '3') { e.preventDefault(); setCameraView('left', 500); showKbdToast('Vue Gauche'); return; }
+      if (key === '4') { e.preventDefault(); setCameraView('right', 500); showKbdToast('Vue Droite'); return; }
+      if (lk === 'r') { e.preventDefault(); setCameraView('front', 550); showKbdToast('Vue réinitialisée'); return; }
+      if (lk === 'f') {
+        e.preventDefault();
+        if (selectedMesh) { focusObject(selectedMesh); showKbdToast('Centré sur la sélection'); }
+        else { focusAll(); showKbdToast('Vue complète'); }
+        return;
+      }
+
+      // Anatomy & dissection actions
+      if (lk === 'i') {
+        if (selectedMesh) { e.preventDefault(); document.getElementById('icIsolate')?.click(); showKbdToast(isolatedMesh ? 'Structure isolée' : 'Tout affiché'); }
+        return;
+      }
+      if (lk === 'h') {
+        if (selectedMesh) { e.preventDefault(); document.getElementById('icHide')?.click(); showKbdToast('Structure masquée'); }
+        return;
+      }
+      if (lk === 'a') {
+        if (hiddenMeshes.size > 0) { e.preventDefault(); document.getElementById('btnRestoreAll')?.click(); showKbdToast('Toutes les structures affichées'); }
+        return;
+      }
+      if (lk === 'd') { e.preventDefault(); setDissectMode(!dissectMode); showKbdToast(dissectMode ? 'Mode Disséquer : ON' : 'Mode Disséquer : OFF'); return; }
+
+      // Display & tools
+      if (lk === 'c') { e.preventDefault(); setClipMode(!clipOn); showKbdToast(clipOn ? 'Plan de coupe : ON' : 'Plan de coupe : OFF'); return; }
+      if (lk === 'l') { e.preventDefault(); document.getElementById('btnLabels')?.click(); showKbdToast(labelsOn ? 'Étiquettes : ON' : 'Étiquettes : OFF'); return; }
+      if (lk === 'w') { e.preventDefault(); document.getElementById('btnWire')?.click(); showKbdToast(wireframeOn ? 'Mode Filaire : ON' : 'Mode Filaire : OFF'); return; }
+      if (lk === 't') { e.preventDefault(); document.getElementById('btnTheme')?.click(); showKbdToast(document.body.classList.contains('dark') ? 'Thème sombre' : 'Thème clair'); return; }
+      if (lk === 'b') { e.preventDefault(); document.getElementById('btnDrawer')?.click(); return; }
+    });
+
+    renderer.domElement.addEventListener('pointerdown', (e) => { dx = e.clientX; dy = e.clientY; isDragging = true; camAnim = null; survolEl.style.display = 'none'; });
+    renderer.domElement.addEventListener('pointerleave', () => { survolEl.style.display = 'none'; });
+    renderer.domElement.addEventListener('pointermove', (e) => {
+      if (isDragging) { survolEl.style.display = 'none'; return; }
+      pointer.x = (e.clientX / window.innerWidth) * 2 - 1;
+      pointer.y = -(e.clientY / window.innerHeight) * 2 + 1;
+      raycaster.setFromCamera(pointer, camera);
+      const meshes = [];
+      for (const { group } of loadedLayers.values()) group.traverse((o) => { if (o.isMesh && o.visible) meshes.push(o); });
+      const hits = raycaster.intersectObjects(meshes, false);
+      if (hits.length) {
+        const m = hits[0].object;
+        const { name, side } = cleanName(m.userData.rawName || m.name);
+        const f = lookupFiche(name);
+        survolName.textContent = (dissectMode ? tUI().removePrefix : '') + pickDisplayTitle(f, name);
+        survolSub.textContent = `${m.userData.entryTitle || ''} · ${getLocalizedSide(side)}`;
+        survolEl.style.left = `${e.clientX}px`;
+        survolEl.style.top = `${e.clientY}px`;
+        survolEl.style.display = 'block';
+      } else {
+        survolEl.style.display = 'none';
+      }
+    });
+    renderer.domElement.addEventListener('pointerup', (e) => {
+      isDragging = false;
+      if (Math.hypot(e.clientX - dx, e.clientY - dy) > 5) return;
+      pointer.x = (e.clientX / window.innerWidth) * 2 - 1;
+      pointer.y = -(e.clientY / window.innerHeight) * 2 + 1;
+      raycaster.setFromCamera(pointer, camera);
+      const meshes = [];
+      for (const { group } of loadedLayers.values()) group.traverse((o) => { if (o.isMesh && o.visible) meshes.push(o); });
+      const hits = raycaster.intersectObjects(meshes, false);
+      if (hits.length) {
+        if (dissectMode) {
+          const target = hits[0].object;
+          target.visible = false;
+          hiddenMeshes.add(target);
+          dissectStack.push(target);
+          if (selectedMesh === target) selectMesh(null);
+          syncHiddenUI();
+          survolEl.style.display = 'none';
+        } else {
+          selectMesh(hits[0].object);
+          focusObject(hits[0].object);
+        }
+      } else if (!dissectMode) {
+        selectMesh(null);
+      }
+    });
+    document.getElementById('icClose').onclick = () => selectMesh(null);
+    document.getElementById('icFocus').onclick = () => { if (selectedMesh) focusObject(selectedMesh); };
+    document.getElementById('icHide').onclick = () => {
+      if (!selectedMesh) return;
+      selectedMesh.visible = false; hiddenMeshes.add(selectedMesh);
+      dissectStack.push(selectedMesh);
+      syncHiddenUI();
+      selectMesh(null);
+    };
+    let isolatedMesh = null;
+    function syncIsolateBtn() {
+      const btn = document.getElementById('icIsolate');
+      const isIso = !!isolatedMesh && isolatedMesh === selectedMesh && hiddenMeshes.size > 0;
+      btn.textContent = isIso ? tUI().show : tUI().isolate;
+      btn.classList.toggle('primary', isIso);
+    }
+    document.getElementById('icIsolate').onclick = () => {
+      if (!selectedMesh) return;
+      if (isolatedMesh === selectedMesh && hiddenMeshes.size > 0) {
+        for (const m of hiddenMeshes) m.visible = true;
+        hiddenMeshes.clear();
+        dissectStack.length = 0;
+        isolatedMesh = null;
+        syncHiddenUI();
+        syncIsolateBtn();
+        focusAll();
+        return;
+      }
+      for (const { group } of loadedLayers.values()) group.traverse((o) => { if (o.isMesh && o !== selectedMesh) { o.visible = false; hiddenMeshes.add(o); } });
+      selectedMesh.visible = true;
+      isolatedMesh = selectedMesh;
+      syncHiddenUI();
+      syncIsolateBtn();
+      focusObject(selectedMesh);
+    };
+    document.getElementById('btnRestoreAll').onclick = () => {
+      for (const m of hiddenMeshes) m.visible = true;
+      hiddenMeshes.clear();
+      dissectStack.length = 0;
+      isolatedMesh = null;
+      syncHiddenUI();
+      syncIsolateBtn();
+    };
+
+    document.querySelectorAll('#langSwitch .lang-btn').forEach((btn) => {
+      btn.onclick = () => applyLang(btn.dataset.lang, true);
+    });
+
+    async function init() {
+      try {
+        const [invRes, dbRes, lessonsRes, lessonsArRes, lessonsEnRes, infoRes, i18nEnRes, i18nArRes, i18nLaRes] = await Promise.all([
+          fetch('./easyanat_classified/inventory_classified.json'),
+          fetch('./easyanat_classified/structures_db.json').catch(() => null),
+          fetch('./easyanat_classified/lessons_fr.json').catch(() => null),
+          fetch('./easyanat_classified/lessons_ar.json').catch(() => null),
+          fetch('./easyanat_classified/lessons_en.json').catch(() => null),
+          fetch('./easyanat_classified/infos_scraped.json').catch(() => null),
+          fetch('./easyanat_classified/scraped_data/i18n_en_noms.json').catch(() => null),
+          fetch('./easyanat_classified/scraped_data/i18n_ar_noms.json').catch(() => null),
+          fetch('./easyanat_classified/scraped_data/i18n_la_noms.json').catch(() => null),
+        ]);
+        const inv = await invRes.json();
+        if (dbRes && dbRes.ok) {
+          structuresDB = await dbRes.json();
+          const byFile = {};
+          for (const [, v] of Object.entries(structuresDB.systems)) byFile[v.filename.toLowerCase()] = v.count;
+          const setC = (id, fn) => { const el = document.getElementById(id); if (el && byFile[fn]) el.textContent = byFile[fn]; };
+          setC('cnt-muscles', 'muscles_corps.glb'); setC('cnt-bones', 'squelette.glb');
+          setC('cnt-nerves', 'sys_nerfs.glb'); setC('cnt-arteries', 'sys_arteres.glb'); setC('cnt-veins', 'sys_veines.glb');
+        }
+        if (lessonsRes && lessonsRes.ok) lessonsFR = await lessonsRes.json();
+        if (lessonsArRes && lessonsArRes.ok) lessonsAR = await lessonsArRes.json();
+        if (lessonsEnRes && lessonsEnRes.ok) lessonsEN = await lessonsEnRes.json();
+        if (infoRes && infoRes.ok) scrapedInfos = await infoRes.json();
+
+        const [i18nEnRaw, i18nArRaw, i18nLaRaw] = await Promise.all([
+          i18nEnRes && i18nEnRes.ok ? i18nEnRes.json().catch(() => null) : null,
+          i18nArRes && i18nArRes.ok ? i18nArRes.json().catch(() => null) : null,
+          i18nLaRes && i18nLaRes.ok ? i18nLaRes.json().catch(() => null) : null,
+        ]);
+        buildNameI18nIndex(i18nEnRaw, i18nArRaw, i18nLaRaw);
+        applyLang(currentLang, false);
+
+        const entries = [];
+        for (const folder of Object.keys(inv.folders || {})) {
+          const ir = await fetch(`./easyanat_classified/${folder}/info.json`);
+          if (!ir.ok) continue;
+          const info = await ir.json();
+          for (const item of info.items || []) {
+            if (!/\.(glb|gltf)$/i.test(item.filename)) continue;
+            entries.push({
+              id: `${folder}/${item.filename}`, folder,
+              title: item.title || item.filename, filename: item.filename, bytes: item.bytes,
+              isStandalone: STANDALONE.has(item.filename.toLowerCase()),
+              defaultOpacity: item.filename.toLowerCase().includes('respiratoire') ? 0.72 : 1.0,
+              url: `./easyanat_classified/${folder}/${encodeURIComponent(item.filename)}`,
+            });
+          }
+        }
+        allEntries = entries;
+        renderSystemPills();
+        await applyPreset('skel_muscles');
+      } catch (err) {
+        console.error(err);
+        statusEl.textContent = 'Ouvrir via start_viewer.bat';
+      }
+    }
+
+    window.addEventListener('resize', () => {
+      camera.aspect = window.innerWidth / window.innerHeight;
+      camera.updateProjectionMatrix();
+      renderer.setSize(window.innerWidth, window.innerHeight);
+    });
+
+    function animate(now) {
+      requestAnimationFrame(animate);
+      if (camAnim) {
+        const t = Math.min((now - camAnim.start) / camAnim.dur, 1);
+        const e = ease(t);
+        camera.position.lerpVectors(camAnim.fromPos, camAnim.toPos, e);
+        controls.target.lerpVectors(camAnim.fromTarget, camAnim.toTarget, e);
+        if (t >= 1) camAnim = null;
+      }
+      for (let i = fadeAnims.length - 1; i >= 0; i--) {
+        const a = fadeAnims[i];
+        const t = Math.min((now - a.start) / a.dur, 1);
+        const v = a.from + (a.to - a.from) * ease(t);
+        a.layer.displayOpacity = v;
+        applyOpWire(a.layer.group, v, wireframeOn);
+        if (t >= 1) { if (a.onDone) a.onDone(); fadeAnims.splice(i, 1); }
+      }
+      controls.update();
+      renderer.render(scene, camera);
+      updateCallouts();
+    }
+    requestAnimationFrame(animate);
+    init();
+  </script>
+</body>
+</html>

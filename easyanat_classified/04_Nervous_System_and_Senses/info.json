@@ -1,0 +1,73 @@
+{
+  "folder": "04_Nervous_System_and_Senses",
+  "file_count": 6,
+  "total_mb": 7.633,
+  "items": [
+    {
+      "title": "Ear & Hearing",
+      "description": "Middle and inner ear model (adapted from OpenEar ZETA CC BY 4.0).",
+      "filename": "sys_audition.glb",
+      "folder": "04_Nervous_System_and_Senses",
+      "source_url": "https://easyanat.com/assets/systemes/sys_audition.glb",
+      "bytes": 1031304,
+      "mb": 0.984,
+      "content_type": "model/gltf-binary",
+      "status": "downloaded"
+    },
+    {
+      "title": "Dermatomes",
+      "description": "Cutaneous sensory nerve root territories mapped to body surface.",
+      "filename": "sys_dermatomes.glb",
+      "folder": "04_Nervous_System_and_Senses",
+      "source_url": "https://easyanat.com/assets/systemes/sys_dermatomes.glb",
+      "bytes": 569948,
+      "mb": 0.544,
+      "content_type": "model/gltf-binary",
+      "status": "downloaded"
+    },
+    {
+      "title": "Brain & Spinal Cord",
+      "description": "Central nervous system (encephalon, brainstem, cerebellum, spinal cord).",
+      "filename": "sys_encephale.glb",
+      "folder": "04_Nervous_System_and_Senses",
+      "source_url": "https://easyanat.com/assets/systemes/sys_encephale.glb",
+      "bytes": 2147720,
+      "mb": 2.048,
+      "content_type": "model/gltf-binary",
+      "status": "downloaded"
+    },
+    {
+      "title": "Peripheral Nerves",
+      "description": "Cranial and spinal peripheral nerve network.",
+      "filename": "sys_nerfs.glb",
+      "folder": "04_Nervous_System_and_Senses",
+      "source_url": "https://easyanat.com/assets/systemes/sys_nerfs.glb",
+      "bytes": 2939868,
+      "mb": 2.804,
+      "content_type": "model/gltf-binary",
+      "status": "downloaded"
+    },
+    {
+      "title": "Sensory Territories",
+      "description": "Peripheral sensory distribution zones.",
+      "filename": "sys_sens.glb",
+      "folder": "04_Nervous_System_and_Senses",
+      "source_url": "https://easyanat.com/assets/systemes/sys_sens.glb",
+      "bytes": 714244,
+      "mb": 0.681,
+      "content_type": "model/gltf-binary",
+      "status": "downloaded"
+    },
+    {
+      "title": "Anatomical Territories",
+      "description": "Mapped anatomical/vascular territories.",
+      "filename": "sys_territoires.glb",
+      "folder": "04_Nervous_System_and_Senses",
+      "source_url": "https://easyanat.com/assets/systemes/sys_territoires.glb",
+      "bytes": 600196,
+      "mb": 0.572,
+      "content_type": "model/gltf-binary",
+      "status": "downloaded"
+    }
+  ]
+}

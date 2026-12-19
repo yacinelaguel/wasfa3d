@@ -1,0 +1,155 @@
+{
+ "version": "squelette-hd-pied-g",
+ "titre": "Jambe et pied gauches · 1 mm",
+ "pas_mm": 1.0,
+ "dims": [
+  133,
+  534,
+  207
+ ],
+ "codage": "rle-varint-u16",
+ "fichier": "squelette-hd-pied-g.bin",
+ "structures": {
+  "1": {
+   "nom": "Talus gauche",
+   "g": "Pied",
+   "sg": "Pied",
+   "t": "os",
+   "n": 34699
+  },
+  "2": {
+   "nom": "Calcanéus gauche",
+   "g": "Pied",
+   "sg": "Pied",
+   "t": "os",
+   "n": 67499
+  },
+  "3": {
+   "nom": "Os naviculaire gauche",
+   "g": "Pied",
+   "sg": "Pied",
+   "t": "os",
+   "n": 9614
+  },
+  "4": {
+   "nom": "Cuboïde gauche",
+   "g": "Pied",
+   "sg": "Pied",
+   "t": "os",
+   "n": 11898
+  },
+  "5": {
+   "nom": "Cunéiforme latéral gauche",
+   "g": "Pied",
+   "sg": "Pied",
+   "t": "os",
+   "n": 4653
+  },
+  "6": {
+   "nom": "Cunéiforme intermédiaire gauche",
+   "g": "Pied",
+   "sg": "Pied",
+   "t": "os",
+   "n": 3657
+  },
+  "7": {
+   "nom": "Cunéiforme médial gauche",
+   "g": "Pied",
+   "sg": "Pied",
+   "t": "os",
+   "n": 8456
+  },
+  "8": {
+   "nom": "Métatarsien 1 gauche",
+   "g": "Pied",
+   "sg": "Pied",
+   "t": "os",
+   "n": 14543
+  },
+  "9": {
+   "nom": "Métatarsien 2 gauche",
+   "g": "Pied",
+   "sg": "Pied",
+   "t": "os",
+   "n": 7242
+  },
+  "10": {
+   "nom": "Métatarsien 3 gauche",
+   "g": "Pied",
+   "sg": "Pied",
+   "t": "os",
+   "n": 6107
+  },
+  "11": {
+   "nom": "Métatarsien 4 gauche",
+   "g": "Pied",
+   "sg": "Pied",
+   "t": "os",
+   "n": 6051
+  },
+  "12": {
+   "nom": "Métatarsien 5 gauche",
+   "g": "Pied",
+   "sg": "Pied",
+   "t": "os",
+   "n": 7013
+  },
+  "13": {
+   "nom": "Phalanges du 1er orteil gauche",
+   "g": "Pied",
+   "sg": "Pied",
+   "t": "os",
+   "n": 8593
+  },
+  "14": {
+   "nom": "Phalanges du 2e orteil gauche",
+   "g": "Pied",
+   "sg": "Pied",
+   "t": "os",
+   "n": 2931
+  },
+  "15": {
+   "nom": "Phalanges du 3e orteil gauche",
+   "g": "Pied",
+   "sg": "Pied",
+   "t": "os",
+   "n": 2111
+  },
+  "16": {
+   "nom": "Phalanges du 4e orteil gauche",
+   "g": "Pied",
+   "sg": "Pied",
+   "t": "os",
+   "n": 1744
+  },
+  "17": {
+   "nom": "Phalanges du 5e orteil gauche",
+   "g": "Pied",
+   "sg": "Pied",
+   "t": "os",
+   "n": 1992
+  },
+  "71": {
+   "nom": "Tibia gauche",
+   "g": "Membre inférieur",
+   "sg": "Membre inférieur",
+   "t": "os",
+   "n": 280827
+  },
+  "72": {
+   "nom": "Fibula gauche",
+   "g": "Membre inférieur",
+   "sg": "Membre inférieur",
+   "t": "os",
+   "n": 47472
+  },
+  "74": {
+   "nom": "Patella gauche",
+   "g": "Membre inférieur",
+   "sg": "Membre inférieur",
+   "t": "os",
+   "n": 22330
+  }
+ },
+ "source": "Visible Human (femme), U.S. National Library of Medicine ; segmentation des os BoneHub, CC BY 4.0"
+}

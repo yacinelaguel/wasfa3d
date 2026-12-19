@@ -1,0 +1,29 @@
+{
+  "folder": "08_Voxel_Models_Vue_Pixel/thorax_mediastinum",
+  "file_count": 2,
+  "total_mb": 3.879,
+  "items": [
+    {
+      "title": "Vue Pixel: Thorax (Mediastinum)",
+      "description": "Interactive voxel/cube thorax mediastinum model and metadata.",
+      "filename": "thorax-mediastin-v1.bin",
+      "folder": "08_Voxel_Models_Vue_Pixel/thorax_mediastinum",
+      "source_url": "https://easyanat.com/data/cubes/thorax-mediastin-v1.bin",
+      "bytes": 4043805,
+      "mb": 3.856,
+      "content_type": "local",
+      "status": "copied_from_previous_run"
+    },
+    {
+      "title": "Vue Pixel: Thorax (Mediastinum)",
+      "description": "Interactive voxel/cube thorax mediastinum model and metadata.",
+      "filename": "thorax-mediastin-v1.json",
+      "folder": "08_Voxel_Models_Vue_Pixel/thorax_mediastinum",
+      "source_url": "https://easyanat.com/data/cubes/thorax-mediastin-v1.json",
+      "bytes": 24586,
+      "mb": 0.023,
+      "content_type": "local",
+      "status": "copied_from_previous_run"
+    }
+  ]
+}

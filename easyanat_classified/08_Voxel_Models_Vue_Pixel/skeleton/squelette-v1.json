@@ -1,0 +1,1016 @@
+{
+ "version": "squelette-v1",
+ "titre": "Squelette entier · scanner",
+ "pas_mm": 2.0,
+ "dims": [
+  248,
+  863,
+  129
+ ],
+ "codage": "rle-varint-u16",
+ "fichier": "squelette-v1.bin",
+ "structures": {
+  "1": {
+   "nom": "Talus gauche",
+   "g": "Pied",
+   "sg": "Pied",
+   "t": "os",
+   "n": 5046
+  },
+  "2": {
+   "nom": "Calcanéus gauche",
+   "g": "Pied",
+   "sg": "Pied",
+   "t": "os",
+   "n": 9630
+  },
+  "3": {
+   "nom": "Os naviculaire gauche",
+   "g": "Pied",
+   "sg": "Pied",
+   "t": "os",
+   "n": 1509
+  },
+  "4": {
+   "nom": "Cuboïde gauche",
+   "g": "Pied",
+   "sg": "Pied",
+   "t": "os",
+   "n": 1815
+  },
+  "5": {
+   "nom": "Cunéiforme latéral gauche",
+   "g": "Pied",
+   "sg": "Pied",
+   "t": "os",
+   "n": 780
+  },
+  "6": {
+   "nom": "Cunéiforme intermédiaire gauche",
+   "g": "Pied",
+   "sg": "Pied",
+   "t": "os",
+   "n": 610
+  },
+  "7": {
+   "nom": "Cunéiforme médial gauche",
+   "g": "Pied",
+   "sg": "Pied",
+   "t": "os",
+   "n": 1298
+  },
+  "8": {
+   "nom": "Métatarsien 1 gauche",
+   "g": "Pied",
+   "sg": "Pied",
+   "t": "os",
+   "n": 2316
+  },
+  "9": {
+   "nom": "Métatarsien 2 gauche",
+   "g": "Pied",
+   "sg": "Pied",
+   "t": "os",
+   "n": 1256
+  },
+  "10": {
+   "nom": "Métatarsien 3 gauche",
+   "g": "Pied",
+   "sg": "Pied",
+   "t": "os",
+   "n": 1082
+  },
+  "11": {
+   "nom": "Métatarsien 4 gauche",
+   "g": "Pied",
+   "sg": "Pied",
+   "t": "os",
+   "n": 1019
+  },
+  "12": {
+   "nom": "Métatarsien 5 gauche",
+   "g": "Pied",
+   "sg": "Pied",
+   "t": "os",
+   "n": 1189
+  },
+  "13": {
+   "nom": "Phalanges du 1er orteil gauche",
+   "g": "Pied",
+   "sg": "Pied",
+   "t": "os",
+   "n": 1476
+  },
+  "14": {
+   "nom": "Phalanges du 2e orteil gauche",
+   "g": "Pied",
+   "sg": "Pied",
+   "t": "os",
+   "n": 566
+  },
+  "15": {
+   "nom": "Phalanges du 3e orteil gauche",
+   "g": "Pied",
+   "sg": "Pied",
+   "t": "os",
+   "n": 424
+  },
+  "16": {
+   "nom": "Phalanges du 4e orteil gauche",
+   "g": "Pied",
+   "sg": "Pied",
+   "t": "os",
+   "n": 370
+  },
+  "17": {
+   "nom": "Phalanges du 5e orteil gauche",
+   "g": "Pied",
+   "sg": "Pied",
+   "t": "os",
+   "n": 391
+  },
+  "18": {
+   "nom": "Talus droit",
+   "g": "Pied",
+   "sg": "Pied",
+   "t": "os",
+   "n": 4979
+  },
+  "19": {
+   "nom": "Calcanéus droit",
+   "g": "Pied",
+   "sg": "Pied",
+   "t": "os",
+   "n": 9926
+  },
+  "20": {
+   "nom": "Os naviculaire droit",
+   "g": "Pied",
+   "sg": "Pied",
+   "t": "os",
+   "n": 1374
+  },
+  "21": {
+   "nom": "Cuboïde droit",
+   "g": "Pied",
+   "sg": "Pied",
+   "t": "os",
+   "n": 1851
+  },
+  "22": {
+   "nom": "Cunéiforme latéral droit",
+   "g": "Pied",
+   "sg": "Pied",
+   "t": "os",
+   "n": 798
+  },
+  "23": {
+   "nom": "Cunéiforme intermédiaire droit",
+   "g": "Pied",
+   "sg": "Pied",
+   "t": "os",
+   "n": 540
+  },
+  "24": {
+   "nom": "Cunéiforme médial droit",
+   "g": "Pied",
+   "sg": "Pied",
+   "t": "os",
+   "n": 1337
+  },
+  "25": {
+   "nom": "Métatarsien 1 droit",
+   "g": "Pied",
+   "sg": "Pied",
+   "t": "os",
+   "n": 2575
+  },
+  "26": {
+   "nom": "Métatarsien 2 droit",
+   "g": "Pied",
+   "sg": "Pied",
+   "t": "os",
+   "n": 1165
+  },
+  "27": {
+   "nom": "Métatarsien 3 droit",
+   "g": "Pied",
+   "sg": "Pied",
+   "t": "os",
+   "n": 1155
+  },
+  "28": {
+   "nom": "Métatarsien 4 droit",
+   "g": "Pied",
+   "sg": "Pied",
+   "t": "os",
+   "n": 1064
+  },
+  "29": {
+   "nom": "Métatarsien 5 droit",
+   "g": "Pied",
+   "sg": "Pied",
+   "t": "os",
+   "n": 1184
+  },
+  "30": {
+   "nom": "Phalanges du 1er orteil droit",
+   "g": "Pied",
+   "sg": "Pied",
+   "t": "os",
+   "n": 1321
+  },
+  "31": {
+   "nom": "Phalanges du 2e orteil droit",
+   "g": "Pied",
+   "sg": "Pied",
+   "t": "os",
+   "n": 509
+  },
+  "32": {
+   "nom": "Phalanges du 3e orteil droit",
+   "g": "Pied",
+   "sg": "Pied",
+   "t": "os",
+   "n": 462
+  },
+  "33": {
+   "nom": "Phalanges du 4e orteil droit",
+   "g": "Pied",
+   "sg": "Pied",
+   "t": "os",
+   "n": 407
+  },
+  "34": {
+   "nom": "Phalanges du 5e orteil droit",
+   "g": "Pied",
+   "sg": "Pied",
+   "t": "os",
+   "n": 347
+  },
+  "35": {
+   "nom": "Scaphoïde gauche",
+   "g": "Main",
+   "sg": "Main",
+   "t": "os",
+   "n": 477
+  },
+  "36": {
+   "nom": "Lunatum gauche",
+   "g": "Main",
+   "sg": "Main",
+   "t": "os",
+   "n": 335
+  },
+  "37": {
+   "nom": "Triquétrum gauche",
+   "g": "Main",
+   "sg": "Main",
+   "t": "os",
+   "n": 276
+  },
+  "38": {
+   "nom": "Capitatum gauche",
+   "g": "Main",
+   "sg": "Main",
+   "t": "os",
+   "n": 553
+  },
+  "39": {
+   "nom": "Hamatum gauche",
+   "g": "Main",
+   "sg": "Main",
+   "t": "os",
+   "n": 357
+  },
+  "40": {
+   "nom": "Pisiforme gauche",
+   "g": "Main",
+   "sg": "Main",
+   "t": "os",
+   "n": 145
+  },
+  "41": {
+   "nom": "Trapèze gauche",
+   "g": "Main",
+   "sg": "Main",
+   "t": "os",
+   "n": 393
+  },
+  "42": {
+   "nom": "Trapézoïde gauche",
+   "g": "Main",
+   "sg": "Main",
+   "t": "os",
+   "n": 133
+  },
+  "43": {
+   "nom": "Métacarpien 1 gauche",
+   "g": "Main",
+   "sg": "Main",
+   "t": "os",
+   "n": 898
+  },
+  "44": {
+   "nom": "Métacarpien 2 gauche",
+   "g": "Main",
+   "sg": "Main",
+   "t": "os",
+   "n": 1176
+  },
+  "45": {
+   "nom": "Métacarpien 3 gauche",
+   "g": "Main",
+   "sg": "Main",
+   "t": "os",
+   "n": 1156
+  },
+  "46": {
+   "nom": "Métacarpien 4 gauche",
+   "g": "Main",
+   "sg": "Main",
+   "t": "os",
+   "n": 732
+  },
+  "47": {
+   "nom": "Métacarpien 5 gauche",
+   "g": "Main",
+   "sg": "Main",
+   "t": "os",
+   "n": 703
+  },
+  "48": {
+   "nom": "Phalanges du 1er doigt gauche",
+   "g": "Main",
+   "sg": "Main",
+   "t": "os",
+   "n": 756
+  },
+  "49": {
+   "nom": "Phalanges du 2e doigt gauche",
+   "g": "Main",
+   "sg": "Main",
+   "t": "os",
+   "n": 1056
+  },
+  "50": {
+   "nom": "Phalanges du 3e doigt gauche",
+   "g": "Main",
+   "sg": "Main",
+   "t": "os",
+   "n": 1238
+  },
+  "51": {
+   "nom": "Phalanges du 4e doigt gauche",
+   "g": "Main",
+   "sg": "Main",
+   "t": "os",
+   "n": 1100
+  },
+  "52": {
+   "nom": "Phalanges du 5e doigt gauche",
+   "g": "Main",
+   "sg": "Main",
+   "t": "os",
+   "n": 671
+  },
+  "53": {
+   "nom": "Scaphoïde droit",
+   "g": "Main",
+   "sg": "Main",
+   "t": "os",
+   "n": 453
+  },
+  "54": {
+   "nom": "Lunatum droit",
+   "g": "Main",
+   "sg": "Main",
+   "t": "os",
+   "n": 315
+  },
+  "55": {
+   "nom": "Triquétrum droit",
+   "g": "Main",
+   "sg": "Main",
+   "t": "os",
+   "n": 270
+  },
+  "56": {
+   "nom": "Capitatum droit",
+   "g": "Main",
+   "sg": "Main",
+   "t": "os",
+   "n": 478
+  },
+  "57": {
+   "nom": "Hamatum droit",
+   "g": "Main",
+   "sg": "Main",
+   "t": "os",
+   "n": 356
+  },
+  "58": {
+   "nom": "Pisiforme droit",
+   "g": "Main",
+   "sg": "Main",
+   "t": "os",
+   "n": 151
+  },
+  "59": {
+   "nom": "Trapèze droit",
+   "g": "Main",
+   "sg": "Main",
+   "t": "os",
+   "n": 349
+  },
+  "60": {
+   "nom": "Métacarpien 1 droit",
+   "g": "Main",
+   "sg": "Main",
+   "t": "os",
+   "n": 904
+  },
+  "61": {
+   "nom": "Métacarpien 2 droit",
+   "g": "Main",
+   "sg": "Main",
+   "t": "os",
+   "n": 1219
+  },
+  "62": {
+   "nom": "Métacarpien 3 droit",
+   "g": "Main",
+   "sg": "Main",
+   "t": "os",
+   "n": 1173
+  },
+  "63": {
+   "nom": "Métacarpien 4 droit",
+   "g": "Main",
+   "sg": "Main",
+   "t": "os",
+   "n": 707
+  },
+  "64": {
+   "nom": "Métacarpien 5 droit",
+   "g": "Main",
+   "sg": "Main",
+   "t": "os",
+   "n": 684
+  },
+  "65": {
+   "nom": "Trapézoïde droit",
+   "g": "Main",
+   "sg": "Main",
+   "t": "os",
+   "n": 163
+  },
+  "66": {
+   "nom": "Phalanges du 1er doigt droit",
+   "g": "Main",
+   "sg": "Main",
+   "t": "os",
+   "n": 715
+  },
+  "67": {
+   "nom": "Phalanges du 2e doigt droit",
+   "g": "Main",
+   "sg": "Main",
+   "t": "os",
+   "n": 1091
+  },
+  "68": {
+   "nom": "Phalanges du 3e doigt droit",
+   "g": "Main",
+   "sg": "Main",
+   "t": "os",
+   "n": 1201
+  },
+  "69": {
+   "nom": "Phalanges du 4e doigt droit",
+   "g": "Main",
+   "sg": "Main",
+   "t": "os",
+   "n": 1002
+  },
+  "70": {
+   "nom": "Phalanges du 5e doigt droit",
+   "g": "Main",
+   "sg": "Main",
+   "t": "os",
+   "n": 709
+  },
+  "71": {
+   "nom": "Tibia gauche",
+   "g": "Membre inférieur",
+   "sg": "Membre inférieur",
+   "t": "os",
+   "n": 39423
+  },
+  "72": {
+   "nom": "Fibula gauche",
+   "g": "Membre inférieur",
+   "sg": "Membre inférieur",
+   "t": "os",
+   "n": 7687
+  },
+  "73": {
+   "nom": "Fémur gauche",
+   "g": "Membre inférieur",
+   "sg": "Membre inférieur",
+   "t": "os",
+   "n": 67036
+  },
+  "74": {
+   "nom": "Patella gauche",
+   "g": "Membre inférieur",
+   "sg": "Membre inférieur",
+   "t": "os",
+   "n": 3355
+  },
+  "75": {
+   "nom": "Os coxal gauche",
+   "g": "Membre inférieur",
+   "sg": "Membre inférieur",
+   "t": "os",
+   "n": 52064
+  },
+  "76": {
+   "nom": "Tibia droit",
+   "g": "Membre inférieur",
+   "sg": "Membre inférieur",
+   "t": "os",
+   "n": 39944
+  },
+  "77": {
+   "nom": "Fibula droite",
+   "g": "Membre inférieur",
+   "sg": "Membre inférieur",
+   "t": "os",
+   "n": 7704
+  },
+  "78": {
+   "nom": "Fémur droit",
+   "g": "Membre inférieur",
+   "sg": "Membre inférieur",
+   "t": "os",
+   "n": 67764
+  },
+  "79": {
+   "nom": "Patella droite",
+   "g": "Membre inférieur",
+   "sg": "Membre inférieur",
+   "t": "os",
+   "n": 3367
+  },
+  "80": {
+   "nom": "Os coxal droit",
+   "g": "Membre inférieur",
+   "sg": "Membre inférieur",
+   "t": "os",
+   "n": 51836
+  },
+  "81": {
+   "nom": "Crâne et massif facial",
+   "g": "Crâne",
+   "sg": "Crâne",
+   "t": "os",
+   "n": 96666
+  },
+  "82": {
+   "nom": "Mandibule",
+   "g": "Crâne",
+   "sg": "Crâne",
+   "t": "os",
+   "n": 8064
+  },
+  "83": {
+   "nom": "Atlas (C1)",
+   "g": "Rachis",
+   "sg": "Rachis",
+   "t": "os",
+   "n": 2730
+  },
+  "84": {
+   "nom": "Axis (C2)",
+   "g": "Rachis",
+   "sg": "Rachis",
+   "t": "os",
+   "n": 2748
+  },
+  "85": {
+   "nom": "Vertèbre C3",
+   "g": "Rachis",
+   "sg": "Rachis",
+   "t": "os",
+   "n": 1753
+  },
+  "86": {
+   "nom": "Vertèbre C4",
+   "g": "Rachis",
+   "sg": "Rachis",
+   "t": "os",
+   "n": 1635
+  },
+  "87": {
+   "nom": "Vertèbre C5",
+   "g": "Rachis",
+   "sg": "Rachis",
+   "t": "os",
+   "n": 1890
+  },
+  "88": {
+   "nom": "Vertèbre C6",
+   "g": "Rachis",
+   "sg": "Rachis",
+   "t": "os",
+   "n": 2064
+  },
+  "89": {
+   "nom": "Vertèbre C7",
+   "g": "Rachis",
+   "sg": "Rachis",
+   "t": "os",
+   "n": 2718
+  },
+  "90": {
+   "nom": "Vertèbre T1",
+   "g": "Rachis",
+   "sg": "Rachis",
+   "t": "os",
+   "n": 3284
+  },
+  "91": {
+   "nom": "Vertèbre T2",
+   "g": "Rachis",
+   "sg": "Rachis",
+   "t": "os",
+   "n": 3471
+  },
+  "92": {
+   "nom": "Vertèbre T3",
+   "g": "Rachis",
+   "sg": "Rachis",
+   "t": "os",
+   "n": 3520
+  },
+  "93": {
+   "nom": "Vertèbre T4",
+   "g": "Rachis",
+   "sg": "Rachis",
+   "t": "os",
+   "n": 3445
+  },
+  "94": {
+   "nom": "Vertèbre T5",
+   "g": "Rachis",
+   "sg": "Rachis",
+   "t": "os",
+   "n": 3547
+  },
+  "95": {
+   "nom": "Vertèbre T6",
+   "g": "Rachis",
+   "sg": "Rachis",
+   "t": "os",
+   "n": 3720
+  },
+  "96": {
+   "nom": "Vertèbre T7",
+   "g": "Rachis",
+   "sg": "Rachis",
+   "t": "os",
+   "n": 4004
+  },
+  "97": {
+   "nom": "Vertèbre T8",
+   "g": "Rachis",
+   "sg": "Rachis",
+   "t": "os",
+   "n": 4293
+  },
+  "98": {
+   "nom": "Vertèbre T9",
+   "g": "Rachis",
+   "sg": "Rachis",
+   "t": "os",
+   "n": 4423
+  },
+  "99": {
+   "nom": "Vertèbre T10",
+   "g": "Rachis",
+   "sg": "Rachis",
+   "t": "os",
+   "n": 5217
+  },
+  "100": {
+   "nom": "Vertèbre T11",
+   "g": "Rachis",
+   "sg": "Rachis",
+   "t": "os",
+   "n": 5509
+  },
+  "101": {
+   "nom": "Vertèbre T12",
+   "g": "Rachis",
+   "sg": "Rachis",
+   "t": "os",
+   "n": 6338
+  },
+  "102": {
+   "nom": "Vertèbre L1",
+   "g": "Rachis",
+   "sg": "Rachis",
+   "t": "os",
+   "n": 7466
+  },
+  "103": {
+   "nom": "Vertèbre L2",
+   "g": "Rachis",
+   "sg": "Rachis",
+   "t": "os",
+   "n": 8338
+  },
+  "104": {
+   "nom": "Vertèbre L3",
+   "g": "Rachis",
+   "sg": "Rachis",
+   "t": "os",
+   "n": 9642
+  },
+  "105": {
+   "nom": "Vertèbre L4",
+   "g": "Rachis",
+   "sg": "Rachis",
+   "t": "os",
+   "n": 10099
+  },
+  "106": {
+   "nom": "Vertèbre L5",
+   "g": "Rachis",
+   "sg": "Rachis",
+   "t": "os",
+   "n": 9552
+  },
+  "107": {
+   "nom": "Vertèbre L6 (surnuméraire)",
+   "g": "Rachis",
+   "sg": "Rachis",
+   "t": "os",
+   "n": 9672
+  },
+  "108": {
+   "nom": "Sacrum et coccyx",
+   "g": "Rachis",
+   "sg": "Rachis",
+   "t": "os",
+   "n": 33358
+  },
+  "109": {
+   "nom": "Sternum",
+   "g": "Thorax",
+   "sg": "Thorax",
+   "t": "os",
+   "n": 8021
+  },
+  "110": {
+   "nom": "Côte 1 gauche",
+   "g": "Thorax",
+   "sg": "Thorax",
+   "t": "os",
+   "n": 1848
+  },
+  "111": {
+   "nom": "Côte 2 gauche",
+   "g": "Thorax",
+   "sg": "Thorax",
+   "t": "os",
+   "n": 2367
+  },
+  "112": {
+   "nom": "Côte 3 gauche",
+   "g": "Thorax",
+   "sg": "Thorax",
+   "t": "os",
+   "n": 2590
+  },
+  "113": {
+   "nom": "Côte 4 gauche",
+   "g": "Thorax",
+   "sg": "Thorax",
+   "t": "os",
+   "n": 2900
+  },
+  "114": {
+   "nom": "Côte 5 gauche",
+   "g": "Thorax",
+   "sg": "Thorax",
+   "t": "os",
+   "n": 3330
+  },
+  "115": {
+   "nom": "Côte 6 gauche",
+   "g": "Thorax",
+   "sg": "Thorax",
+   "t": "os",
+   "n": 3394
+  },
+  "116": {
+   "nom": "Côte 7 gauche",
+   "g": "Thorax",
+   "sg": "Thorax",
+   "t": "os",
+   "n": 3896
+  },
+  "117": {
+   "nom": "Côte 8 gauche",
+   "g": "Thorax",
+   "sg": "Thorax",
+   "t": "os",
+   "n": 3740
+  },
+  "118": {
+   "nom": "Côte 9 gauche",
+   "g": "Thorax",
+   "sg": "Thorax",
+   "t": "os",
+   "n": 3266
+  },
+  "119": {
+   "nom": "Côte 10 gauche",
+   "g": "Thorax",
+   "sg": "Thorax",
+   "t": "os",
+   "n": 2789
+  },
+  "120": {
+   "nom": "Côte 11 gauche",
+   "g": "Thorax",
+   "sg": "Thorax",
+   "t": "os",
+   "n": 1885
+  },
+  "121": {
+   "nom": "Côte 12 gauche",
+   "g": "Thorax",
+   "sg": "Thorax",
+   "t": "os",
+   "n": 1054
+  },
+  "122": {
+   "nom": "Côte 1 droite",
+   "g": "Thorax",
+   "sg": "Thorax",
+   "t": "os",
+   "n": 2019
+  },
+  "123": {
+   "nom": "Côte 2 droite",
+   "g": "Thorax",
+   "sg": "Thorax",
+   "t": "os",
+   "n": 2288
+  },
+  "124": {
+   "nom": "Côte 3 droite",
+   "g": "Thorax",
+   "sg": "Thorax",
+   "t": "os",
+   "n": 2552
+  },
+  "125": {
+   "nom": "Côte 4 droite",
+   "g": "Thorax",
+   "sg": "Thorax",
+   "t": "os",
+   "n": 2850
+  },
+  "126": {
+   "nom": "Côte 5 droite",
+   "g": "Thorax",
+   "sg": "Thorax",
+   "t": "os",
+   "n": 3304
+  },
+  "127": {
+   "nom": "Côte 6 droite",
+   "g": "Thorax",
+   "sg": "Thorax",
+   "t": "os",
+   "n": 3531
+  },
+  "128": {
+   "nom": "Côte 7 droite",
+   "g": "Thorax",
+   "sg": "Thorax",
+   "t": "os",
+   "n": 3946
+  },
+  "129": {
+   "nom": "Côte 8 droite",
+   "g": "Thorax",
+   "sg": "Thorax",
+   "t": "os",
+   "n": 3487
+  },
+  "130": {
+   "nom": "Côte 9 droite",
+   "g": "Thorax",
+   "sg": "Thorax",
+   "t": "os",
+   "n": 3238
+  },
+  "131": {
+   "nom": "Côte 10 droite",
+   "g": "Thorax",
+   "sg": "Thorax",
+   "t": "os",
+   "n": 2306
+  },
+  "132": {
+   "nom": "Côte 11 droite",
+   "g": "Thorax",
+   "sg": "Thorax",
+   "t": "os",
+   "n": 1995
+  },
+  "133": {
+   "nom": "Côte 12 droite",
+   "g": "Thorax",
+   "sg": "Thorax",
+   "t": "os",
+   "n": 1395
+  },
+  "134": {
+   "nom": "Clavicule gauche",
+   "g": "Membre supérieur",
+   "sg": "Membre supérieur",
+   "t": "os",
+   "n": 4235
+  },
+  "135": {
+   "nom": "Scapula gauche",
+   "g": "Membre supérieur",
+   "sg": "Membre supérieur",
+   "t": "os",
+   "n": 13902
+  },
+  "136": {
+   "nom": "Humérus gauche",
+   "g": "Membre supérieur",
+   "sg": "Membre supérieur",
+   "t": "os",
+   "n": 21910
+  },
+  "137": {
+   "nom": "Radius gauche",
+   "g": "Membre supérieur",
+   "sg": "Membre supérieur",
+   "t": "os",
+   "n": 6096
+  },
+  "138": {
+   "nom": "Ulna gauche",
+   "g": "Membre supérieur",
+   "sg": "Membre supérieur",
+   "t": "os",
+   "n": 6718
+  },
+  "139": {
+   "nom": "Clavicule droite",
+   "g": "Membre supérieur",
+   "sg": "Membre supérieur",
+   "t": "os",
+   "n": 4830
+  },
+  "140": {
+   "nom": "Scapula droite",
+   "g": "Membre supérieur",
+   "sg": "Membre supérieur",
+   "t": "os",
+   "n": 13649
+  },
+  "141": {
+   "nom": "Humérus droit",
+   "g": "Membre supérieur",
+   "sg": "Membre supérieur",
+   "t": "os",
+   "n": 22375
+  },
+  "142": {
+   "nom": "Radius droit",
+   "g": "Membre supérieur",
+   "sg": "Membre supérieur",
+   "t": "os",
+   "n": 6315
+  },
+  "143": {
+   "nom": "Ulna droite",
+   "g": "Membre supérieur",
+   "sg": "Membre supérieur",
+   "t": "os",
+   "n": 6692
+  }
+ },
+ "source": "Visible Human (femme), U.S. National Library of Medicine ; segmentation des os BoneHub, CC BY 4.0"
+}

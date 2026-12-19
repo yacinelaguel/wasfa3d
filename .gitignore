@@ -1,0 +1,12 @@
+# Archives exceeding GitHub 100 MB file limit
+easyanat_3d_models_classified.zip
+*.zip
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# OS clutter
+.DS_Store
+Thumbs.db
+desktop.ini

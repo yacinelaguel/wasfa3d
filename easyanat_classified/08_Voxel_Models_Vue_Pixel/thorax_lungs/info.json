@@ -1,0 +1,29 @@
+{
+  "folder": "08_Voxel_Models_Vue_Pixel/thorax_lungs",
+  "file_count": 2,
+  "total_mb": 3.348,
+  "items": [
+    {
+      "title": "Vue Pixel: Thorax (Lungs)",
+      "description": "Interactive voxel/cube lung parenchyma model and metadata.",
+      "filename": "thorax-parenchyme-v1.bin",
+      "folder": "08_Voxel_Models_Vue_Pixel/thorax_lungs",
+      "source_url": "https://easyanat.com/data/cubes/thorax-parenchyme-v1.bin",
+      "bytes": 3482998,
+      "mb": 3.322,
+      "content_type": "local",
+      "status": "copied_from_previous_run"
+    },
+    {
+      "title": "Vue Pixel: Thorax (Lungs)",
+      "description": "Interactive voxel/cube lung parenchyma model and metadata.",
+      "filename": "thorax-parenchyme-v1.json",
+      "folder": "08_Voxel_Models_Vue_Pixel/thorax_lungs",
+      "source_url": "https://easyanat.com/data/cubes/thorax-parenchyme-v1.json",
+      "bytes": 26896,
+      "mb": 0.026,
+      "content_type": "local",
+      "status": "copied_from_previous_run"
+    }
+  ]
+}

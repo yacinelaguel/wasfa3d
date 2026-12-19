@@ -1,0 +1,62 @@
+{
+  "folder": "03_Cardiovascular_and_Lymphatic",
+  "file_count": 5,
+  "total_mb": 12.076,
+  "items": [
+    {
+      "title": "Arteries",
+      "description": "Systemic and pulmonary arterial tree.",
+      "filename": "sys_arteres.glb",
+      "folder": "03_Cardiovascular_and_Lymphatic",
+      "source_url": "https://easyanat.com/assets/systemes/sys_arteres.glb",
+      "bytes": 5444724,
+      "mb": 5.192,
+      "content_type": "model/gltf-binary",
+      "status": "downloaded"
+    },
+    {
+      "title": "Cavernous Sinus",
+      "description": "Detailed anatomical model of the cavernous sinus.",
+      "filename": "sys_caverneux.glb",
+      "folder": "03_Cardiovascular_and_Lymphatic",
+      "source_url": "https://easyanat.com/assets/systemes/sys_caverneux.glb",
+      "bytes": 2242508,
+      "mb": 2.139,
+      "content_type": "model/gltf-binary",
+      "status": "downloaded"
+    },
+    {
+      "title": "Heart",
+      "description": "Cardiac chambers, valves, and great vessel roots.",
+      "filename": "sys_coeur.glb",
+      "folder": "03_Cardiovascular_and_Lymphatic",
+      "source_url": "https://easyanat.com/assets/systemes/sys_coeur.glb",
+      "bytes": 774164,
+      "mb": 0.738,
+      "content_type": "model/gltf-binary",
+      "status": "downloaded"
+    },
+    {
+      "title": "Lymphatic System",
+      "description": "Lymph nodes, ducts, and vessels.",
+      "filename": "sys_lymphatique.glb",
+      "folder": "03_Cardiovascular_and_Lymphatic",
+      "source_url": "https://easyanat.com/assets/systemes/sys_lymphatique.glb",
+      "bytes": 555328,
+      "mb": 0.53,
+      "content_type": "model/gltf-binary",
+      "status": "downloaded"
+    },
+    {
+      "title": "Veins",
+      "description": "Systemic and pulmonary venous tree.",
+      "filename": "sys_veines.glb",
+      "folder": "03_Cardiovascular_and_Lymphatic",
+      "source_url": "https://easyanat.com/assets/systemes/sys_veines.glb",
+      "bytes": 3645968,
+      "mb": 3.477,
+      "content_type": "model/gltf-binary",
+      "status": "downloaded"
+    }
+  ]
+}

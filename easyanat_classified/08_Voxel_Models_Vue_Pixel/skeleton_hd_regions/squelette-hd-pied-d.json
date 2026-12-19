@@ -1,0 +1,155 @@
+{
+ "version": "squelette-hd-pied-d",
+ "titre": "Jambe et pied droits · 1 mm",
+ "pas_mm": 1.0,
+ "dims": [
+  121,
+  538,
+  203
+ ],
+ "codage": "rle-varint-u16",
+ "fichier": "squelette-hd-pied-d.bin",
+ "structures": {
+  "18": {
+   "nom": "Talus droit",
+   "g": "Pied",
+   "sg": "Pied",
+   "t": "os",
+   "n": 34375
+  },
+  "19": {
+   "nom": "Calcanéus droit",
+   "g": "Pied",
+   "sg": "Pied",
+   "t": "os",
+   "n": 69628
+  },
+  "20": {
+   "nom": "Os naviculaire droit",
+   "g": "Pied",
+   "sg": "Pied",
+   "t": "os",
+   "n": 8675
+  },
+  "21": {
+   "nom": "Cuboïde droit",
+   "g": "Pied",
+   "sg": "Pied",
+   "t": "os",
+   "n": 11912
+  },
+  "22": {
+   "nom": "Cunéiforme latéral droit",
+   "g": "Pied",
+   "sg": "Pied",
+   "t": "os",
+   "n": 4801
+  },
+  "23": {
+   "nom": "Cunéiforme intermédiaire droit",
+   "g": "Pied",
+   "sg": "Pied",
+   "t": "os",
+   "n": 3318
+  },
+  "24": {
+   "nom": "Cunéiforme médial droit",
+   "g": "Pied",
+   "sg": "Pied",
+   "t": "os",
+   "n": 8697
+  },
+  "25": {
+   "nom": "Métatarsien 1 droit",
+   "g": "Pied",
+   "sg": "Pied",
+   "t": "os",
+   "n": 15867
+  },
+  "26": {
+   "nom": "Métatarsien 2 droit",
+   "g": "Pied",
+   "sg": "Pied",
+   "t": "os",
+   "n": 6696
+  },
+  "27": {
+   "nom": "Métatarsien 3 droit",
+   "g": "Pied",
+   "sg": "Pied",
+   "t": "os",
+   "n": 6503
+  },
+  "28": {
+   "nom": "Métatarsien 4 droit",
+   "g": "Pied",
+   "sg": "Pied",
+   "t": "os",
+   "n": 6143
+  },
+  "29": {
+   "nom": "Métatarsien 5 droit",
+   "g": "Pied",
+   "sg": "Pied",
+   "t": "os",
+   "n": 7005
+  },
+  "30": {
+   "nom": "Phalanges du 1er orteil droit",
+   "g": "Pied",
+   "sg": "Pied",
+   "t": "os",
+   "n": 8004
+  },
+  "31": {
+   "nom": "Phalanges du 2e orteil droit",
+   "g": "Pied",
+   "sg": "Pied",
+   "t": "os",
+   "n": 2651
+  },
+  "32": {
+   "nom": "Phalanges du 3e orteil droit",
+   "g": "Pied",
+   "sg": "Pied",
+   "t": "os",
+   "n": 2346
+  },
+  "33": {
+   "nom": "Phalanges du 4e orteil droit",
+   "g": "Pied",
+   "sg": "Pied",
+   "t": "os",
+   "n": 1998
+  },
+  "34": {
+   "nom": "Phalanges du 5e orteil droit",
+   "g": "Pied",
+   "sg": "Pied",
+   "t": "os",
+   "n": 1753
+  },
+  "76": {
+   "nom": "Tibia droit",
+   "g": "Membre inférieur",
+   "sg": "Membre inférieur",
+   "t": "os",
+   "n": 283039
+  },
+  "77": {
+   "nom": "Fibula droite",
+   "g": "Membre inférieur",
+   "sg": "Membre inférieur",
+   "t": "os",
+   "n": 47454
+  },
+  "79": {
+   "nom": "Patella droite",
+   "g": "Membre inférieur",
+   "sg": "Membre inférieur",
+   "t": "os",
+   "n": 22887
+  }
+ },
+ "source": "Visible Human (femme), U.S. National Library of Medicine ; segmentation des os BoneHub, CC BY 4.0"
+}

@@ -1,0 +1,62 @@
+{
+  "folder": "01_Skeleton_and_Bones",
+  "file_count": 5,
+  "total_mb": 6.25,
+  "items": [
+    {
+      "title": "Bassett Bone Complements",
+      "description": "Additional skeletal detail aligned with David Bassett stereoscopic plates.",
+      "filename": "complements_bassett.glb",
+      "folder": "01_Skeleton_and_Bones",
+      "source_url": "https://easyanat.com/assets/complements_bassett.glb",
+      "bytes": 88600,
+      "mb": 0.084,
+      "content_type": "model/gltf-binary",
+      "status": "downloaded"
+    },
+    {
+      "title": "Additional Bones",
+      "description": "Supplemental bone meshes not in the base skeleton file.",
+      "filename": "os_supplementaires.glb",
+      "folder": "01_Skeleton_and_Bones",
+      "source_url": "https://easyanat.com/assets/os_supplementaires.glb",
+      "bytes": 187640,
+      "mb": 0.179,
+      "content_type": "model/gltf-binary",
+      "status": "downloaded"
+    },
+    {
+      "title": "Full Skeleton",
+      "description": "Complete adult human skeleton mesh (Z-Anatomy / Easy Anat).",
+      "filename": "squelette.glb",
+      "folder": "01_Skeleton_and_Bones",
+      "source_url": "https://easyanat.com/assets/squelette.glb",
+      "bytes": 1519536,
+      "mb": 1.449,
+      "content_type": "model/gltf-binary",
+      "status": "downloaded"
+    },
+    {
+      "title": "Skeleton Preview",
+      "description": "Fast-loading preview skeleton used on homepage initial load.",
+      "filename": "squelette_apercu.glb",
+      "folder": "01_Skeleton_and_Bones",
+      "source_url": "https://easyanat.com/assets/squelette_apercu.glb?v=f73a8589bf",
+      "bytes": 1058836,
+      "mb": 1.01,
+      "content_type": "local",
+      "status": "copied_from_previous_run"
+    },
+    {
+      "title": "Skeleton Mobile",
+      "description": "Lightweight skeleton mesh optimized for mobile devices.",
+      "filename": "squelette_mobile.glb",
+      "folder": "01_Skeleton_and_Bones",
+      "source_url": "https://easyanat.com/assets/squelette_mobile.glb",
+      "bytes": 3699676,
+      "mb": 3.528,
+      "content_type": "model/gltf-binary",
+      "status": "downloaded"
+    }
+  ]
+}

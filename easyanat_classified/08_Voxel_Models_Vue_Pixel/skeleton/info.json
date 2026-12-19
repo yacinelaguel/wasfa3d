@@ -1,0 +1,51 @@
+{
+  "folder": "08_Voxel_Models_Vue_Pixel/skeleton",
+  "file_count": 4,
+  "total_mb": 0.613,
+  "items": [
+    {
+      "title": "Vue Pixel: fractures-v1",
+      "description": "Skeleton voxel/cube model, zones, or fractures metadata.",
+      "filename": "fractures-v1.json",
+      "folder": "08_Voxel_Models_Vue_Pixel/skeleton",
+      "source_url": "https://easyanat.com/data/cubes/fractures-v1.json",
+      "bytes": 196161,
+      "mb": 0.187,
+      "content_type": "application/json",
+      "status": "downloaded"
+    },
+    {
+      "title": "Vue Pixel: squelette-v1",
+      "description": "Skeleton voxel/cube model, zones, or fractures metadata.",
+      "filename": "squelette-v1.bin",
+      "folder": "08_Voxel_Models_Vue_Pixel/skeleton",
+      "source_url": "https://easyanat.com/data/cubes/squelette-v1.bin",
+      "bytes": 423111,
+      "mb": 0.404,
+      "content_type": "local",
+      "status": "copied_from_previous_run"
+    },
+    {
+      "title": "Vue Pixel: squelette-v1",
+      "description": "Skeleton voxel/cube model, zones, or fractures metadata.",
+      "filename": "squelette-v1.json",
+      "folder": "08_Voxel_Models_Vue_Pixel/skeleton",
+      "source_url": "https://easyanat.com/data/cubes/squelette-v1.json",
+      "bytes": 16281,
+      "mb": 0.016,
+      "content_type": "local",
+      "status": "copied_from_previous_run"
+    },
+    {
+      "title": "Vue Pixel: squelette-zones-v1",
+      "description": "Skeleton voxel/cube model, zones, or fractures metadata.",
+      "filename": "squelette-zones-v1.json",
+      "folder": "08_Voxel_Models_Vue_Pixel/skeleton",
+      "source_url": "https://easyanat.com/data/cubes/squelette-zones-v1.json",
+      "bytes": 5878,
+      "mb": 0.006,
+      "content_type": "application/json",
+      "status": "downloaded"
+    }
+  ]
+}

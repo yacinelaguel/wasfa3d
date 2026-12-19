@@ -1,0 +1,155 @@
+{
+ "version": "squelette-hd-main-d",
+ "titre": "Avant-bras et main droits · 1 mm",
+ "pas_mm": 1.0,
+ "dims": [
+  149,
+  326,
+  225
+ ],
+ "codage": "rle-varint-u16",
+ "fichier": "squelette-hd-main-d.bin",
+ "structures": {
+  "53": {
+   "nom": "Scaphoïde droit",
+   "g": "Main",
+   "sg": "Main",
+   "t": "os",
+   "n": 2709
+  },
+  "54": {
+   "nom": "Lunatum droit",
+   "g": "Main",
+   "sg": "Main",
+   "t": "os",
+   "n": 1836
+  },
+  "55": {
+   "nom": "Triquétrum droit",
+   "g": "Main",
+   "sg": "Main",
+   "t": "os",
+   "n": 1422
+  },
+  "56": {
+   "nom": "Capitatum droit",
+   "g": "Main",
+   "sg": "Main",
+   "t": "os",
+   "n": 2707
+  },
+  "57": {
+   "nom": "Hamatum droit",
+   "g": "Main",
+   "sg": "Main",
+   "t": "os",
+   "n": 2128
+  },
+  "58": {
+   "nom": "Pisiforme droit",
+   "g": "Main",
+   "sg": "Main",
+   "t": "os",
+   "n": 850
+  },
+  "59": {
+   "nom": "Trapèze droit",
+   "g": "Main",
+   "sg": "Main",
+   "t": "os",
+   "n": 1854
+  },
+  "60": {
+   "nom": "Métacarpien 1 droit",
+   "g": "Main",
+   "sg": "Main",
+   "t": "os",
+   "n": 5360
+  },
+  "61": {
+   "nom": "Métacarpien 2 droit",
+   "g": "Main",
+   "sg": "Main",
+   "t": "os",
+   "n": 6973
+  },
+  "62": {
+   "nom": "Métacarpien 3 droit",
+   "g": "Main",
+   "sg": "Main",
+   "t": "os",
+   "n": 6860
+  },
+  "63": {
+   "nom": "Métacarpien 4 droit",
+   "g": "Main",
+   "sg": "Main",
+   "t": "os",
+   "n": 3898
+  },
+  "64": {
+   "nom": "Métacarpien 5 droit",
+   "g": "Main",
+   "sg": "Main",
+   "t": "os",
+   "n": 3908
+  },
+  "65": {
+   "nom": "Trapézoïde droit",
+   "g": "Main",
+   "sg": "Main",
+   "t": "os",
+   "n": 1048
+  },
+  "66": {
+   "nom": "Phalanges du 1er doigt droit",
+   "g": "Main",
+   "sg": "Main",
+   "t": "os",
+   "n": 3777
+  },
+  "67": {
+   "nom": "Phalanges du 2e doigt droit",
+   "g": "Main",
+   "sg": "Main",
+   "t": "os",
+   "n": 6051
+  },
+  "68": {
+   "nom": "Phalanges du 3e doigt droit",
+   "g": "Main",
+   "sg": "Main",
+   "t": "os",
+   "n": 6706
+  },
+  "69": {
+   "nom": "Phalanges du 4e doigt droit",
+   "g": "Main",
+   "sg": "Main",
+   "t": "os",
+   "n": 5548
+  },
+  "70": {
+   "nom": "Phalanges du 5e doigt droit",
+   "g": "Main",
+   "sg": "Main",
+   "t": "os",
+   "n": 3854
+  },
+  "142": {
+   "nom": "Radius droit",
+   "g": "Membre supérieur",
+   "sg": "Membre supérieur",
+   "t": "os",
+   "n": 43585
+  },
+  "143": {
+   "nom": "Ulna droite",
+   "g": "Membre supérieur",
+   "sg": "Membre supérieur",
+   "t": "os",
+   "n": 47319
+  }
+ },
+ "source": "Visible Human (femme), U.S. National Library of Medicine ; segmentation des os BoneHub, CC BY 4.0"
+}

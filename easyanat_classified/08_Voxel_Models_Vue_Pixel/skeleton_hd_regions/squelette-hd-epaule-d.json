@@ -1,0 +1,36 @@
+{
+ "version": "squelette-hd-epaule-d",
+ "titre": "Épaule et bras droits · 1 mm",
+ "pas_mm": 1.0,
+ "dims": [
+  239,
+  302,
+  149
+ ],
+ "codage": "rle-varint-u16",
+ "fichier": "squelette-hd-epaule-d.bin",
+ "structures": {
+  "139": {
+   "nom": "Clavicule droite",
+   "g": "Membre supérieur",
+   "sg": "Membre supérieur",
+   "t": "os",
+   "n": 30783
+  },
+  "140": {
+   "nom": "Scapula droite",
+   "g": "Membre supérieur",
+   "sg": "Membre supérieur",
+   "t": "os",
+   "n": 79316
+  },
+  "141": {
+   "nom": "Humérus droit",
+   "g": "Membre supérieur",
+   "sg": "Membre supérieur",
+   "t": "os",
+   "n": 162713
+  }
+ },
+ "source": "Visible Human (femme), U.S. National Library of Medicine ; segmentation des os BoneHub, CC BY 4.0"
+}
