@@ -855,15 +855,17 @@
         min-height: 32px;
       }
 
-      /* Context strips (layers + views) sit neatly below the top bar */
+      /* Context strips (layers + views) docked at BOTTOM so the 3D body stays wide open */
       #contextWrap {
-        top: calc(max(8px, env(safe-area-inset-top)) + 132px);
-        left: 8px;
-        right: 8px;
+        top: auto !important;
+        bottom: max(8px, env(safe-area-inset-bottom)) !important;
+        left: 6px;
+        right: 6px;
         width: auto;
         transform: none;
         align-items: stretch;
-        gap: 5px;
+        gap: 4px;
+        z-index: 25;
       }
       #layerStrip, #subBar {
         width: 100%;
@@ -872,45 +874,46 @@
         overflow-x: auto;
         -webkit-overflow-scrolling: touch;
         scrollbar-width: none;
-        padding: 4px 6px;
-        gap: 5px;
-        border-radius: 12px;
+        padding: 3px 5px;
+        gap: 4px;
+        border-radius: 11px;
+        background: var(--panel);
       }
       #layerStrip::-webkit-scrollbar, #subBar::-webkit-scrollbar { display: none; }
       .strip-meta {
         flex: 0 0 auto;
-        padding-right: 6px;
+        padding-right: 5px;
       }
-      .strip-meta .sm-top { font-size: 8.5px !important; }
-      .strip-meta .sm-name { font-size: 11px !important; white-space: nowrap; }
+      .strip-meta .sm-top { font-size: 8px !important; }
+      .strip-meta .sm-name { font-size: 10.5px !important; white-space: nowrap; }
       .chip {
         flex: 0 0 auto;
         white-space: nowrap;
-        font-size: 11.5px !important;
-        padding: 5px 9px !important;
-        min-height: 30px;
+        font-size: 11px !important;
+        padding: 4px 8px !important;
+        min-height: 28px;
       }
-      .chip-count { font-size: 10px !important; }
+      .chip-count { font-size: 9.5px !important; }
       .sub-btn {
         flex: 0 0 auto;
         white-space: nowrap;
-        font-size: 11.5px !important;
-        padding: 5px 10px !important;
-        min-height: 30px;
+        font-size: 11px !important;
+        padding: 4px 9px !important;
+        min-height: 28px;
       }
       .list-toggle-btn {
         flex: 0 0 auto;
-        min-height: 30px;
-        padding: 4px 9px;
+        min-height: 28px;
+        padding: 3px 8px;
       }
 
       /* Slide-over mobile sidebar drawer */
       #sidebar {
-        top: calc(max(8px, env(safe-area-inset-top)) + 48px) !important;
-        bottom: max(10px, env(safe-area-inset-bottom)) !important;
-        left: 8px !important;
+        top: calc(max(6px, env(safe-area-inset-top)) + 44px) !important;
+        bottom: max(8px, env(safe-area-inset-bottom)) !important;
+        left: 6px !important;
         right: auto !important;
-        width: min(86vw, 310px) !important;
+        width: min(78vw, 290px) !important;
         max-height: none !important;
         z-index: 45 !important;
         border-radius: 16px;
@@ -925,110 +928,223 @@
       }
       body.lang-ar #sidebar {
         left: auto !important;
-        right: 8px !important;
+        right: 6px !important;
       }
       body.lang-ar #sidebar.closed {
         transform: translateX(calc(100% + 20px)) !important;
       }
       .sys-pill, .tree-btn, .sc-pill, .snp-chip, .cn-btn, .sex-btn {
-        min-height: 36px;
+        min-height: 34px;
         touch-action: manipulation;
       }
 
-      /* Info Card as sleek mobile bottom sheet */
+      /* Info Card as compact bottom sheet leaving upper 60% of 3D body visible */
       #infoCard {
         top: auto !important;
         bottom: max(8px, env(safe-area-inset-bottom)) !important;
-        left: 8px !important;
-        right: 8px !important;
+        left: 6px !important;
+        right: 6px !important;
         width: auto !important;
-        max-height: 50dvh !important;
+        max-height: 40dvh !important;
         overflow-y: auto;
         -webkit-overflow-scrolling: touch;
         touch-action: pan-y;
-        z-index: 40;
-        border-radius: 18px !important;
-        padding: 14px 14px 16px !important;
+        z-index: 44;
+        border-radius: 16px !important;
+        padding: 12px 12px 14px !important;
       }
       #infoCard h2 {
-        font-size: 16px !important;
-        padding-right: 32px;
+        font-size: 15px !important;
+        padding-right: 30px;
       }
       body.lang-ar #infoCard h2 {
         padding-right: 0;
-        padding-left: 32px;
+        padding-left: 30px;
       }
       .ic-close {
-        width: 32px;
-        height: 32px;
-        font-size: 18px;
+        width: 30px;
+        height: 30px;
+        font-size: 17px;
       }
-      .ic-btns {
-        gap: 6px;
-      }
+      .ic-btns { gap: 5px; }
       .ic-btn {
-        min-height: 36px;
-        font-size: 12.5px !important;
-        padding: 7px 10px !important;
+        min-height: 34px;
+        font-size: 12px !important;
+        padding: 6px 8px !important;
       }
       .ic-acc-head {
-        min-height: 38px;
-        padding: 8px 10px !important;
+        min-height: 36px;
+        padding: 7px 9px !important;
       }
 
-      /* Compact callout pills so they don't cover the body */
+      /* Ultra-compact callout pills pinned tight to edges */
       .callout-pill {
-        font-size: 10.5px !important;
-        padding: 4px 8px !important;
-        max-width: 44vw;
+        font-size: 9.5px !important;
+        padding: 3px 6px !important;
+        max-width: 34vw;
         overflow: hidden;
         text-overflow: ellipsis;
         white-space: nowrap;
+        opacity: 0.92;
       }
 
       /* Mobile panels & modals */
       #clipPanel {
-        left: 8px !important;
-        right: 8px !important;
-        bottom: max(10px, env(safe-area-inset-bottom)) !important;
+        left: 6px !important;
+        right: 6px !important;
+        bottom: calc(max(8px, env(safe-area-inset-bottom)) + 74px) !important;
         width: auto !important;
         z-index: 42;
       }
       #dissectBar {
-        bottom: max(10px, env(safe-area-inset-bottom)) !important;
-        max-width: calc(100vw - 16px);
+        bottom: calc(max(8px, env(safe-area-inset-bottom)) + 74px) !important;
+        max-width: calc(100vw - 12px);
         flex-wrap: wrap;
         justify-content: center;
       }
       #listModal {
-        top: calc(max(8px, env(safe-area-inset-top)) + 48px) !important;
-        left: 8px !important;
-        right: 8px !important;
-        bottom: max(8px, env(safe-area-inset-bottom)) !important;
+        top: calc(max(6px, env(safe-area-inset-top)) + 44px) !important;
+        left: 6px !important;
+        right: 6px !important;
+        bottom: max(6px, env(safe-area-inset-bottom)) !important;
         width: auto !important;
         height: auto !important;
         transform: none !important;
         z-index: 50;
       }
       #kbdToast {
-        bottom: calc(max(10px, env(safe-area-inset-bottom)) + 16px) !important;
+        top: calc(max(6px, env(safe-area-inset-top)) + 114px) !important;
+        bottom: auto !important;
         max-width: calc(100vw - 24px);
         text-align: center;
       }
 
-      /* Hide desktop-only mouse/keyboard hint bar on phone */
-      #hint { display: none !important; }
-      #status {
-        bottom: max(8px, env(safe-area-inset-bottom)) !important;
-        left: 10px !important;
-        font-size: 10.5px !important;
-      }
+      /* Hide desktop-only clutter so the 3D body stays clear */
+      #hint, #status { display: none !important; }
       #hiddenBanner {
-        bottom: max(8px, env(safe-area-inset-bottom)) !important;
-        right: 8px !important;
+        bottom: calc(max(8px, env(safe-area-inset-bottom)) + 74px) !important;
+        right: 6px !important;
         left: auto !important;
-        font-size: 11px;
-        padding: 5px 8px;
+        font-size: 10.5px;
+        padding: 4px 8px;
+      }
+    }
+
+    /* =====================================================================
+       ROTATED PHONE / LANDSCAPE MOBILE (max-height: 540px)
+       Full head-to-toe 3D visibility with side-by-side panels.
+       Desktop (> 540px height) is 100% untouched.
+       ===================================================================== */
+    @media (max-width: 960px) and (orientation: landscape) and (max-height: 540px) {
+      /* Single-row ultra-slim top bar */
+      #topbar {
+        top: max(6px, env(safe-area-inset-top));
+        left: max(8px, env(safe-area-inset-left));
+        right: max(8px, env(safe-area-inset-right));
+        flex-wrap: nowrap !important;
+        gap: 5px;
+        align-items: center;
+      }
+      .top-left {
+        display: inline-flex !important;
+        align-items: center;
+        gap: 5px;
+        flex: 0 0 auto;
+      }
+      .brand {
+        font-size: 13px !important;
+        padding: 4px 8px !important;
+      }
+      #searchWrap {
+        order: unset !important;
+        width: 145px !important;
+        flex: 0 0 145px !important;
+      }
+      #searchInput {
+        font-size: 12.5px !important;
+        padding: 5px 9px !important;
+        min-height: 30px !important;
+      }
+      .seg-group {
+        order: unset !important;
+        flex: 1 1 auto !important;
+        min-width: 0;
+        width: auto !important;
+        padding: 2px;
+      }
+      .seg-btn {
+        font-size: 10.5px !important;
+        padding: 4px 8px !important;
+        min-height: 26px !important;
+      }
+      .top-right {
+        flex: 0 0 auto;
+        gap: 3px;
+      }
+      .icon-btn {
+        width: 30px !important;
+        height: 30px !important;
+        font-size: 13px !important;
+      }
+      .lang-btn {
+        font-size: 9.5px !important;
+        padding: 3px 5px !important;
+        min-height: 24px !important;
+      }
+
+      /* Single-row slim bottom dock */
+      #contextWrap {
+        bottom: max(5px, env(safe-area-inset-bottom)) !important;
+        left: max(8px, env(safe-area-inset-left)) !important;
+        right: max(8px, env(safe-area-inset-right)) !important;
+        flex-direction: row !important;
+        align-items: center !important;
+        gap: 5px;
+      }
+      #layerStrip { flex: 1 1 auto; width: auto !important; }
+      #subBar { flex: 0 0 auto; width: auto !important; max-width: 48vw; }
+
+      /* Side-by-side panels so the full 3D body stays center stage */
+      #sidebar {
+        top: 44px !important;
+        bottom: 44px !important;
+        left: max(8px, env(safe-area-inset-left)) !important;
+        width: 245px !important;
+      }
+      body.lang-ar #sidebar {
+        left: auto !important;
+        right: max(8px, env(safe-area-inset-right)) !important;
+      }
+      #infoCard {
+        top: 44px !important;
+        bottom: 44px !important;
+        left: auto !important;
+        right: max(8px, env(safe-area-inset-right)) !important;
+        width: 255px !important;
+        max-height: none !important;
+        border-radius: 14px !important;
+        padding: 11px !important;
+      }
+      body.lang-ar #infoCard {
+        right: auto !important;
+        left: max(8px, env(safe-area-inset-left)) !important;
+      }
+      .callout-pill {
+        max-width: 24vw !important;
+        font-size: 9.5px !important;
+      }
+      #clipPanel {
+        bottom: 46px !important;
+        left: auto !important;
+        right: max(8px, env(safe-area-inset-right)) !important;
+        width: 245px !important;
+      }
+      #dissectBar, #hiddenBanner {
+        bottom: 46px !important;
+      }
+      #listModal {
+        top: 44px !important;
+        bottom: 44px !important;
       }
     }
   </style>
