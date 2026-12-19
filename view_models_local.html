@@ -1124,6 +1124,10 @@
       let s = String(raw || '').replace(/\.\d+$/, '');
       if (/\.l$/i.test(s)) { side = 'Gauche'; s = s.replace(/\.l$/i, ''); }
       else if (/\.r$/i.test(s)) { side = 'Droite'; s = s.replace(/\.r$/i, ''); }
+      else if (/\)(l|r)$/i.test(s)) {
+        side = s.slice(-1).toLowerCase() === 'l' ? 'Gauche' : 'Droite';
+        s = s.slice(0, -1);
+      }
       else {
         const glued = s.match(/(muscle|clavicle|scapulae?|humerus|femur|tibia|fibula|radius|ulna|patella|mandible|maxilla|sternum|rib|brachii|femoris|radii|ulnae|tibiae|fibulae|manus|pedis|capitis|colli|dorsi|lumborum|abdominis|thoracis|pollicis|hallucis|indicis|digiti|minimi|longus|brevis|magnus|maximus|medius|minimus|teres|pectoralis|deltoid|biceps|triceps|quadriceps|gluteus|sartorius|gracilis|soleus|gastrocnemius|psoas|iliacus|piriformis|quadratus|platysma|masseter|temporalis|buccinator|mentalis|nasalis|frontalis|occipitalis|zygomaticus|sternocleidomastoid|trapezius|latissimus|rhomboid|serratus|supraspinatus|infraspinatus|subscapularis|coracobrachialis|brachialis|brachioradialis|anconeus|popliteus|tibialis|peroneus|fibularis|artery|vein|nerve|ligament|tendon|fascia|aponeurosis|cartilage|meniscus|bursa|gland|bone|joint|capsule|disc|sinus|duct|valve|node|plexus|ganglion|tract|canal|foramen|fossa|crest|spine|tubercle|tuberosity|condyle|epicondyle|process|groove|notch|border|surface|angle|head|neck|body|shaft|root|wall|septum|membrane|sheath|retinaculum|branch|trunk|ramus)(l|r)$/i);
         if (glued) {
@@ -1131,7 +1135,7 @@
           s = s.slice(0, -1);
         }
       }
-      const name = s.replace(/_/g, ' ').trim().replace(/^\((.*)\)$/, '$1');
+      const name = s.replace(/_/g, ' ').trim().replace(/^\((.*)\)$/, '$1').trim();
       return { name: name || 'Sans nom', side };
     }
     function normLookupKey(s) {
@@ -1139,6 +1143,9 @@
         .replace(/^(?:mu|os|rep|za-[a-z]{2}):\s*/i, '')
         .replace(/[_-]+/g, ' ')
         .replace(/\s+/g, ' ')
+        .trim()
+        .replace(/\)(l|r)$/i, ')')
+        .replace(/^\((.*)\)$/, '$1')
         .trim()
         .replace(/(?:\.(?:l|r|el|er)|\s*\((?:left|right|l|r|droit|droite|gauche)\))$/i, '')
         .trim()
@@ -1152,8 +1159,24 @@
     }
     function lookupInDict(dict, k) {
       if (!dict || !k) return null;
-      const candidates = [k];
-      if (k.length > 5 && /[lr]$/.test(k)) candidates.push(k.slice(0, -1).trim());
+      const seen = new Set();
+      const candidates = [];
+      const addCand = (c) => {
+        const v = String(c || '').trim().replace(/^\((.*)\)$/, '$1').trim();
+        if (v && !seen.has(v)) { seen.add(v); candidates.push(v); }
+      };
+      addCand(k);
+      if (k.length > 5 && /[lr]$/.test(k)) addCand(k.slice(0, -1));
+      // Sub-part / head fallback (e.g. "abdominal part of pectoralis major muscle" -> "pectoralis major muscle" -> "pectoralis major")
+      const baseList = [...candidates];
+      for (const b of baseList) {
+        const ofMatch = b.match(/^(?:.*?\b(?:part|head|portion|belly|division|segment|layer|fibers?|fibres?|fascicle|bundle|slip|margin|border|surface|aspect)\s+of\s+(?:the\s+)?)(.+)$/i);
+        if (ofMatch) {
+          addCand(ofMatch[1]);
+          addCand(ofMatch[1].replace(/\s+muscle$/i, ''));
+        }
+        if (/\s+muscle$/i.test(b)) addCand(b.replace(/\s+muscle$/i, ''));
+      }
       for (const ck of candidates) {
         if (dict[ck]) return dict[ck];
       }
@@ -1164,7 +1187,7 @@
         for (const [ek, ev] of entries) {
           if (ek.length < 5) continue;
           if (ck.includes(ek) || ek.includes(ck)) {
-            if (ek.length > bestLen && Math.abs(ek.length - ck.length) <= Math.max(18, ck.length * 0.45)) {
+            if (ek.length > bestLen && Math.abs(ek.length - ck.length) <= Math.max(24, ck.length * 0.5)) {
               best = ev;
               bestLen = ek.length;
             }
@@ -2443,19 +2466,22 @@
         ].filter(([, v]) => Boolean(v));
         for (const [lbl, val] of metaBits) html += `<div class="ic-row"><b>${escapeHtml(lbl)}</b>${escapeHtml(val)}</div>`;
       } else {
-        const activeDb = getActiveLessons();
+        const altName = currentLang === 'ar' ? (i18n?.fr || '') : (i18n?.ar || '');
+        const noSheetMsg = currentLang === 'ar'
+          ? 'لا تتوفر بطاقة تفصيلية لهذه البنية الفرعية.'
+          : (currentLang === 'en'
+            ? 'No detailed sheet is linked to this sub-structure yet.'
+            : 'Aucune fiche détaillée n’est associée à cette sous-structure.');
         html += `<div class="ic-acc open">
           <button type="button" class="ic-acc-head">
             <span class="ic-acc-left"><span class="ic-chev">▸</span><span>${escapeHtml(u.anatomySheet)}</span></span>
-            <span class="ic-acc-meta">${escapeHtml(u.offline)}</span>
           </button>
           <div class="ic-acc-body">
-            <div>${escapeHtml(u.sourceLayer)}<b>${escapeHtml(mesh.userData.entryFilename || 'GLB')}</b></div>
-            ${activeDb?.fiches
-              ? `<div style="margin-top:6px;opacity:0.78;">${currentLang === 'ar' ? 'القاعدة العلمية محملة.' : (currentLang === 'en' ? 'Database loaded.' : 'Base française chargée.')} (${activeDb.meta?.total_structures || Object.keys(activeDb.fiches).length})</div>`
-              : `<div style="margin-top:6px;opacity:0.78;">Lance <b>run_build_lessons_db.bat</b> une fois pour charger toutes les fiches A–Z (FR / AR / EN).</div>`}
+            <div style="opacity:0.82;">${escapeHtml(noSheetMsg)}</div>
           </div>
         </div>`;
+        if (i18n?.la) html += `<div class="ic-row"><b>${currentLang === 'ar' ? 'الاسم اللاتيني' : 'Latin'}</b>${escapeHtml(i18n.la)}</div>`;
+        if (altName && altName !== displayTitle) html += `<div class="ic-row"><b>${currentLang === 'ar' ? 'الفرنسية' : 'AR'}</b>${escapeHtml(altName)}</div>`;
       }
 
       const bodyEl = document.getElementById('icBody');
