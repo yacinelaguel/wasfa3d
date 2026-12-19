@@ -1150,7 +1150,7 @@
     }
 
     /* =====================================================================
-       BOOT LOADING NOTIFICATION ("arju chweya azaghyul")
+       BOOT LOADING SCREEN
        ===================================================================== */
     #bootLoader {
       position: fixed;
@@ -1159,13 +1159,13 @@
       display: flex;
       align-items: center;
       justify-content: center;
-      background: rgba(237, 244, 252, 0.72);
-      backdrop-filter: blur(14px);
-      -webkit-backdrop-filter: blur(14px);
-      transition: opacity 0.38s ease, visibility 0.38s ease;
+      background: rgba(237, 244, 252, 0.78);
+      backdrop-filter: blur(18px) saturate(140%);
+      -webkit-backdrop-filter: blur(18px) saturate(140%);
+      transition: opacity 0.42s ease, visibility 0.42s ease;
     }
     body.dark #bootLoader {
-      background: rgba(16, 19, 24, 0.76);
+      background: rgba(13, 16, 21, 0.82);
     }
     #bootLoader.hidden {
       opacity: 0;
@@ -1174,31 +1174,110 @@
     }
     .bl-card {
       display: flex;
+      flex-direction: column;
       align-items: center;
-      gap: 14px;
-      padding: 16px 26px;
-      border-radius: 18px;
+      gap: 16px;
+      width: min(320px, calc(100vw - 40px));
+      padding: 30px 28px 26px;
+      border-radius: 22px;
       background: var(--panel-strong);
       border: 1px solid var(--border);
       box-shadow: var(--shadow);
       font-family: var(--font);
+      text-align: center;
     }
-    .bl-spin {
-      width: 24px;
-      height: 24px;
-      flex: 0 0 24px;
-      border-radius: 50%;
-      border: 3px solid rgba(37, 99, 179, 0.18);
-      border-top-color: var(--gold);
-      animation: blSpin 0.8s linear infinite;
+    .bl-graphic {
+      width: 72px;
+      height: 72px;
+      position: relative;
+      display: grid;
+      place-items: center;
+    }
+    .bl-svg {
+      width: 72px;
+      height: 72px;
+      overflow: visible;
+    }
+    .bl-ring-outer {
+      transform-origin: 36px 36px;
+      stroke: var(--gold);
+      opacity: 0.28;
+      animation: blSpin 6s linear infinite;
+    }
+    .bl-ring-mid {
+      transform-origin: 36px 36px;
+      stroke: var(--gold);
+      animation: blSpinRev 2.6s cubic-bezier(0.45, 0.05, 0.55, 0.95) infinite;
+    }
+    .bl-ring-inner {
+      transform-origin: 36px 36px;
+      stroke: var(--text);
+      opacity: 0.22;
+      animation: blSpin 1.8s linear infinite;
+    }
+    .bl-core {
+      transform-origin: 36px 36px;
+      fill: var(--gold);
+      animation: blPulse 1.6s ease-in-out infinite;
     }
     @keyframes blSpin { to { transform: rotate(360deg); } }
-    .bl-text {
-      font-size: 16px;
+    @keyframes blSpinRev { to { transform: rotate(-360deg); } }
+    @keyframes blPulse {
+      0%, 100% { transform: scale(0.88); opacity: 0.72; }
+      50% { transform: scale(1.18); opacity: 1; }
+    }
+    .bl-brand {
+      font-size: 18px;
       font-weight: 700;
-      letter-spacing: -0.01em;
+      letter-spacing: -0.02em;
       color: var(--text);
-      white-space: nowrap;
+      line-height: 1.15;
+    }
+    .bl-status {
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--muted);
+      min-height: 18px;
+      letter-spacing: 0.005em;
+      transition: opacity 0.22s ease, transform 0.22s ease;
+    }
+    .bl-status.swap {
+      opacity: 0;
+      transform: translateY(3px);
+    }
+    .bl-track {
+      width: 100%;
+      height: 4px;
+      border-radius: 999px;
+      background: rgba(37, 99, 179, 0.14);
+      overflow: hidden;
+      position: relative;
+    }
+    body.dark .bl-track {
+      background: rgba(255, 255, 255, 0.10);
+    }
+    .bl-bar {
+      height: 100%;
+      width: 12%;
+      border-radius: 999px;
+      background: linear-gradient(90deg, var(--gold), rgba(93, 166, 214, 0.95));
+      transition: width 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+      position: relative;
+      overflow: hidden;
+    }
+    .bl-bar::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.48), transparent);
+      animation: blShimmer 1.3s ease-in-out infinite;
+    }
+    body.dark .bl-bar {
+      background: linear-gradient(90deg, var(--gold), #f5e6ad);
+    }
+    @keyframes blShimmer {
+      0% { transform: translateX(-100%); }
+      100% { transform: translateX(100%); }
     }
 
     /* =====================================================================
@@ -1364,8 +1443,17 @@
   <div id="app">
     <div id="bootLoader" role="status" aria-live="polite">
       <div class="bl-card">
-        <div class="bl-spin"></div>
-        <div class="bl-text">arju chweya azaghyul</div>
+        <div class="bl-graphic" aria-hidden="true">
+          <svg class="bl-svg" viewBox="0 0 72 72" fill="none">
+            <circle class="bl-ring-outer" cx="36" cy="36" r="31" stroke-width="1.5" stroke-dasharray="5 6" stroke-linecap="round" />
+            <circle class="bl-ring-mid" cx="36" cy="36" r="23" stroke-width="2.4" stroke-dasharray="44 98" stroke-linecap="round" />
+            <ellipse class="bl-ring-inner" cx="36" cy="36" rx="14" ry="24" stroke-width="1.2" />
+            <circle class="bl-core" cx="36" cy="36" r="5.5" />
+          </svg>
+        </div>
+        <div class="bl-brand">Wasfa 3D</div>
+        <div class="bl-status" id="blStatus">Chargement du catalogue…</div>
+        <div class="bl-track"><div class="bl-bar" id="blBar"></div></div>
       </div>
     </div>
     <div id="canvasHost"></div>
@@ -1630,11 +1718,65 @@
     const isLegacyIOS = /iPhone OS 1[0-5]|iPad.*OS 1[0-5]/i.test(navigator.userAgent);
     const isTV = /(GoogleTV|Android.*TV|BRAVIA|AFT[A-Z]|SmartTV|CrKey|Web0S|Tizen|HbbTV|NetCast|Viera|SHIELD)/i.test(navigator.userAgent);
     if (isTV) document.body.classList.add('is-tv');
+    const BOOT_MESSAGES = {
+      fr: [
+        'Chargement du catalogue…',
+        'Chargement des leçons…',
+        'Chargement des structures 3D…',
+        'Préparation des calques…',
+        'Rendu de l\'atlas 3D…',
+      ],
+      en: [
+        'Loading catalog…',
+        'Loading lessons…',
+        'Loading 3D structures…',
+        'Preparing layers…',
+        'Rendering 3D atlas…',
+      ],
+      ar: [
+        'جاري تحميل الفهرس…',
+        'جاري تحميل الدروس…',
+        'جاري تحميل النماذج ثلاثية الأبعاد…',
+        'تجهيز الطبقات…',
+        'عرض الأطلس ثلاثي الأبعاد…',
+      ],
+    };
+    const bootLang = (() => {
+      try {
+        const v = localStorage.getItem('wasfa3d_lang');
+        if (v === 'fr' || v === 'ar' || v === 'en') return v;
+      } catch {}
+      return 'fr';
+    })();
+    const bootMsgs = BOOT_MESSAGES[bootLang] || BOOT_MESSAGES.fr;
+    const blStatusEl = document.getElementById('blStatus');
+    const blBarEl = document.getElementById('blBar');
+    if (bootLang === 'ar' && blStatusEl) blStatusEl.dir = 'rtl';
+    let bootIdx = 0;
+    const setBootStatus = (text, pct) => {
+      if (blStatusEl && text && blStatusEl.textContent !== text) {
+        blStatusEl.classList.add('swap');
+        setTimeout(() => {
+          blStatusEl.textContent = text;
+          blStatusEl.classList.remove('swap');
+        }, 160);
+      }
+      if (blBarEl && typeof pct === 'number') {
+        blBarEl.style.width = `${Math.max(8, Math.min(100, pct))}%`;
+      }
+    };
+    if (blStatusEl) blStatusEl.textContent = bootMsgs[0];
+    const bootTimer = setInterval(() => {
+      bootIdx = (bootIdx + 1) % bootMsgs.length;
+      setBootStatus(bootMsgs[bootIdx]);
+    }, 1700);
     const hideBootLoader = () => {
+      clearInterval(bootTimer);
+      if (blBarEl) blBarEl.style.width = '100%';
       const bl = document.getElementById('bootLoader');
       if (bl && !bl.classList.contains('hidden')) {
         bl.classList.add('hidden');
-        setTimeout(() => { bl.style.display = 'none'; }, 420);
+        setTimeout(() => { bl.style.display = 'none'; }, 440);
       }
     };
     setTimeout(hideBootLoader, 18000);
@@ -3686,6 +3828,7 @@
 
     async function init() {
       try {
+        setBootStatus(bootMsgs[0], 18);
         const [invRes, dbRes, lessonsRes, lessonsArRes, lessonsEnRes, infoRes, i18nEnRes, i18nArRes, i18nLaRes] = await Promise.all([
           fetch('./easyanat_classified/inventory_classified.json'),
           fetch('./easyanat_classified/structures_db.json').catch(() => null),
@@ -3698,6 +3841,7 @@
           fetch('./easyanat_classified/scraped_data/i18n_la_noms.json').catch(() => null),
         ]);
         const inv = await invRes.json();
+        setBootStatus(bootMsgs[1], 38);
         if (dbRes && dbRes.ok) {
           structuresDB = await dbRes.json();
           const byFile = {};
@@ -3718,6 +3862,7 @@
         ]);
         buildNameI18nIndex(i18nEnRaw, i18nArRaw, i18nLaRaw);
         applyLang(currentLang, false);
+        setBootStatus(bootMsgs[2], 58);
 
         const entries = [];
         for (const folder of Object.keys(inv.folders || {})) {
@@ -3738,7 +3883,9 @@
         allEntries = entries;
         renderSystemPills();
         if (window.innerWidth <= 900 || isTV) document.getElementById('sidebar')?.classList.add('closed');
+        setBootStatus(bootMsgs[3], 76);
         await applyPreset('skel_muscles');
+        setBootStatus(bootMsgs[4], 96);
         hideBootLoader();
       } catch (err) {
         console.error(err);
