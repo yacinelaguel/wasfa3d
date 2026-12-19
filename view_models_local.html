@@ -1148,6 +1148,206 @@
         bottom: 44px !important;
       }
     }
+
+    /* =====================================================================
+       BOOT LOADING NOTIFICATION ("arju chweya azaghyul")
+       ===================================================================== */
+    #bootLoader {
+      position: fixed;
+      inset: 0;
+      z-index: 200;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: rgba(237, 244, 252, 0.72);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      transition: opacity 0.38s ease, visibility 0.38s ease;
+    }
+    body.dark #bootLoader {
+      background: rgba(16, 19, 24, 0.76);
+    }
+    #bootLoader.hidden {
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+    }
+    .bl-card {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 16px 26px;
+      border-radius: 18px;
+      background: var(--panel-strong);
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow);
+      font-family: var(--font);
+    }
+    .bl-spin {
+      width: 24px;
+      height: 24px;
+      flex: 0 0 24px;
+      border-radius: 50%;
+      border: 3px solid rgba(37, 99, 179, 0.18);
+      border-top-color: var(--gold);
+      animation: blSpin 0.8s linear infinite;
+    }
+    @keyframes blSpin { to { transform: rotate(360deg); } }
+    .bl-text {
+      font-size: 16px;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      color: var(--text);
+      white-space: nowrap;
+    }
+
+    /* =====================================================================
+       GOOGLE TV / SMART TV LAYOUT (body.is-tv ONLY)
+       Desktop PC and phone layouts are 100% untouched.
+       ===================================================================== */
+    body.is-tv #hint,
+    body.is-tv #status { display: none !important; }
+    body.is-tv #topbar {
+      top: 14px;
+      left: 22px;
+      right: 22px;
+      flex-wrap: nowrap !important;
+      gap: 8px;
+      align-items: center;
+    }
+    body.is-tv .top-left {
+      display: inline-flex !important;
+      align-items: center;
+      gap: 8px;
+      flex: 0 0 auto;
+    }
+    body.is-tv .brand {
+      font-size: 15px !important;
+      padding: 6px 12px !important;
+      border-radius: 12px;
+      background: var(--panel-strong);
+      border: 1px solid var(--border);
+      white-space: nowrap;
+    }
+    body.is-tv #searchWrap {
+      width: 190px !important;
+      flex: 0 0 190px !important;
+    }
+    body.is-tv #searchInput {
+      width: 100% !important;
+      font-size: 13.5px !important;
+      padding: 7px 11px !important;
+      min-height: 36px;
+    }
+    body.is-tv .kbd-hint { display: none !important; }
+    body.is-tv .seg-group {
+      flex: 1 1 auto !important;
+      min-width: 0;
+      display: flex;
+      flex-wrap: nowrap;
+      overflow-x: auto;
+      scrollbar-width: none;
+      gap: 4px;
+      padding: 3px;
+    }
+    body.is-tv .seg-btn {
+      flex: 0 0 auto;
+      white-space: nowrap;
+      font-size: 12px !important;
+      padding: 6px 11px !important;
+      min-height: 32px;
+    }
+    body.is-tv #contextWrap {
+      top: auto !important;
+      bottom: 14px !important;
+      left: 22px !important;
+      right: 22px !important;
+      width: auto !important;
+      transform: none !important;
+      flex-direction: row !important;
+      align-items: center !important;
+      justify-content: center;
+      gap: 8px;
+      z-index: 25;
+    }
+    body.is-tv #layerStrip {
+      flex: 1 1 auto;
+      width: auto !important;
+      flex-wrap: nowrap;
+      overflow-x: auto;
+      scrollbar-width: none;
+      padding: 4px 8px;
+      gap: 5px;
+      border-radius: 12px;
+    }
+    body.is-tv #subBar {
+      flex: 0 0 auto;
+      width: auto !important;
+      flex-wrap: nowrap;
+      overflow-x: auto;
+      scrollbar-width: none;
+      padding: 4px 8px;
+      gap: 5px;
+      border-radius: 12px;
+    }
+    body.is-tv .chip,
+    body.is-tv .sub-btn {
+      flex: 0 0 auto;
+      white-space: nowrap;
+      font-size: 11.5px !important;
+      padding: 5px 10px !important;
+      min-height: 30px;
+    }
+    body.is-tv #sidebar {
+      top: 62px !important;
+      bottom: 62px !important;
+      left: 22px !important;
+      width: 270px !important;
+      max-height: none !important;
+      z-index: 45 !important;
+      border-radius: 16px;
+      transition: transform 0.24s var(--ease-spring), opacity 0.2s ease;
+    }
+    body.is-tv #sidebar.closed {
+      transform: translateX(calc(-100% - 32px)) !important;
+      opacity: 0;
+      pointer-events: none;
+    }
+    body.is-tv.lang-ar #sidebar {
+      left: auto !important;
+      right: 22px !important;
+    }
+    body.is-tv.lang-ar #sidebar.closed {
+      transform: translateX(calc(100% + 32px)) !important;
+    }
+    body.is-tv #infoCard {
+      top: 62px !important;
+      bottom: 62px !important;
+      left: auto !important;
+      right: 22px !important;
+      width: 285px !important;
+      max-height: none !important;
+      border-radius: 16px !important;
+      padding: 13px !important;
+      z-index: 44;
+    }
+    body.is-tv.lang-ar #infoCard {
+      right: auto !important;
+      left: 22px !important;
+    }
+    body.is-tv .callout-pill {
+      font-size: 11px !important;
+      padding: 4px 8px !important;
+      max-width: 24vw !important;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+    body.is-tv button:focus-visible,
+    body.is-tv input:focus-visible {
+      outline: 2.5px solid var(--gold) !important;
+      outline-offset: 2px;
+    }
   </style>
 
   <script type="importmap">
@@ -1162,6 +1362,12 @@
 </head>
 <body>
   <div id="app">
+    <div id="bootLoader" role="status" aria-live="polite">
+      <div class="bl-card">
+        <div class="bl-spin"></div>
+        <div class="bl-text">arju chweya azaghyul</div>
+      </div>
+    </div>
     <div id="canvasHost"></div>
     <svg id="calloutSvg"></svg>
     <div id="calloutLabels"></div>
@@ -1422,8 +1628,18 @@
     camera.position.set(1.6, 1.3, 6.2);
 
     const isLegacyIOS = /iPhone OS 1[0-5]|iPad.*OS 1[0-5]/i.test(navigator.userAgent);
+    const isTV = /(GoogleTV|Android.*TV|BRAVIA|AFT[A-Z]|SmartTV|CrKey|Web0S|Tizen|HbbTV|NetCast|Viera|SHIELD)/i.test(navigator.userAgent);
+    if (isTV) document.body.classList.add('is-tv');
+    const hideBootLoader = () => {
+      const bl = document.getElementById('bootLoader');
+      if (bl && !bl.classList.contains('hidden')) {
+        bl.classList.add('hidden');
+        setTimeout(() => { bl.style.display = 'none'; }, 420);
+      }
+    };
+    setTimeout(hideBootLoader, 18000);
     const renderer = new THREE.WebGLRenderer({
-      antialias: !isLegacyIOS,
+      antialias: !isLegacyIOS && !isTV,
       alpha: true,
       stencil: true,
       powerPreference: isLegacyIOS ? 'default' : 'high-performance',
@@ -2701,7 +2917,7 @@
           prevY = ly;
           const p = it.a.pill;
           p.style.top = `${ly}px`;
-          const isMob = w <= 900;
+          const isMob = w <= 900 || document.body.classList.contains('is-tv');
           const lEdge = isMob ? 8 : 292;
           const rEdge = isMob ? 8 : 22;
           if (isLeft) { p.style.left = `${lEdge}px`; p.style.right = 'auto'; }
@@ -3521,11 +3737,13 @@
         }
         allEntries = entries;
         renderSystemPills();
-        if (window.innerWidth <= 900) document.getElementById('sidebar')?.classList.add('closed');
+        if (window.innerWidth <= 900 || isTV) document.getElementById('sidebar')?.classList.add('closed');
         await applyPreset('skel_muscles');
+        hideBootLoader();
       } catch (err) {
         console.error(err);
         statusEl.textContent = 'Ouvrir via start_viewer.bat';
+        hideBootLoader();
       }
     }
 
