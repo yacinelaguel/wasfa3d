@@ -2,7 +2,7 @@
 <html lang="fr">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
   <title>Wasfa 3D · Atlas d'anatomie 3D</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -741,6 +741,296 @@
     body.lang-ar .chip,
     body.lang-ar .sub-btn,
     body.lang-ar .strip-meta { font-family: 'Cairo', 'Noto Sans Arabic', 'Montserrat', sans-serif; }
+
+    /* =====================================================================
+       MOBILE-ONLY RESPONSIVE LAYOUT (max-width: 900px)
+       Desktop (> 900px) is 100% untouched.
+       ===================================================================== */
+    @media (max-width: 900px) {
+      html, body, #app {
+        width: 100%;
+        height: 100dvh;
+        overflow: hidden;
+        -webkit-tap-highlight-color: transparent;
+      }
+      #canvasHost {
+        touch-action: none;
+      }
+
+      /* Compact flexible top bar */
+      #topbar {
+        top: max(8px, env(safe-area-inset-top));
+        left: 8px;
+        right: 8px;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 6px;
+        padding: 0;
+        background: transparent;
+        pointer-events: none;
+      }
+      #topbar > * { pointer-events: auto; }
+      .top-left {
+        display: contents;
+      }
+      .brand {
+        order: 1;
+        font-size: 14.5px !important;
+        padding: 6px 10px;
+        background: var(--panel-strong);
+        border: 1px solid var(--border);
+        border-radius: 11px;
+        backdrop-filter: var(--blur);
+        box-shadow: var(--shadow);
+        white-space: nowrap;
+      }
+      .top-right {
+        order: 2;
+        display: inline-flex;
+        align-items: center;
+        gap: 4px;
+      }
+      .icon-btn {
+        width: 34px;
+        height: 34px;
+        font-size: 14px;
+        border-radius: 10px;
+      }
+      #langSwitch {
+        padding: 2px;
+        border-radius: 9px;
+      }
+      .lang-btn {
+        font-size: 10px;
+        padding: 5px 6.5px;
+        min-height: 28px;
+      }
+      #searchWrap {
+        order: 3;
+        width: 100% !important;
+        flex: 0 0 100%;
+      }
+      #searchInput {
+        width: 100% !important;
+        font-size: 15px !important; /* prevents iOS auto-zoom on focus */
+        padding: 8px 12px !important;
+        border-radius: 11px;
+        min-height: 38px;
+      }
+      body.lang-ar #searchInput {
+        padding: 8px 12px !important;
+      }
+      .kbd-hint { display: none !important; }
+      #searchResults {
+        width: 100%;
+        max-height: 45dvh;
+        overflow-y: auto;
+        touch-action: pan-y;
+      }
+      .sr-item {
+        padding: 10px 12px;
+      }
+
+      /* Scrollable preset bar */
+      .seg-group {
+        order: 4;
+        width: 100%;
+        display: flex;
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
+        gap: 3px;
+        padding: 3px;
+        border-radius: 12px;
+      }
+      .seg-group::-webkit-scrollbar { display: none; }
+      .seg-btn {
+        flex: 0 0 auto;
+        white-space: nowrap;
+        font-size: 12px !important;
+        padding: 6px 11px !important;
+        min-height: 32px;
+      }
+
+      /* Context strips (layers + views) sit neatly below the top bar */
+      #contextWrap {
+        top: calc(max(8px, env(safe-area-inset-top)) + 132px);
+        left: 8px;
+        right: 8px;
+        width: auto;
+        transform: none;
+        align-items: stretch;
+        gap: 5px;
+      }
+      #layerStrip, #subBar {
+        width: 100%;
+        max-width: 100%;
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
+        padding: 4px 6px;
+        gap: 5px;
+        border-radius: 12px;
+      }
+      #layerStrip::-webkit-scrollbar, #subBar::-webkit-scrollbar { display: none; }
+      .strip-meta {
+        flex: 0 0 auto;
+        padding-right: 6px;
+      }
+      .strip-meta .sm-top { font-size: 8.5px !important; }
+      .strip-meta .sm-name { font-size: 11px !important; white-space: nowrap; }
+      .chip {
+        flex: 0 0 auto;
+        white-space: nowrap;
+        font-size: 11.5px !important;
+        padding: 5px 9px !important;
+        min-height: 30px;
+      }
+      .chip-count { font-size: 10px !important; }
+      .sub-btn {
+        flex: 0 0 auto;
+        white-space: nowrap;
+        font-size: 11.5px !important;
+        padding: 5px 10px !important;
+        min-height: 30px;
+      }
+      .list-toggle-btn {
+        flex: 0 0 auto;
+        min-height: 30px;
+        padding: 4px 9px;
+      }
+
+      /* Slide-over mobile sidebar drawer */
+      #sidebar {
+        top: calc(max(8px, env(safe-area-inset-top)) + 48px) !important;
+        bottom: max(10px, env(safe-area-inset-bottom)) !important;
+        left: 8px !important;
+        right: auto !important;
+        width: min(86vw, 310px) !important;
+        max-height: none !important;
+        z-index: 45 !important;
+        border-radius: 16px;
+        overflow-y: auto;
+        touch-action: pan-y;
+        transition: transform 0.24s var(--ease-spring), opacity 0.2s ease;
+      }
+      #sidebar.closed {
+        transform: translateX(calc(-100% - 20px)) !important;
+        opacity: 0;
+        pointer-events: none;
+      }
+      body.lang-ar #sidebar {
+        left: auto !important;
+        right: 8px !important;
+      }
+      body.lang-ar #sidebar.closed {
+        transform: translateX(calc(100% + 20px)) !important;
+      }
+      .sys-pill, .tree-btn, .sc-pill, .snp-chip, .cn-btn, .sex-btn {
+        min-height: 36px;
+        touch-action: manipulation;
+      }
+
+      /* Info Card as sleek mobile bottom sheet */
+      #infoCard {
+        top: auto !important;
+        bottom: max(8px, env(safe-area-inset-bottom)) !important;
+        left: 8px !important;
+        right: 8px !important;
+        width: auto !important;
+        max-height: 50dvh !important;
+        overflow-y: auto;
+        -webkit-overflow-scrolling: touch;
+        touch-action: pan-y;
+        z-index: 40;
+        border-radius: 18px !important;
+        padding: 14px 14px 16px !important;
+      }
+      #infoCard h2 {
+        font-size: 16px !important;
+        padding-right: 32px;
+      }
+      body.lang-ar #infoCard h2 {
+        padding-right: 0;
+        padding-left: 32px;
+      }
+      .ic-close {
+        width: 32px;
+        height: 32px;
+        font-size: 18px;
+      }
+      .ic-btns {
+        gap: 6px;
+      }
+      .ic-btn {
+        min-height: 36px;
+        font-size: 12.5px !important;
+        padding: 7px 10px !important;
+      }
+      .ic-acc-head {
+        min-height: 38px;
+        padding: 8px 10px !important;
+      }
+
+      /* Compact callout pills so they don't cover the body */
+      .callout-pill {
+        font-size: 10.5px !important;
+        padding: 4px 8px !important;
+        max-width: 44vw;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+      }
+
+      /* Mobile panels & modals */
+      #clipPanel {
+        left: 8px !important;
+        right: 8px !important;
+        bottom: max(10px, env(safe-area-inset-bottom)) !important;
+        width: auto !important;
+        z-index: 42;
+      }
+      #dissectBar {
+        bottom: max(10px, env(safe-area-inset-bottom)) !important;
+        max-width: calc(100vw - 16px);
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+      #listModal {
+        top: calc(max(8px, env(safe-area-inset-top)) + 48px) !important;
+        left: 8px !important;
+        right: 8px !important;
+        bottom: max(8px, env(safe-area-inset-bottom)) !important;
+        width: auto !important;
+        height: auto !important;
+        transform: none !important;
+        z-index: 50;
+      }
+      #kbdToast {
+        bottom: calc(max(10px, env(safe-area-inset-bottom)) + 16px) !important;
+        max-width: calc(100vw - 24px);
+        text-align: center;
+      }
+
+      /* Hide desktop-only mouse/keyboard hint bar on phone */
+      #hint { display: none !important; }
+      #status {
+        bottom: max(8px, env(safe-area-inset-bottom)) !important;
+        left: 10px !important;
+        font-size: 10.5px !important;
+      }
+      #hiddenBanner {
+        bottom: max(8px, env(safe-area-inset-bottom)) !important;
+        right: 8px !important;
+        left: auto !important;
+        font-size: 11px;
+        padding: 5px 8px;
+      }
+    }
   </style>
 
   <script type="importmap">
@@ -2288,9 +2578,12 @@
           prevY = ly;
           const p = it.a.pill;
           p.style.top = `${ly}px`;
-          if (isLeft) { p.style.left = '292px'; p.style.right = 'auto'; }
-          else { p.style.right = '22px'; p.style.left = 'auto'; }
-          const xEnd = isLeft ? 292 + p.offsetWidth : w - 22 - p.offsetWidth;
+          const isMob = w <= 900;
+          const lEdge = isMob ? 8 : 292;
+          const rEdge = isMob ? 8 : 22;
+          if (isLeft) { p.style.left = `${lEdge}px`; p.style.right = 'auto'; }
+          else { p.style.right = `${rEdge}px`; p.style.left = 'auto'; }
+          const xEnd = isLeft ? lEdge + p.offsetWidth : w - rEdge - p.offsetWidth;
           it.a.line.setAttribute('x1', xEnd);
           it.a.line.setAttribute('y1', ly);
           it.a.line.setAttribute('x2', it.sx);
@@ -3105,6 +3398,7 @@
         }
         allEntries = entries;
         renderSystemPills();
+        if (window.innerWidth <= 900) document.getElementById('sidebar')?.classList.add('closed');
         await applyPreset('skel_muscles');
       } catch (err) {
         console.error(err);
