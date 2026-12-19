@@ -1159,13 +1159,13 @@
       display: flex;
       align-items: center;
       justify-content: center;
-      background: rgba(237, 244, 252, 0.78);
-      backdrop-filter: blur(18px) saturate(140%);
-      -webkit-backdrop-filter: blur(18px) saturate(140%);
+      background: rgba(237, 244, 252, 0.36);
+      backdrop-filter: blur(4px);
+      -webkit-backdrop-filter: blur(4px);
       transition: opacity 0.42s ease, visibility 0.42s ease;
     }
     body.dark #bootLoader {
-      background: rgba(13, 16, 21, 0.82);
+      background: rgba(13, 16, 21, 0.42);
     }
     #bootLoader.hidden {
       opacity: 0;
@@ -1176,55 +1176,15 @@
       display: flex;
       flex-direction: column;
       align-items: center;
-      gap: 16px;
-      width: min(320px, calc(100vw - 40px));
-      padding: 30px 28px 26px;
-      border-radius: 22px;
+      gap: 12px;
+      width: min(300px, calc(100vw - 40px));
+      padding: 22px 26px;
+      border-radius: 20px;
       background: var(--panel-strong);
       border: 1px solid var(--border);
       box-shadow: var(--shadow);
       font-family: var(--font);
       text-align: center;
-    }
-    .bl-graphic {
-      width: 72px;
-      height: 72px;
-      position: relative;
-      display: grid;
-      place-items: center;
-    }
-    .bl-svg {
-      width: 72px;
-      height: 72px;
-      overflow: visible;
-    }
-    .bl-ring-outer {
-      transform-origin: 36px 36px;
-      stroke: var(--gold);
-      opacity: 0.28;
-      animation: blSpin 6s linear infinite;
-    }
-    .bl-ring-mid {
-      transform-origin: 36px 36px;
-      stroke: var(--gold);
-      animation: blSpinRev 2.6s cubic-bezier(0.45, 0.05, 0.55, 0.95) infinite;
-    }
-    .bl-ring-inner {
-      transform-origin: 36px 36px;
-      stroke: var(--text);
-      opacity: 0.22;
-      animation: blSpin 1.8s linear infinite;
-    }
-    .bl-core {
-      transform-origin: 36px 36px;
-      fill: var(--gold);
-      animation: blPulse 1.6s ease-in-out infinite;
-    }
-    @keyframes blSpin { to { transform: rotate(360deg); } }
-    @keyframes blSpinRev { to { transform: rotate(-360deg); } }
-    @keyframes blPulse {
-      0%, 100% { transform: scale(0.88); opacity: 0.72; }
-      50% { transform: scale(1.18); opacity: 1; }
     }
     .bl-brand {
       font-size: 18px;
@@ -1443,14 +1403,6 @@
   <div id="app">
     <div id="bootLoader" role="status" aria-live="polite">
       <div class="bl-card">
-        <div class="bl-graphic" aria-hidden="true">
-          <svg class="bl-svg" viewBox="0 0 72 72" fill="none">
-            <circle class="bl-ring-outer" cx="36" cy="36" r="31" stroke-width="1.5" stroke-dasharray="5 6" stroke-linecap="round" />
-            <circle class="bl-ring-mid" cx="36" cy="36" r="23" stroke-width="2.4" stroke-dasharray="44 98" stroke-linecap="round" />
-            <ellipse class="bl-ring-inner" cx="36" cy="36" rx="14" ry="24" stroke-width="1.2" />
-            <circle class="bl-core" cx="36" cy="36" r="5.5" />
-          </svg>
-        </div>
         <div class="bl-brand">Wasfa 3D</div>
         <div class="bl-status" id="blStatus">Chargement du catalogue…</div>
         <div class="bl-track"><div class="bl-bar" id="blBar"></div></div>
