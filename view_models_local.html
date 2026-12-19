@@ -749,6 +749,7 @@
     @media (max-width: 900px) {
       html, body, #app {
         width: 100%;
+        height: 100vh;
         height: 100dvh;
         overflow: hidden;
         -webkit-tap-highlight-color: transparent;
@@ -1368,10 +1369,10 @@
   </div>
 
   <script type="module">
-    import * as THREE from 'three';
-    import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
-    import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
-    import { DRACOLoader } from 'three/addons/loaders/DRACOLoader.js';
+    import * as THREE from './lib/three.module.js';
+    import { OrbitControls } from './lib/OrbitControls.js';
+    import { GLTFLoader } from './lib/GLTFLoader.js';
+    import { DRACOLoader } from './lib/DRACOLoader.js';
 
     const host = document.getElementById('canvasHost');
     const calloutSvg = document.getElementById('calloutSvg');
@@ -1420,8 +1421,14 @@
     const camera = new THREE.PerspectiveCamera(28, window.innerWidth / window.innerHeight, 0.01, 50);
     camera.position.set(1.6, 1.3, 6.2);
 
-    const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true, stencil: true, powerPreference: 'high-performance' });
-    renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+    const isLegacyIOS = /iPhone OS 1[0-5]|iPad.*OS 1[0-5]/i.test(navigator.userAgent);
+    const renderer = new THREE.WebGLRenderer({
+      antialias: !isLegacyIOS,
+      alpha: true,
+      stencil: true,
+      powerPreference: isLegacyIOS ? 'default' : 'high-performance',
+    });
+    renderer.setPixelRatio(isLegacyIOS ? 1 : Math.min(window.devicePixelRatio, 2));
     renderer.setSize(window.innerWidth, window.innerHeight);
     renderer.outputColorSpace = THREE.SRGBColorSpace;
     renderer.toneMapping = THREE.ACESFilmicToneMapping;
